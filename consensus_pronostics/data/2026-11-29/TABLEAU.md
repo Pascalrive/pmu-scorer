@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C6 — PRIX FRANCOIS DE GANAY
 
-Collecte : 2026-11-29T08:02:41.363448+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-11-29T12:24:43.655901+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-29/auteuil/425013_prix-francois-de-ganay.html) | 5 MON PETIT PRINCE (cote 6.8) | 11 PARFUM D'UNE REINE (cote 9.6) | 6 AULKO (cote 16.0) | 14 JUMPER BAIE (cote 17.0) | 7 LIPRIKA D'ANJOU (cote 4.2) | 4 MOTY MARC (cote 34.0) — Outsider ; 1 GRAND ART (cote 9.5) — Outsider ; 8 KARYSMATIKA (cote indisponible) (NP) — Outsider ; 10 LESTRU (cote 37.0) — Coup de folie ; 9 TATOO (cote 22.0) — Coup de folie ; 5 MON PETIT PRINCE (cote 6.8) — Coup de folie ; 1 GRAND ART (cote 9.5) — Coup de folie ; 4 MOTY MARC (cote 34.0) — Coup de folie ; 7 LIPRIKA D'ANJOU (cote 4.2) — Coup de folie ; 15 LOU FAST (cote 10.0) — Coup de folie ; 11 PARFUM D'UNE REINE (cote 9.6) — Coup de folie ; 6 AULKO (cote 16.0) — Coup de folie ; 14 JUMPER BAIE (cote 17.0) — Coup de folie ; 8 KARYSMATIKA (cote indisponible) (NP) — Coup de folie ; 2 JOST (cote 13.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-29/auteuil/425013_prix-francois-de-ganay.html) | 7 LIPRIKA D'ANJOU (cote 4.2) | 6 AULKO (cote 16.0) | 1 GRAND ART (cote 9.5) | 5 MON PETIT PRINCE (cote 6.8) | 11 PARFUM D'UNE REINE (cote 9.6) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LIPRIKA D'ANJOU (cote 4.2) | 5 MON PETIT PRINCE (cote 6.8) | 15 LOU FAST (cote 10.0) | 11 PARFUM D'UNE REINE (cote 9.6) | 1 GRAND ART (cote 9.5) | 3 CALIGRAMME (cote 11.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LIPRIKA D'ANJOU (cote 4.2) | 5 MON PETIT PRINCE (cote 6.8) | 11 PARFUM D'UNE REINE (cote 9.6) | 3 CALIGRAMME (cote 11.0) | 1 GRAND ART (cote 9.5) | 1 GRAND ART (cote 9.5) — Outsider ; 4 MOTY MARC (cote 34.0) — Outsider ; 14 JUMPER BAIE (cote 17.0) — Outsider ; 2 JOST (cote 13.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LIPRIKA D'ANJOU (cote 4.2) | 5 MON PETIT PRINCE (cote 6.8) | 11 PARFUM D'UNE REINE (cote 9.6) | 3 CALIGRAMME (cote 11.0) | 14 JUMPER BAIE (cote 17.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-29/auteuil/425013_prix-francois-de-ganay.html) | 5 MON PETIT PRINCE (cote 6.9) | 11 PARFUM D'UNE REINE (cote 7.8) | 6 AULKO (cote 13.0) | 14 JUMPER BAIE (cote 15.0) | 7 LIPRIKA D'ANJOU (cote 4.4) | 4 MOTY MARC (cote 37.0) — Outsider ; 1 GRAND ART (cote 10.0) — Outsider ; 2 JOST (cote 13.0) — Outsider ; 1 GRAND ART (cote 10.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-29/auteuil/425013_prix-francois-de-ganay.html) | 7 LIPRIKA D'ANJOU (cote 4.4) | 6 AULKO (cote 13.0) | 1 GRAND ART (cote 10.0) | 5 MON PETIT PRINCE (cote 6.9) | 11 PARFUM D'UNE REINE (cote 7.8) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LIPRIKA D'ANJOU (cote 4.4) | 5 MON PETIT PRINCE (cote 6.9) | 15 LOU FAST (cote 12.0) | 11 PARFUM D'UNE REINE (cote 7.8) | 1 GRAND ART (cote 10.0) | 3 CALIGRAMME (cote 10.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LIPRIKA D'ANJOU (cote 4.4) | 5 MON PETIT PRINCE (cote 6.9) | 11 PARFUM D'UNE REINE (cote 7.8) | 3 CALIGRAMME (cote 10.0) | 1 GRAND ART (cote 10.0) | 1 GRAND ART (cote 10.0) — Outsider ; 4 MOTY MARC (cote 37.0) — Outsider ; 14 JUMPER BAIE (cote 15.0) — Outsider ; 2 JOST (cote 13.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LIPRIKA D'ANJOU (cote 4.4) | 5 MON PETIT PRINCE (cote 6.9) | 11 PARFUM D'UNE REINE (cote 7.8) | 3 CALIGRAMME (cote 10.0) | 14 JUMPER BAIE (cote 15.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,18 +21,18 @@ Collecte : 2026-11-29T08:02:41.363448+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 7 LIPRIKA D'ANJOU (cote 4.2) | 5 |
-| 5 MON PETIT PRINCE (cote 6.8) | 5 |
-| 11 PARFUM D'UNE REINE (cote 9.6) | 5 |
-| 1 GRAND ART (cote 9.5) | 3 |
-| 6 AULKO (cote 16.0) | 2 |
+| 7 LIPRIKA D'ANJOU (cote 4.4) | 5 |
+| 5 MON PETIT PRINCE (cote 6.9) | 5 |
+| 11 PARFUM D'UNE REINE (cote 7.8) | 5 |
+| 1 GRAND ART (cote 10.0) | 3 |
+| 6 AULKO (cote 13.0) | 2 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 7 – 5 – 11 – 1 – 6 | 2 € |
-| Cotes | 7 – 5 – 1 – 11 – 15 | 2 € |
+| Cotes | 7 – 5 – 11 – 1 – 3 | 2 € |
 | Bases + outsiders | 7 – 5 – 11 – 1 – 2 | 2 € |
 
 ### Cumul des trois premiers choix
@@ -50,15 +50,8 @@ Collecte : 2026-11-29T08:02:41.363448+00:00. Avant départ : True. Sources compl
 | 1 GRAND ART | 2 |
 | 2 JOST | 2 |
 | 4 MOTY MARC | 2 |
-| 14 JUMPER BAIE | 2 |
 | 3 CALIGRAMME | 1 |
-| 5 MON PETIT PRINCE | 1 |
-| 6 AULKO | 1 |
-| 7 LIPRIKA D'ANJOU | 1 |
-| 9 TATOO | 1 |
-| 10 LESTRU | 1 |
-| 11 PARFUM D'UNE REINE | 1 |
-| 15 LOU FAST | 1 |
+| 14 JUMPER BAIE | 1 |
 
 Évaluable : oui.
 
