@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX DE MESLAY DU MAINE
 
-Collecte : 2026-11-30T08:02:55.594217+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-11-30T12:27:05.599923+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425070_prix-de-meslay-du-maine.html) | 5 JAIFA DE L'ITON (cote 5.6) | 15 JANKO HAUFOR (cote 4.4) | 14 JIBI DU FRUITIER (cote 12.0) | 13 JERZINHO SPORT (cote 6.6) | 8 JOKER GEMA (cote 9.1) | 9 JAZZ DE PADD (cote 12.0) — Outsider ; 11 IOUPY TOLLEVILLE (cote 23.0) — Outsider ; 16 JALIMEDE (cote 30.0) — Outsider ; 16 JALIMEDE (cote 30.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425070_prix-de-meslay-du-maine.html) | 15 JANKO HAUFOR (cote 4.4) | 13 JERZINHO SPORT (cote 6.6) | 5 JAIFA DE L'ITON (cote 5.6) | 8 JOKER GEMA (cote 9.1) | 9 JAZZ DE PADD (cote 12.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 5 JAIFA DE L'ITON (cote 5.6) | 15 JANKO HAUFOR (cote 4.4) | 13 JERZINHO SPORT (cote 6.6) | 8 JOKER GEMA (cote 9.1) | 9 JAZZ DE PADD (cote 12.0) | 6 JUSTE SNOB (cote 21.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 13 JERZINHO SPORT (cote 6.6) | 5 JAIFA DE L'ITON (cote 5.6) | 15 JANKO HAUFOR (cote 4.4) | 9 JAZZ DE PADD (cote 12.0) | 10 IVOIRE DAIRPET (cote 20.0) | 10 IVOIRE DAIRPET (cote 20.0) — Outsider ; 8 JOKER GEMA (cote 9.1) — Outsider ; 4 JOSS AIMEF (cote 28.0) — Outsider ; 14 JIBI DU FRUITIER (cote 12.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 15 JANKO HAUFOR (cote 4.4) | 13 JERZINHO SPORT (cote 6.6) | 5 JAIFA DE L'ITON (cote 5.6) | 8 JOKER GEMA (cote 9.1) | 9 JAZZ DE PADD (cote 12.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425070_prix-de-meslay-du-maine.html) | 5 JAIFA DE L'ITON (cote 5.1) | 15 JANKO HAUFOR (cote 4.5) | 14 JIBI DU FRUITIER (cote 14.0) | 13 JERZINHO SPORT (cote 5.5) | 8 JOKER GEMA (cote 8.8) | 9 JAZZ DE PADD (cote 11.0) — Outsider ; 11 IOUPY TOLLEVILLE (cote 28.0) — Outsider ; 16 JALIMEDE (cote 47.0) — Outsider ; 16 JALIMEDE (cote 47.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425070_prix-de-meslay-du-maine.html) | 15 JANKO HAUFOR (cote 4.5) | 13 JERZINHO SPORT (cote 5.5) | 5 JAIFA DE L'ITON (cote 5.1) | 8 JOKER GEMA (cote 8.8) | 9 JAZZ DE PADD (cote 11.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 5 JAIFA DE L'ITON (cote 5.1) | 15 JANKO HAUFOR (cote 4.5) | 13 JERZINHO SPORT (cote 5.5) | 8 JOKER GEMA (cote 8.8) | 9 JAZZ DE PADD (cote 11.0) | 6 JUSTE SNOB (cote 26.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 13 JERZINHO SPORT (cote 5.5) | 5 JAIFA DE L'ITON (cote 5.1) | 15 JANKO HAUFOR (cote 4.5) | 9 JAZZ DE PADD (cote 11.0) | 10 IVOIRE DAIRPET (cote 21.0) | 10 IVOIRE DAIRPET (cote 21.0) — Outsider ; 8 JOKER GEMA (cote 8.8) — Outsider ; 4 JOSS AIMEF (cote 32.0) — Outsider ; 14 JIBI DU FRUITIER (cote 14.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 15 JANKO HAUFOR (cote 4.5) | 13 JERZINHO SPORT (cote 5.5) | 5 JAIFA DE L'ITON (cote 5.1) | 8 JOKER GEMA (cote 8.8) | 9 JAZZ DE PADD (cote 11.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,11 +21,11 @@ Collecte : 2026-11-30T08:02:55.594217+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 15 JANKO HAUFOR (cote 4.4) | 5 |
-| 5 JAIFA DE L'ITON (cote 5.6) | 5 |
-| 13 JERZINHO SPORT (cote 6.6) | 5 |
-| 8 JOKER GEMA (cote 9.1) | 4 |
-| 9 JAZZ DE PADD (cote 12.0) | 4 |
+| 15 JANKO HAUFOR (cote 4.5) | 5 |
+| 5 JAIFA DE L'ITON (cote 5.1) | 5 |
+| 13 JERZINHO SPORT (cote 5.5) | 5 |
+| 8 JOKER GEMA (cote 8.8) | 4 |
+| 9 JAZZ DE PADD (cote 11.0) | 4 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
