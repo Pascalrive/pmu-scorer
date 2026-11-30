@@ -3,7 +3,41 @@
   "venue": "VINCENNES",
   "solutions": {
     "majorite_3_ou_4": {
-      "bets": [],
+      "bets": [
+        {
+          "race_id": "R1C3",
+          "departure": "2026-11-30T15:05:00+01:00",
+          "number": 11,
+          "name": "MAISY DU DONJON",
+          "stake_cents": 10000,
+          "status": "EN_ATTENTE",
+          "reserved_at": "2026-11-30T14:42:18.763343+01:00",
+          "source_captured_at": "2026-11-30T14:16:51.445056+01:00",
+          "sites": [
+            "turfin",
+            "canalturf",
+            "zeturf",
+            "geny"
+          ],
+          "odds": {
+            "typePari": "SIMPLE_GAGNANT",
+            "rapport": 5.3,
+            "typeRapport": "DIRECT",
+            "nombreIndicateurTendance": 0.0,
+            "dateRapport": 1796046121000,
+            "favoris": false,
+            "numPmu1": 11,
+            "grossePrise": false
+          },
+          "telegram_fingerprint": "6a4b6fd2e971e821e4f9d01890c4592820665f65235a94547f0da5c8d248f036",
+          "telegram_receipts": [
+            {
+              "message_id": 8298,
+              "date": 1796046139
+            }
+          ]
+        }
+      ],
       "budget_cents": 120000,
       "target_cents": 20000,
       "stop_at_target": false
@@ -1241,7 +1275,9 @@
           "new": "2026-11-30T14:35:00+01:00",
           "checked_at": "2026-11-30T14:26:29.347751+01:00"
         }
-      ]
+      ],
+      "settlement_error": "JSONDecodeError",
+      "no_bet_reason": "Accord inférieur à 3/4 ou sources incomplètes"
     },
     {
       "date": "2026-11-30",
@@ -1914,7 +1950,7 @@
           }
         }
       ],
-      "final_check_started_at": "2026-11-30T14:26:30.675251+01:00",
+      "final_check_started_at": "2026-11-30T14:41:52.899625+01:00",
       "source_checks": {
         "turfin": {
           "url": "https://turfin.fr/course/2026-11-30/r1c3-vincennes-prix-de-cresserons",
@@ -1938,7 +1974,7 @@
         }
       },
       "groups_frozen_at": "2026-11-30T14:17:13.167550+01:00",
-      "final_check_completed_at": "2026-11-30T14:26:31.071287+01:00"
+      "final_check_completed_at": "2026-11-30T14:41:53.425402+01:00"
     },
     {
       "date": "2026-11-30",
@@ -1947,8 +1983,156 @@
       "title": "PRIX DE COURSEULLES",
       "departure": "2026-11-30T15:40:00+01:00",
       "market": true,
-      "tips": {},
-      "groups": {},
+      "tips": {
+        "turfin": {
+          "site": "turfin",
+          "number": 5,
+          "name": "L'ULKA DI LEONE",
+          "source_url": "https://turfin.fr/course/2026-11-30/r1c4-vincennes-prix-de-courseulles",
+          "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+          "identity_check": "date_rc_title_number_name",
+          "source_title": "Prix De Courseulles",
+          "evidence": {
+            "url": "https://turfin.fr/course/2026-11-30/r1c4-vincennes-prix-de-courseulles",
+            "sha256": "99f55296d3c6423f7388c9af46e067944312715c1c118af80e1b969325daf4e5",
+            "file": "preuves/99f55296d3c6423f7388c9af46e067944312715c1c118af80e1b969325daf4e5.gz"
+          },
+          "official_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/30112026/R1/C4/participants",
+            "sha256": "1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae",
+            "file": "preuves/1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae.gz"
+          },
+          "captured_at": "2026-11-30T14:41:55.454473+01:00",
+          "odds": {
+            "typePari": "SIMPLE_GAGNANT",
+            "rapport": 3.8,
+            "typeRapport": "DIRECT",
+            "nombreIndicateurTendance": -5.0,
+            "dateRapport": 1796045439000,
+            "favoris": true,
+            "numPmu1": 5,
+            "grossePrise": false
+          },
+          "stake_cents": 0,
+          "playable": true,
+          "status": "EN_ATTENTE"
+        },
+        "canalturf": {
+          "site": "canalturf",
+          "number": 9,
+          "name": "LADY DES VALOIS",
+          "source_url": "https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425073_prix-de-courseulles.html",
+          "definition": "Premier cheval de la sélection Canalturf",
+          "identity_check": "date_rc_title_number_name",
+          "source_title": "Le pronostic du PRIX DE COURSEULLES",
+          "evidence": {
+            "url": "https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425073_prix-de-courseulles.html",
+            "sha256": "bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e",
+            "file": "preuves/bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e.gz"
+          },
+          "official_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/30112026/R1/C4/participants",
+            "sha256": "1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae",
+            "file": "preuves/1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae.gz"
+          },
+          "captured_at": "2026-11-30T14:41:57.050022+01:00",
+          "odds": {
+            "typePari": "SIMPLE_GAGNANT",
+            "rapport": 7.1,
+            "typeRapport": "DIRECT",
+            "nombreIndicateurTendance": 1.42,
+            "dateRapport": 1796045439000,
+            "favoris": false,
+            "numPmu1": 9,
+            "grossePrise": false
+          },
+          "stake_cents": 0,
+          "playable": true,
+          "status": "EN_ATTENTE"
+        },
+        "zeturf": {
+          "site": "zeturf",
+          "number": 5,
+          "name": "L'ULKA DI LEONE",
+          "source_url": "https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425073_prix-de-courseulles.html",
+          "definition": "Sélection ZEturf publiée sur Canalturf",
+          "identity_check": "date_rc_title_number_name",
+          "source_title": "Le pronostic du PRIX DE COURSEULLES",
+          "evidence": {
+            "url": "https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425073_prix-de-courseulles.html",
+            "sha256": "bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e",
+            "file": "preuves/bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e.gz"
+          },
+          "official_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/30112026/R1/C4/participants",
+            "sha256": "1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae",
+            "file": "preuves/1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae.gz"
+          },
+          "captured_at": "2026-11-30T14:41:57.088569+01:00",
+          "odds": {
+            "typePari": "SIMPLE_GAGNANT",
+            "rapport": 3.8,
+            "typeRapport": "DIRECT",
+            "nombreIndicateurTendance": -5.0,
+            "dateRapport": 1796045439000,
+            "favoris": true,
+            "numPmu1": 5,
+            "grossePrise": false
+          },
+          "stake_cents": 0,
+          "playable": true,
+          "status": "EN_ATTENTE"
+        },
+        "geny": {
+          "site": "geny",
+          "number": 12,
+          "name": "LADY DAIRPET",
+          "source_url": "https://www.geny.com/course/1701293-2026-11-30-vincennes-prix-de-courseulles/partants-pronostics",
+          "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+          "identity_check": "date_rc_title_number_name",
+          "source_title": "Prix de Courseulles",
+          "evidence": {
+            "url": "https://www.geny.com/course/1701293-2026-11-30-vincennes-prix-de-courseulles/partants-pronostics",
+            "sha256": "8cc5d11ec70c6effbdf0541c736a3b2a796237b441a0e499bc7f8197080256ca",
+            "file": "preuves/8cc5d11ec70c6effbdf0541c736a3b2a796237b441a0e499bc7f8197080256ca.gz"
+          },
+          "official_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/30112026/R1/C4/participants",
+            "sha256": "1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae",
+            "file": "preuves/1d70e85df0beed0e6028e0068b01b91122ee228acff766500e4fc569fa0413ae.gz"
+          },
+          "captured_at": "2026-11-30T14:42:17.623379+01:00",
+          "odds": {
+            "typePari": "SIMPLE_GAGNANT",
+            "rapport": 4.9,
+            "typeRapport": "DIRECT",
+            "nombreIndicateurTendance": 2.08,
+            "dateRapport": 1796045439000,
+            "favoris": false,
+            "numPmu1": 12,
+            "grossePrise": false
+          },
+          "stake_cents": 0,
+          "playable": true,
+          "status": "EN_ATTENTE"
+        }
+      },
+      "groups": {
+        "accord_2_sur_4": {
+          "number": 5,
+          "sites": [
+            "turfin",
+            "zeturf"
+          ]
+        },
+        "groupe_turfin+zeturf": {
+          "number": 5,
+          "sites": [
+            "turfin",
+            "zeturf"
+          ]
+        }
+      },
       "errors": {},
       "preview_observations": [
         {
@@ -2410,7 +2594,32 @@
             }
           }
         }
-      ]
+      ],
+      "final_check_started_at": "2026-11-30T14:41:53.429246+01:00",
+      "source_checks": {
+        "turfin": {
+          "url": "https://turfin.fr/course/2026-11-30/r1c4-vincennes-prix-de-courseulles",
+          "sha256": "99f55296d3c6423f7388c9af46e067944312715c1c118af80e1b969325daf4e5",
+          "file": "preuves/99f55296d3c6423f7388c9af46e067944312715c1c118af80e1b969325daf4e5.gz"
+        },
+        "canalturf": {
+          "url": "https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425073_prix-de-courseulles.html",
+          "sha256": "bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e",
+          "file": "preuves/bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e.gz"
+        },
+        "zeturf": {
+          "url": "https://www.canalturf.com/pronostics-PMU/2026-11-30/paris-vincennes/425073_prix-de-courseulles.html",
+          "sha256": "bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e",
+          "file": "preuves/bec41acaca38f7cc49fc8fabb2f8053dbae604352b5658fdd7d01b298d8e1a3e.gz"
+        },
+        "geny": {
+          "url": "https://www.geny.com/course/1701293-2026-11-30-vincennes-prix-de-courseulles/partants-pronostics",
+          "sha256": "8cc5d11ec70c6effbdf0541c736a3b2a796237b441a0e499bc7f8197080256ca",
+          "file": "preuves/8cc5d11ec70c6effbdf0541c736a3b2a796237b441a0e499bc7f8197080256ca.gz"
+        }
+      },
+      "groups_frozen_at": "2026-11-30T14:42:17.623379+01:00",
+      "final_check_completed_at": "2026-11-30T14:42:17.623450+01:00"
     },
     {
       "date": "2026-11-30",
