@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C4 — PRIX AGLAJA
 
-Collecte : 2026-12-04T16:30:24.890104+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-04T20:52:26.043540+00:00. Avant départ : False. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-04/paris-vincennes/425434_prix-aglaja.html) | 5 THE FLYING EAGLE (cote 5.0) | 16 LOOK OF LOVE (cote 8.3) | 3 GASPARITO (cote 10.0) | 9 JEEK D'ACADIE (cote 8.6) | 13 JASPER PIYA (cote 8.9) | 11 JIQUEL (cote 14.0) — Outsider ; 12 JEUNE AMI (cote 28.0) — Outsider ; 8 PINGIS (cote 7.1) — Outsider ; 3 GASPARITO (cote 10.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-04/paris-vincennes/425434_prix-aglaja.html) | 3 GASPARITO (cote 10.0) | 5 THE FLYING EAGLE (cote 5.0) | 8 PINGIS (cote 7.1) | 16 LOOK OF LOVE (cote 8.3) | 15 JALNA GIRL (cote 18.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 5 THE FLYING EAGLE (cote 5.0) | 11 JIQUEL (cote 14.0) | 9 JEEK D'ACADIE (cote 8.6) | 4 GREENSBORO ZET (cote 17.0) | 13 JASPER PIYA (cote 8.9) | 15 JALNA GIRL (cote 18.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 16 LOOK OF LOVE (cote 8.3) | 5 THE FLYING EAGLE (cote 5.0) | 3 GASPARITO (cote 10.0) | 9 JEEK D'ACADIE (cote 8.6) | 13 JASPER PIYA (cote 8.9) | 13 JASPER PIYA (cote 8.9) — Outsider ; 15 JALNA GIRL (cote 18.0) — Outsider ; 11 JIQUEL (cote 14.0) — Outsider ; 8 PINGIS (cote 7.1) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 5 THE FLYING EAGLE (cote 5.0) | 8 PINGIS (cote 7.1) | 4 GREENSBORO ZET (cote 17.0) | 3 GASPARITO (cote 10.0) | 11 JIQUEL (cote 14.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-04/paris-vincennes/425434_prix-aglaja.html) | 5 THE FLYING EAGLE (cote 5.3) | 16 LOOK OF LOVE (cote 7.6) | 3 GASPARITO (cote 9.3) | 9 JEEK D'ACADIE (cote 6.8) | 13 JASPER PIYA (cote 8.3) | 11 JIQUEL (cote 18.0) — Outsider ; 12 JEUNE AMI (cote 45.0) — Outsider ; 8 PINGIS (cote 6.0) — Outsider ; 3 GASPARITO (cote 9.3) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-04/paris-vincennes/425434_prix-aglaja.html) | 3 GASPARITO (cote 9.3) | 5 THE FLYING EAGLE (cote 5.3) | 8 PINGIS (cote 6.0) | 16 LOOK OF LOVE (cote 7.6) | 15 JALNA GIRL (cote 26.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 5 THE FLYING EAGLE (cote 5.3) | 11 JIQUEL (cote 18.0) | 9 JEEK D'ACADIE (cote 6.8) | 4 GREENSBORO ZET (cote 19.0) | 13 JASPER PIYA (cote 8.3) | 15 JALNA GIRL (cote 26.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 16 LOOK OF LOVE (cote 7.6) | 5 THE FLYING EAGLE (cote 5.3) | 3 GASPARITO (cote 9.3) | 9 JEEK D'ACADIE (cote 6.8) | 13 JASPER PIYA (cote 8.3) | 13 JASPER PIYA (cote 8.3) — Outsider ; 15 JALNA GIRL (cote 26.0) — Outsider ; 11 JIQUEL (cote 18.0) — Outsider ; 8 PINGIS (cote 6.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 5 THE FLYING EAGLE (cote 5.3) | 8 PINGIS (cote 6.0) | 4 GREENSBORO ZET (cote 19.0) | 3 GASPARITO (cote 9.3) | 11 JIQUEL (cote 18.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,19 +21,19 @@ Collecte : 2026-12-04T16:30:24.890104+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 5 THE FLYING EAGLE (cote 5.0) | 5 |
-| 3 GASPARITO (cote 10.0) | 4 |
-| 16 LOOK OF LOVE (cote 8.3) | 3 |
-| 9 JEEK D'ACADIE (cote 8.6) | 3 |
-| 13 JASPER PIYA (cote 8.9) | 3 |
+| 5 THE FLYING EAGLE (cote 5.3) | 5 |
+| 3 GASPARITO (cote 9.3) | 4 |
+| 16 LOOK OF LOVE (cote 7.6) | 3 |
+| 9 JEEK D'ACADIE (cote 6.8) | 3 |
+| 13 JASPER PIYA (cote 8.3) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
-| Statistique | 5 – 3 – 16 – 9 – 13 | 2 € |
-| Cotes | 5 – 8 – 16 – 9 – 13 | 2 € |
-| Bases + outsiders | 5 – 3 – 16 – 8 – 11 | 2 € |
+| Statistique | 5 – 3 – 16 – 9 – 13 | INCOMPLET : pas de simulation |
+| Cotes | 5 – 8 – 9 – 16 – 13 | INCOMPLET : pas de simulation |
+| Bases + outsiders | 5 – 3 – 16 – 8 – 11 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
 
@@ -54,7 +54,7 @@ Collecte : 2026-12-04T16:30:24.890104+00:00. Avant départ : True. Sources compl
 | 12 JEUNE AMI | 1 |
 | 13 JASPER PIYA | 1 |
 
-Évaluable : oui.
+Évaluable : non — collecte tardive ou moins de cinq sources complètes.
 
 <details><summary>Disponibilité des sources et règles de lecture</summary>
 
