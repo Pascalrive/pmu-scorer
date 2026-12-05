@@ -58,24 +58,31 @@ Simulation à mise fixe : 2 € par variante complète confirmée sur Telegram a
 | 2026-11-01 | cotes | 4 – 18 – 17 – 5 – 6 | 2 | 2 € | 0.00 € | REGLE |
 | 2026-11-01 | mixte | 4 – 5 – 17 – 3 – 6 | 2 | 2 € | 0.00 € | REGLE |
 | 2026-11-02 | cotes | 11 – 6 – 1 – 5 – 10 | 4 | 2 € | 2.60 € | REGLE |
+| 2026-11-03 | cotes | 11 – 13 – 5 – 16 – 8 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-11-06 | cotes | 18 – 2 – 9 – 6 – 7 | 2 | 2 € | 0.00 € | REGLE |
 | 2026-11-07 | cotes | 1 – 2 – 4 – 7 – 16 | 1 | 2 € | 0.00 € | REGLE |
 | 2026-11-11 | cotes | 11 – 10 – 3 – 8 – 13 | 1 | 2 € | 0.00 € | REGLE |
-| 2026-11-13 | cotes | 5 – 8 – 2 – 6 – 13 | 5 | 2 € | 6.80 € | REGLE |
+| 2026-11-13 | cotes | 5 – 6 – 8 – 2 – 13 | 5 | 2 € | 6.80 € | REGLE |
 | 2026-11-14 | cotes | 15 – 17 – 8 – 11 – 5 | 2 | 2 € | 0.00 € | REGLE |
 | 2026-11-15 | cotes | 7 – 4 – 11 – 1 – 9 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-11-16 | cotes | 10 – 4 – 6 – 2 – 8 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-11-17 | cotes | 2 – 8 – 14 – 4 – 5 | 3 | 2 € | 0.00 € | REGLE |
-| 2026-11-19 | cotes | 6 – 16 – 14 – 2 – 1 | 2 | 2 € | 0.00 € | REGLE |
-| 2026-11-21 | cotes | 6 – 1 – 8 – 2 – 9 | 2 | 2 € | 0.00 € | REGLE |
+| 2026-11-18 | cotes | 9 – 14 – 13 – 1 – 8 | 3 | 2 € | 0.00 € | REGLE |
+| 2026-11-19 | cotes | 6 – 16 – 14 – 2 – 15 | 1 | 2 € | 0.00 € | REGLE |
+| 2026-11-20 | cotes | 5 – 13 – 4 – 14 – 9 | 4 | 2 € | 2.80 € | REGLE |
+| 2026-11-21 | cotes | 6 – 8 – 1 – 10 – 2 | 2 | 2 € | — | EN_ATTENTE |
+| 2026-11-22 | cotes | 16 – 10 – 15 – 5 – 14 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-11-23 | cotes | 14 – 17 – 11 – 3 – 13 | 2 | 2 € | 0.00 € | REGLE |
 | 2026-11-24 | cotes | 12 – 3 – 13 – 16 – 1 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-11-25 | cotes | 10 – 9 – 6 – 7 – 11 | 2 | 2 € | 0.00 € | REGLE |
 | 2026-11-26 | cotes | 8 – 11 – 14 – 2 – 9 | 1 | 2 € | 0.00 € | REGLE |
+| 2026-11-28 | cotes | 7 – 10 – 9 – 1 – 12 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-11-29 | cotes | 7 – 5 – 11 – 1 – 3 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-11-30 | cotes | 15 – 5 – 13 – 8 – 9 | 1 | 2 € | 0.00 € | REGLE |
-| 2026-12-01 | cotes | 15 – 10 – 14 – 5 – 13 | 1 | 2 € | — | EN_ATTENTE |
+| 2026-12-01 | cotes | 15 – 10 – 14 – 5 – 3 | 1 | 2 € | — | EN_ATTENTE |
+| 2026-12-03 | cotes | 4 – 6 – 12 – 1 – 8 | 4 | 2 € | 2.20 € | REGLE |
 | 2026-12-04 | cotes | 5 – 8 – 16 – 9 – 13 | 0 | 2 € | 0.00 € | REGLE |
+| 2026-12-05 | cotes | 15 – 13 – 6 – 5 – 11 | — | 2 € | — | AVANT_COURSE |
 
 ## Cumul indépendant par variante
 
@@ -84,7 +91,7 @@ Les variantes peuvent couvrir des courses différentes ; utiliser le tableau com
 | Variante | Courses | En attente | Mises réglées | Retours réglés | ROI complet |
 |---|---:|---:|---:|---:|---|
 | statistique | 19 | 0 | 38.00 € | 8.60 € | -77.37 % |
-| cotes | 38 | 1 | 74.00 € | 51.40 € | INCOMPLET |
+| cotes | 45 | 3 | 84.00 € | 56.40 € | INCOMPLET |
 | mixte | 14 | 0 | 28.00 € | 5.80 € | -79.29 % |
 
 ## Comparaison sur les mêmes courses réglées
