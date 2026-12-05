@@ -379,7 +379,7 @@ def run(root, send=False, persist=False):
             except Exception as error:
                 record['result'] = {'status': 'EN_ATTENTE', 'reason': 'Rapports indisponibles : ' + type(error).__name__}
         write(journal, data)
-    text = reports(root, day.isoformat())
+    text = refresh_reports(root, day.isoformat())
     checkpoint(root, persist)
     # One receipt per distinct end-of-course balance, never resend an uncertain attempt.
     if send and any(s.get('departure') and clock() > instant(s['departure']) for s in ledger['courses'].values()):
@@ -402,6 +402,15 @@ def run(root, send=False, persist=False):
             write(notices_path, notices)
             checkpoint(root, persist)
     print(text)
+
+
+def refresh_reports(root, today):
+    # A settlement obtained today may belong to a prior day. Refresh its daily
+    # report too, including stale reports left by older versions of the runner.
+    for journal in sorted(root.glob('????-??-??/journal.json')):
+        if journal.parent.name != today:
+            reports(root, journal.parent.name)
+    return reports(root, today)
 
 
 if __name__ == '__main__':

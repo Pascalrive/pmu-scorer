@@ -68,6 +68,16 @@ class IndependentProfilesTests(unittest.TestCase):
   s={'race':race,'captured_at':'2026-10-13T09:00:00+00:00','eligible_before_departure':True,'analyses':a}
   r={'delivery':'SENT','sent_at':'2026-10-13T09:01:00+00:00','snapshot_capture':s['captured_at'],'analyses':copy.deepcopy(a),'receipts':[{'message_id':1,'date':int(datetime.fromisoformat('2026-10-13T09:01:00+00:00').timestamp())}]}
   return s,r
+ def test_telegram_seconds_precision_and_strict_departure(self):
+  s,r=self.sample();s['captured_at']='2026-10-13T09:00:00.900000+00:00'
+  r.update(snapshot_capture=s['captured_at'],sent_at='2026-10-13T09:00:00+00:00')
+  r['receipts'][0]['date']=int(datetime.fromisoformat(r['sent_at']).timestamp())
+  self.assertEqual(select_sent([s],[r],'cotes'),s)
+  r['receipts'][0]['date']-=1
+  self.assertIsNone(select_sent([s],[r],'cotes'))
+  for at in ('2026-10-13T11:55:00+00:00','2026-10-13T11:55:01+00:00'):
+   r['sent_at']=at;r['receipts'][0]['date']=int(datetime.fromisoformat(at).timestamp())
+   self.assertIsNone(select_sent([s],[r],'cotes'))
  def test_partial_mixte_does_not_block_complete_profiles(self):
   s,r=self.sample()
   for k in ('statistique','cotes'):self.assertEqual(select_sent([s],[r],k),s)

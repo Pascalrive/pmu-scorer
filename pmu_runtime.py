@@ -1,6 +1,6 @@
 """Controles d'exploitation : rattrapage initial et date du bilan, sans changer les scores."""
 import csv
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -33,12 +33,22 @@ def assurer_initial(day, root=Path('resultats'), run=subprocess.run):
         raise RuntimeError(f'COLLECTE EN ECHEC : aucun CSV exploitable pour {day}')
 
 
-def date_bilan(now, explicit='', scheduled=False):
+def date_bilan(now, explicit='', scheduled=False, nightly=False, scheduled_at=''):
     if explicit:
         parsed = datetime.strptime(explicit, '%Y%m%d')
         if parsed.strftime('%Y%m%d') != explicit:
             raise ValueError('Date attendue : AAAAMMJJ')
         return explicit
+    if nightly:
+        # Anchor reruns to the creation of the scheduled run, not to the retry day.
+        anchor = datetime.fromisoformat(scheduled_at) if scheduled_at else now
+        if anchor.tzinfo is None:
+            raise ValueError('Horodatage de lancement sans fuseau')
+        anchor = anchor.astimezone(timezone.utc)
+        occurrence = anchor.replace(hour=20, minute=30, second=0, microsecond=0)
+        if occurrence > anchor:
+            occurrence -= timedelta(days=1)
+        return occurrence.astimezone(TZ).strftime('%Y%m%d')
     local = now.astimezone(TZ)
     # Le cron du bilan est le matin : toujours la journee civile precedente,
     # meme lorsque GitHub retarde le demarrage de plusieurs heures.
@@ -72,7 +82,9 @@ def main():
     elif mode == 'bilan':
         env = dict(os.environ)
         env['PMU_BILAN_DATE'] = date_bilan(now, env.get('PMU_BILAN_DATE_INPUT', ''),
-                                         env.get('PMU_SCHEDULED') == '1')
+                                         env.get('PMU_SCHEDULED') == '1',
+                                         env.get('PMU_NIGHTLY') == '1',
+                                         env.get('PMU_SCHEDULED_AT', ''))
         subprocess.run([sys.executable, 'pmu_results.py'], env=env, check=True)
     elif mode == 'diagnostic':
         for value in sys.argv[2:] or [day]:

@@ -1,4 +1,5 @@
 import copy,sys,unittest
+from datetime import datetime
 from pathlib import Path
 from decimal import Decimal
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -42,6 +43,8 @@ class TwoOfFourTests(unittest.TestCase):
   s={'race':race,'captured_at':'2026-10-19T10:00:00+00:00','eligible_before_departure':True,'analyses':a}
   self.assertIsNone(select_ticket([s],[],'statistique'))
   ledger=[{'delivery':'SENT','sent_at':'2026-10-19T10:01:00+00:00','snapshot_capture':s['captured_at'],'analyses':copy.deepcopy(a)}]
+  self.assertIsNone(select_ticket([s],ledger,'statistique'))
+  ledger[0]['receipts']=[{'message_id':1,'date':int(datetime.fromisoformat(ledger[0]['sent_at']).timestamp())}]
   self.assertIsNotNone(select_ticket([s],ledger,'statistique'))
   ledger[0]['sent_at']='2026-10-19T12:01:00+00:00'
   self.assertIsNone(select_ticket([s],ledger,'statistique'))
