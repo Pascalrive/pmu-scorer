@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C4 — PRIX DE SAINT-GEORGES DE DIDONNE
 
-Collecte : 2026-12-05T13:06:31.316252+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-05T13:17:37.370053+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-05/paris-vincennes/425521_prix-de-saint-georges-de-didonne.html) | 13 JACK DES ASS (cote 5.2) | 15 JASMINE DE VAU (cote 3.6) | 6 JOKER GES (cote 7.7) | 10 IMAGE D'ATALANTE (cote 12.0) | 11 JERENAL D'HAMELINE (cote 8.9) | 5 INTERIM BOY (cote 8.3) — Outsider ; 4 JOUR ET NUIT (cote 18.0) — Outsider ; 2 JUST BEAUTIFUL (cote 27.0) — Outsider ; 2 JUST BEAUTIFUL (cote 27.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-05/paris-vincennes/425521_prix-de-saint-georges-de-didonne.html) | 13 JACK DES ASS (cote 5.2) | 15 JASMINE DE VAU (cote 3.6) | 11 JERENAL D'HAMELINE (cote 8.9) | 3 JUANA DE SEY (cote 20.0) | 6 JOKER GES (cote 7.7) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 13 JACK DES ASS (cote 5.2) | 15 JASMINE DE VAU (cote 3.6) | 10 IMAGE D'ATALANTE (cote 12.0) | 6 JOKER GES (cote 7.7) | 11 JERENAL D'HAMELINE (cote 8.9) | 2 JUST BEAUTIFUL (cote 27.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 13 JACK DES ASS (cote 5.2) | 15 JASMINE DE VAU (cote 3.6) | 11 JERENAL D'HAMELINE (cote 8.9) | 6 JOKER GES (cote 7.7) | 4 JOUR ET NUIT (cote 18.0) | 4 JOUR ET NUIT (cote 18.0) — Outsider ; 10 IMAGE D'ATALANTE (cote 12.0) — Outsider ; 5 INTERIM BOY (cote 8.3) — Outsider ; 3 JUANA DE SEY (cote 20.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 6 JOKER GES (cote 7.7) | 13 JACK DES ASS (cote 5.2) | 15 JASMINE DE VAU (cote 3.6) | 5 INTERIM BOY (cote 8.3) | 11 JERENAL D'HAMELINE (cote 8.9) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-05/paris-vincennes/425521_prix-de-saint-georges-de-didonne.html) | 13 JACK DES ASS (cote 5.1) | 15 JASMINE DE VAU (cote 3.6) | 6 JOKER GES (cote 7.5) | 10 IMAGE D'ATALANTE (cote 12.0) | 11 JERENAL D'HAMELINE (cote 8.9) | 5 INTERIM BOY (cote 8.4) — Outsider ; 4 JOUR ET NUIT (cote 19.0) — Outsider ; 2 JUST BEAUTIFUL (cote 28.0) — Outsider ; 2 JUST BEAUTIFUL (cote 28.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-05/paris-vincennes/425521_prix-de-saint-georges-de-didonne.html) | 13 JACK DES ASS (cote 5.1) | 15 JASMINE DE VAU (cote 3.6) | 11 JERENAL D'HAMELINE (cote 8.9) | 3 JUANA DE SEY (cote 20.0) | 6 JOKER GES (cote 7.5) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 13 JACK DES ASS (cote 5.1) | 15 JASMINE DE VAU (cote 3.6) | 10 IMAGE D'ATALANTE (cote 12.0) | 6 JOKER GES (cote 7.5) | 11 JERENAL D'HAMELINE (cote 8.9) | 2 JUST BEAUTIFUL (cote 28.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 13 JACK DES ASS (cote 5.1) | 15 JASMINE DE VAU (cote 3.6) | 11 JERENAL D'HAMELINE (cote 8.9) | 6 JOKER GES (cote 7.5) | 4 JOUR ET NUIT (cote 19.0) | 4 JOUR ET NUIT (cote 19.0) — Outsider ; 10 IMAGE D'ATALANTE (cote 12.0) — Outsider ; 5 INTERIM BOY (cote 8.4) — Outsider ; 3 JUANA DE SEY (cote 20.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 6 JOKER GES (cote 7.5) | 13 JACK DES ASS (cote 5.1) | 15 JASMINE DE VAU (cote 3.6) | 5 INTERIM BOY (cote 8.4) | 11 JERENAL D'HAMELINE (cote 8.9) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,9 +21,9 @@ Collecte : 2026-12-05T13:06:31.316252+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 13 JACK DES ASS (cote 5.2) | 5 |
+| 13 JACK DES ASS (cote 5.1) | 5 |
 | 15 JASMINE DE VAU (cote 3.6) | 5 |
-| 6 JOKER GES (cote 7.7) | 5 |
+| 6 JOKER GES (cote 7.5) | 5 |
 | 11 JERENAL D'HAMELINE (cote 8.9) | 5 |
 | 10 IMAGE D'ATALANTE (cote 12.0) | 2 |
 
