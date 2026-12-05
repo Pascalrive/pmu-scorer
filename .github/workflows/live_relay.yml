@@ -1,0 +1,38 @@
+name: Relais courts des controles PMU
+on:
+  schedule:
+    - cron: '5,35 7-22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'operations/live_relay.py'
+      - 'test_pmu_relay.py'
+      - '.github/workflows/live_relay.yml'
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: pmu-live-relay
+  cancel-in-progress: false
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Exiger un depot public
+        env:
+          REPOSITORY_PRIVATE: ${{ github.event.repository.private }}
+        run: test "$REPOSITORY_PRIVATE" = false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tester les relais sans envoi
+        run: python -m unittest test_pmu_relay -v
+      - name: Session bornee et passage de relais
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m operations.live_relay

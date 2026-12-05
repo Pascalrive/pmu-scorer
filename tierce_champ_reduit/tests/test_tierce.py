@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 from tierce_champ_reduit.model import ARMS, confirmed, prepare, settle, tickets, totals
-from tierce_champ_reduit.run import deliver, tierce_courses, course_states, process_course, reports, write, message_parts
+from tierce_champ_reduit.run import deliver, tierce_courses, course_states, process_course, reports, write, message_parts, refresh_reports
 
 NOW = datetime(2026, 11, 19, 12, 30, tzinfo=timezone.utc)
 
@@ -90,6 +90,22 @@ class SelectionTests(unittest.TestCase):
 
 
 class SettlementTests(unittest.TestCase):
+    def test_prior_day_report_updated_after_late_settlement(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp); day = '2026-11-19'; today = '2026-11-20'
+            r = record(); ledger = {'date': day, 'records': [r], 'courses': {}}
+            write(root/day/'journal.json', ledger)
+            write(root/today/'journal.json', {'date': today, 'records': [], 'courses': {}})
+            reports(root, day)
+            self.assertIn('EN ATTENTE', (root/day/'bilan_du_jour.txt').read_text())
+            r['result'] = settle(r, official())
+            write(root/day/'journal.json', ledger)
+            refresh_reports(root, today)
+            text = (root/day/'bilan_du_jour.txt').read_text()
+            self.assertIn('REGLE', text)
+            self.assertIn('200.00', text)
+            self.assertIn(today, (root/'README.md').read_text())
+
     def test_base_wins_one_ordre_one_desordre(self):
         result = settle(record(), official())
         self.assertEqual(result['returns_cents'], 23000)

@@ -7,6 +7,7 @@ from decimal import Decimal
 from pathlib import Path
 from analyses import VERSION_ANALYSES,STAKE_EUR
 from collector import Fetcher,API,norm
+from delivery import confirmed_timing
 
 def combo(row):
  v=row.get('combinaison',[])
@@ -57,11 +58,7 @@ def select_sent(snaps,ledger,profile_id):
   for r in ledger:
    if simplified(s['race']) and r.get('financial_profiles') != ['cotes']:continue
    if r.get('delivery')!='SENT' or r.get('snapshot_capture')!=s['captured_at'] or r.get('analyses')!=a:continue
-   try:
-    sent=datetime.fromisoformat(r['sent_at']);receipts=r.get('receipts',[])
-    if not receipts or not captured<=sent<departure:continue
-    if not all(x.get('message_id') and captured.timestamp()//1<=x['date']<departure.timestamp() for x in receipts):continue
-   except (KeyError,TypeError,ValueError):continue
+   if not confirmed_timing(s,r):continue
    valid.append(s);break
  return max(valid,key=lambda s:datetime.fromisoformat(s['captured_at'])) if valid else None
 

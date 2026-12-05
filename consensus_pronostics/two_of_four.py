@@ -5,6 +5,7 @@ from collections import defaultdict
 from datetime import date,datetime,timezone
 from decimal import Decimal,InvalidOperation
 from pathlib import Path
+from delivery import confirmed_timing
 
 START='2026-10-19'
 VERSION='2sur4-v1-2026-10-19'
@@ -55,12 +56,12 @@ def select_ticket(snaps,ledger,profile):
     valid=[]
     for s in snaps:
         if simplified(s['race']):continue
-        if s['race']['date']<START or not s.get('eligible_before_departure') or s['captured_at']>=s['race']['departure']:continue
+        if s['race']['date']<START or not s.get('eligible_before_departure'):continue
         ts=s.get('analyses',{}).get('two_of_four',[])
         t=next((t for t in ts if t['profile']==profile and t.get('version')==VERSION and t.get('qualified')),None)
         if not t:continue
-        if any(r.get('delivery')=='SENT' and r.get('sent_at','9999')<s['race']['departure'] and r.get('snapshot_capture')==s['captured_at'] and r.get('analyses')==s.get('analyses') for r in ledger):valid.append((s,t))
-    return max(valid,key=lambda pair:pair[0]['captured_at']) if valid else None
+        if any(confirmed_timing(s,r) and r.get('analyses')==s.get('analyses') for r in ledger):valid.append((s,t))
+    return max(valid,key=lambda pair:datetime.fromisoformat(pair[0]['captured_at'])) if valid else None
 
 def evaluate(root):
     from collector import Fetcher,API,norm

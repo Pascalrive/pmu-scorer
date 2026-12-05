@@ -207,6 +207,7 @@ jobs:
       (github.event_name == 'schedule' && github.event.schedule == '30 20 * * *')
     permissions:
       contents: write
+      actions: read
 
     steps:
       - uses: actions/checkout@v4
@@ -225,9 +226,15 @@ jobs:
           TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PMU_BILAN_DATE_INPUT: ${{ inputs.date_bilan }}
-          PMU_SCHEDULED: '0'  # bilan du soir : journee en cours, pas la veille
+          PMU_NIGHTLY: ${{ github.event_name == 'schedule' && '1' || '0' }}
+          GH_TOKEN: ${{ github.token }}
           PMU_DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
-        run: python pmu_runtime.py bilan
+        run: |
+          if [ "$PMU_NIGHTLY" = '1' ]; then
+            export PMU_SCHEDULED_AT="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)"
+            test -n "$PMU_SCHEDULED_AT"
+          fi
+          python pmu_runtime.py bilan
       - name: Archiver le bilan et ses sources officielles
         if: always()
         uses: actions/upload-artifact@v4
