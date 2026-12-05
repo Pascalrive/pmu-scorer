@@ -17,7 +17,10 @@ ACTIVE = {'queued', 'in_progress', 'waiting', 'pending', 'requested'}
 
 
 def github(path, payload=None):
-    request = Request('https://api.github.com/repos/' + os.environ['GITHUB_REPOSITORY'] + '/' + path,
+    url = 'https://api.github.com/repos/' + os.environ['GITHUB_REPOSITORY']
+    if path:
+        url += '/' + path
+    request = Request(url,
         data=json.dumps(payload).encode() if payload is not None else None,
         headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
                  'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})

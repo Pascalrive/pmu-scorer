@@ -1,4 +1,5 @@
 from datetime import datetime, timedelta
+import os
 import unittest
 from unittest.mock import Mock, patch
 
@@ -13,6 +14,18 @@ class RelayTests(unittest.TestCase):
         return {'programme': {'reunions': [{'numOfficiel': 1, 'pays': {'code': country}, 'courses': [{
             'heureDepart': (self.now + timedelta(minutes=minutes)).timestamp()*1000,
             'paris': [{'typePari': m} for m in ('E_TIERCE', 'E_QUINTE_PLUS', 'E_COUPLE_ORDRE')]}]}]}}
+
+    def test_repository_url_has_no_trailing_slash(self):
+        response = Mock()
+        response.__enter__ = Mock(return_value=response)
+        response.__exit__ = Mock(return_value=False)
+        with patch.dict(os.environ, {'GITHUB_REPOSITORY': 'owner/repo', 'GH_TOKEN': 'test-token'}), \
+             patch.object(relay, 'urlopen', return_value=response) as fetch, \
+             patch.object(relay.json, 'load', return_value={'private': False}):
+            relay.github('')
+            self.assertEqual(fetch.call_args.args[0].full_url, 'https://api.github.com/repos/owner/repo')
+            relay.github('actions/workflows/x.yml/runs')
+            self.assertEqual(fetch.call_args.args[0].full_url, 'https://api.github.com/repos/owner/repo/actions/workflows/x.yml/runs')
 
     def test_only_active_accounts_and_useful_windows(self):
         workflows = {w for w, _, _ in relay.targets(self.programme(), self.now)}
