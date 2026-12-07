@@ -1,0 +1,39 @@
+name: Reprise du relais PMU apres interruption
+on:
+  workflow_run:
+    workflows: ['Relais courts des controles PMU']
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '19,49 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/live_relay_recovery.yml'
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: pmu-live-relay-recovery
+  cancel-in-progress: false
+jobs:
+  recovery:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Exiger un depot public
+        env:
+          REPOSITORY_PRIVATE: ${{ github.event.repository.private }}
+        run: test "$REPOSITORY_PRIVATE" = false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reprendre seulement si aucun relais ne tourne
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m operations.live_relay --recover

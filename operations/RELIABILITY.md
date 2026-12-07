@@ -1,4 +1,4 @@
-# Contrôles et bilans — correctifs du 5 décembre 2026
+# Contrôles et bilans — correctifs des 5 et 7 décembre 2026
 
 Les règles de pari, plafonds, périodes d'essai et comptes restent inchangés.
 
@@ -17,8 +17,28 @@ la durée du contrôle et l'attente éventuelle chez GitHub. Ces intervalles son
 des demandes de lancement, pas une garantie de délai du service GitHub.
 Chaque programme conserve son verrou de concurrence, sa validation pré-départ,
 sa vérification des sources et sa comptabilisation uniquement avec reçu.
-Le relais s'arrête après la dernière fenêtre utile, au plus tard à minuit Paris.
+Après la dernière fenêtre utile, le relais reste en veille sans lancer les
+programmes de pari. Les sessions continuent pendant la nuit : aucune collecte
+PMU avant 08h00 Paris, mais passage de relais conservé pour le lendemain. À chaque
+changement de date, le programme de la veille est effacé de la mémoire du relais.
+Entre 08h00 et 10h00, l'initialisation scorer et les aperçus Tony/Consensus sont
+relancés si nécessaire, avec au moins une heure entre deux demandes et aucun
+double lancement d'un workflow déjà actif. Les contrôles proches des courses
+priment sur cette initialisation.
 Il ne contient aucun secret Telegram, ne choisit aucun cheval et ne crée aucun pari.
+
+`live_relay_recovery.yml` contrôle la fin de chaque session : si aucun successeur
+ne tourne ou n'attend, il relance le relais, y compris après échec, annulation
+ou interruption. Il vérifie que le dépôt est public et respecte la désactivation
+manuelle du workflow de relais. Son propre cron constitue un secours supplémentaire.
+Il n'écoute pas ses propres fins d'exécution. Les deux workflows restent sur
+`ubuntu-latest`, sans service externe payant ni nouveaux paris nocturnes.
+
+Une publication de code utilise une première session de deux minutes pour
+vérifier rapidement la transmission ; les suivantes durent environ huit minutes.
+Chaque passage journalise `RELAY_HEARTBEAT` avec la date et l'état effectif
+(veille, contrôles ou erreur), afin qu'un run vert ne soit pas confondu avec
+un pronostic effectivement envoyé.
 
 Si l'API PMU est momentanément indisponible, le relais attend le prochain passage
 sans inventer de programme. Les erreurs de dispatch restent visibles dans les logs.

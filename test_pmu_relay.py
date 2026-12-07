@@ -99,6 +99,90 @@ class RelayTests(unittest.TestCase):
             dispatch.assert_called_once()
             self.assertEqual(dispatch.call_args.args[0], relay.SELF)
 
+    def test_morning_initializes_without_a_nearby_race(self):
+        now = self.now.replace(hour=9)
+        choices = relay.initial_targets(self.programme(120), now)
+        self.assertIn(('pmu_daily.yml', {'job': 'scorer'}, 3600), choices)
+        self.assertIn(('comparaison_r1.yml', {}, 3600), choices)
+        self.assertIn(('consensus_pronostics.yml', {}, 3600), choices)
+        self.assertFalse(any('tony_artillan_' in w for w, _, _ in choices))
+        self.assertEqual(relay.initial_targets(self.programme(), now.replace(hour=3)), [])
+
+    def test_morning_and_live_control_do_not_dispatch_same_workflow_twice(self):
+        now = self.now.replace(hour=9)
+        with patch.object(relay, 'targets', return_value=[('pmu_daily.yml', {'job':'notifier'},120)]), \
+             patch.object(relay, 'dispatch_if_ready') as dispatch:
+            relay.tick(self.programme(), now)
+            pmu = [c for c in dispatch.call_args_list if c.args[0] == 'pmu_daily.yml']
+            self.assertEqual(len(pmu), 1)
+            self.assertEqual(pmu[0].args[1], {'job':'notifier'})
+
+    def test_verification_push_does_not_replace_morning_collection(self):
+        run = {'id':1, 'event':'push', 'status':'completed', 'created_at':self.now.isoformat()}
+        api = Mock(return_value={'workflow_runs':[run]})
+        self.assertTrue(relay.dispatch_if_ready('pmu_daily.yml', {'job':'scorer'}, self.now, 3600, api=api))
+        run['status'] = 'in_progress'
+        self.assertFalse(relay.dispatch_if_ready('pmu_daily.yml', {'job':'scorer'}, self.now, 3600, api=api))
+
+    def test_overnight_watch_does_not_collect_or_stop_the_chain(self):
+        night = self.now.replace(hour=2)
+        with patch.object(relay, 'github', return_value={'private': False}), \
+             patch.object(relay, 'datetime') as clock, \
+             patch.object(relay, 'urlopen') as fetch, \
+             patch.object(relay.time, 'monotonic', side_effect=[0,480]), \
+             patch.object(relay, 'tick') as tick, \
+             patch.object(relay, 'dispatch_if_ready') as dispatch:
+            clock.now.return_value = night
+            relay.main()
+            fetch.assert_not_called(); tick.assert_not_called()
+            dispatch.assert_called_once()
+
+    def test_date_rollover_fetches_the_new_day_programme(self):
+        tomorrow = (self.now + timedelta(days=1)).replace(hour=8)
+        response = Mock(); response.__enter__ = Mock(return_value=response); response.__exit__ = Mock(return_value=False)
+        with patch.object(relay, 'github', return_value={'private': False}), \
+             patch.object(relay, 'datetime') as clock, \
+             patch.object(relay, 'urlopen', return_value=response) as fetch, \
+             patch.object(relay.json, 'load', return_value=self.programme()), \
+             patch.object(relay.time, 'monotonic', side_effect=[0,480]), \
+             patch.object(relay, 'dispatch_if_ready') as dispatch:
+            clock.now.side_effect = [self.now.replace(hour=23), tomorrow, tomorrow]
+            relay.main()
+            self.assertTrue(fetch.call_args.args[0].endswith('06122026'))
+            dispatch.assert_called_once()
+
+    def test_closed_meeting_keeps_the_overnight_handoff(self):
+        response = Mock(); response.__enter__ = Mock(return_value=response); response.__exit__ = Mock(return_value=False)
+        with patch.object(relay, 'github', return_value={'private': False}), \
+             patch.object(relay, 'datetime') as clock, \
+             patch.object(relay, 'urlopen', return_value=response), \
+             patch.object(relay.json, 'load', return_value=self.programme(-120)), \
+             patch.object(relay.time, 'monotonic', side_effect=[0,480]), \
+             patch.object(relay, 'tick') as tick, \
+             patch.object(relay, 'dispatch_if_ready') as dispatch:
+            clock.now.return_value = self.now
+            relay.main()
+            tick.assert_not_called(); dispatch.assert_called_once()
+
+    def test_recovery_restarts_cancelled_or_failed_session(self):
+        for conclusion in ('cancelled', 'failure', 'timed_out', 'success'):
+            api = Mock(side_effect=[{'private':False}, {'state':'active'},
+                       {'workflow_runs':[{'id':1,'status':'completed','conclusion':conclusion}]}, None])
+            self.assertTrue(relay.recover(api, self.now))
+            self.assertEqual(api.call_args.args[1], {'ref':'main','inputs':{}})
+
+    def test_recovery_respects_running_session_and_explicit_disable(self):
+        api = Mock(side_effect=[{'private':False}, {'state':'active'},
+                   {'workflow_runs':[{'id':1,'status':'queued'}]}])
+        self.assertFalse(relay.recover(api, self.now)); self.assertEqual(api.call_count,3)
+        api = Mock(side_effect=[{'private':False}, {'state':'disabled_manually'}])
+        self.assertFalse(relay.recover(api, self.now)); self.assertEqual(api.call_count,2)
+
+    def test_recovery_refuses_private_repository(self):
+        api = Mock(return_value={'private':True})
+        with self.assertRaises(RuntimeError): relay.recover(api, self.now)
+        self.assertEqual(api.call_count,1)
+
 
 class NightlyDateTests(unittest.TestCase):
     def test_midnight_delay_and_same_evening_use_same_date(self):
