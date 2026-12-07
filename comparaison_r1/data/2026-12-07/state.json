@@ -584,7 +584,8 @@
           "new": "2026-12-07T13:57:00+01:00",
           "checked_at": "2026-12-07T13:36:28.379600+01:00"
         }
-      ]
+      ],
+      "settlement_error": "JSONDecodeError"
     },
     {
       "date": "2026-12-07",
@@ -1089,9 +1090,175 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-07T13:57:55.380642+01:00",
+          "groups": {
+            "accord_4_sur_4": {
+              "number": 12,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 12,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+turfin+zeturf": {
+              "number": 12,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 12,
+              "name": "OURAGAN DE BEYLEV",
+              "source_url": "https://turfin.fr/course/2026-12-07/r1c2-vincennes-prix-de-gex",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Gex",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-07/r1c2-vincennes-prix-de-gex",
+                "sha256": "66cb1e242c24304f746d41a64866b4cf9f0f23cf05993bca411106b14402d180",
+                "file": "preuves/66cb1e242c24304f746d41a64866b4cf9f0f23cf05993bca411106b14402d180.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
+                "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+                "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
+              },
+              "captured_at": "2026-12-07T13:57:33.408244+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647553000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 12,
+              "name": "OURAGAN DE BEYLEV",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE GEX",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
+                "sha256": "2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61",
+                "file": "preuves/2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
+                "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+                "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
+              },
+              "captured_at": "2026-12-07T13:57:34.901157+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647553000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 12,
+              "name": "OURAGAN DE BEYLEV",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE GEX",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
+                "sha256": "2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61",
+                "file": "preuves/2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
+                "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+                "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
+              },
+              "captured_at": "2026-12-07T13:57:34.953459+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647553000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 12,
+              "name": "OURAGAN DE BEYLEV",
+              "source_url": "https://www.geny.com/course/1703049-2026-12-07-vincennes-prix-de-gex/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Gex",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703049-2026-12-07-vincennes-prix-de-gex/partants-pronostics",
+                "sha256": "6de76faa19a56ce6b1150039bff270bc5fbd217c951e31e0b2bff9cf668c25b5",
+                "file": "preuves/6de76faa19a56ce6b1150039bff270bc5fbd217c951e31e0b2bff9cf668c25b5.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
+                "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+                "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
+              },
+              "captured_at": "2026-12-07T13:57:55.380575+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647553000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ],
-      "final_check_started_at": "2026-12-07T13:52:32.514483+01:00",
+      "final_check_started_at": "2026-12-07T13:57:31.248838+01:00",
       "source_checks": {
         "turfin": {
           "url": "https://turfin.fr/course/2026-12-07/r1c2-vincennes-prix-de-gex",
@@ -1115,7 +1282,7 @@
         }
       },
       "groups_frozen_at": "2026-12-07T13:32:24.541847+01:00",
-      "final_check_completed_at": "2026-12-07T13:52:32.981479+01:00"
+      "final_check_completed_at": "2026-12-07T13:57:31.709653+01:00"
     },
     {
       "date": "2026-12-07",
@@ -1427,6 +1594,159 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 3.5,
                 "dateRapport": 1796643955000,
+                "favoris": false,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-07T13:58:15.515824+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 9,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_geny+zeturf": {
+              "number": 9,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 3,
+              "name": "NEVADA HAUFOR",
+              "source_url": "https://turfin.fr/course/2026-12-07/r1c3-vincennes-prix-de-la-reole",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De La Reole",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-07/r1c3-vincennes-prix-de-la-reole",
+                "sha256": "7cc9c22120601205153ee3481284fe418019c5853f1ebefde242a7d7e31ddc5e",
+                "file": "preuves/7cc9c22120601205153ee3481284fe418019c5853f1ebefde242a7d7e31ddc5e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
+                "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+                "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
+              },
+              "captured_at": "2026-12-07T13:57:56.798786+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -3.84,
+                "dateRapport": 1796647555000,
+                "favoris": true,
+                "numPmu1": 3,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 12,
+              "name": "NEW BOOST",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE LA REOLE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
+                "sha256": "a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7",
+                "file": "preuves/a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
+                "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+                "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
+              },
+              "captured_at": "2026-12-07T13:57:57.218995+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 18.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 1.65,
+                "dateRapport": 1796647555000,
+                "favoris": false,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 9,
+              "name": "NORMAN DE BLARY",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE LA REOLE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
+                "sha256": "a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7",
+                "file": "preuves/a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
+                "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+                "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
+              },
+              "captured_at": "2026-12-07T13:57:57.270728+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 2.08,
+                "dateRapport": 1796647555000,
+                "favoris": false,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 9,
+              "name": "NORMAN DE BLARY",
+              "source_url": "https://www.geny.com/course/1703055-2026-12-07-vincennes-prix-de-la-reole/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de la Réole",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703055-2026-12-07-vincennes-prix-de-la-reole/partants-pronostics",
+                "sha256": "a37054bbc4d41eaaf225cc07b5684bb952847b5e797705408c96a2bc9d4c393f",
+                "file": "preuves/a37054bbc4d41eaaf225cc07b5684bb952847b5e797705408c96a2bc9d4c393f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
+                "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+                "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
+              },
+              "captured_at": "2026-12-07T13:58:15.515754+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 2.08,
+                "dateRapport": 1796647555000,
                 "favoris": false,
                 "numPmu1": 9,
                 "grossePrise": false
@@ -1752,6 +2072,159 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-07T13:58:35.444871+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 3,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_geny+zeturf": {
+              "number": 3,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 11,
+              "name": "OBJECTION AR",
+              "source_url": "https://turfin.fr/course/2026-12-07/r1c4-vincennes-prix-des-camelias",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Des Camelias",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-07/r1c4-vincennes-prix-des-camelias",
+                "sha256": "997be64780165fe40457b7434f912d68ce1e5de24a7e3f0ee660940d45732a0a",
+                "file": "preuves/997be64780165fe40457b7434f912d68ce1e5de24a7e3f0ee660940d45732a0a.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
+                "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+                "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
+              },
+              "captured_at": "2026-12-07T13:58:16.703539+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 10.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 6.38,
+                "dateRapport": 1796647518000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 6,
+              "name": "OBLADI OBLADA",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES CAMELIAS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
+                "sha256": "01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da",
+                "file": "preuves/01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
+                "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+                "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
+              },
+              "captured_at": "2026-12-07T13:58:17.122104+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.4,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647518000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 3,
+              "name": "OLADYLADYLAY",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES CAMELIAS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
+                "sha256": "01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da",
+                "file": "preuves/01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
+                "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+                "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
+              },
+              "captured_at": "2026-12-07T13:58:17.171441+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.0,
+                "dateRapport": 1796647518000,
+                "favoris": false,
+                "numPmu1": 3,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 3,
+              "name": "OLADYLADYLAY",
+              "source_url": "https://www.geny.com/course/1703052-2026-12-07-vincennes-prix-des-camelias/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix des Camélias",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703052-2026-12-07-vincennes-prix-des-camelias/partants-pronostics",
+                "sha256": "ca2156d163c5e72570d032ba65a7af3ecc2c505523e7dde919de01aa8c23cd9a",
+                "file": "preuves/ca2156d163c5e72570d032ba65a7af3ecc2c505523e7dde919de01aa8c23cd9a.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
+                "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+                "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
+              },
+              "captured_at": "2026-12-07T13:58:35.444802+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.0,
+                "dateRapport": 1796647518000,
+                "favoris": false,
+                "numPmu1": 3,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -2065,6 +2538,159 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 4.34,
                 "dateRapport": 1796643914000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-07T13:58:56.122250+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 2,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_geny+zeturf": {
+              "number": 2,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 5,
+              "name": "MITRI SALIBA",
+              "source_url": "https://turfin.fr/course/2026-12-07/r1c5-vincennes-prix-de-magny-en-vexin",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Magny En Vexin",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-07/r1c5-vincennes-prix-de-magny-en-vexin",
+                "sha256": "5a90c99b907e13ccfe3f54ec3bca5ada2d1b04a7427c0f7c15b77188494241c3",
+                "file": "preuves/5a90c99b907e13ccfe3f54ec3bca5ada2d1b04a7427c0f7c15b77188494241c3.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
+                "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+                "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
+              },
+              "captured_at": "2026-12-07T13:58:36.764753+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 9.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -2.04,
+                "dateRapport": 1796647514000,
+                "favoris": false,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 11,
+              "name": "MARIEKE'S BOY",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE MAGNY-EN-VEXIN",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
+                "sha256": "40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f",
+                "file": "preuves/40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
+                "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+                "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
+              },
+              "captured_at": "2026-12-07T13:58:37.193128+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 21.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -3.52,
+                "dateRapport": 1796647514000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 2,
+              "name": "MYSTIC HAUFOR",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE MAGNY-EN-VEXIN",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
+                "sha256": "40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f",
+                "file": "preuves/40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
+                "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+                "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
+              },
+              "captured_at": "2026-12-07T13:58:37.244675+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -4.16,
+                "dateRapport": 1796647514000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 2,
+              "name": "MYSTIC HAUFOR",
+              "source_url": "https://www.geny.com/course/1703054-2026-12-07-vincennes-prix-de-magny-en-vexin/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Magny-en-Vexin",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703054-2026-12-07-vincennes-prix-de-magny-en-vexin/partants-pronostics",
+                "sha256": "54c037daedc9a883490560437bb288ad7b6acf219604569b3345065899751aa1",
+                "file": "preuves/54c037daedc9a883490560437bb288ad7b6acf219604569b3345065899751aa1.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
+                "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+                "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
+              },
+              "captured_at": "2026-12-07T13:58:56.122172+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -4.16,
+                "dateRapport": 1796647514000,
                 "favoris": true,
                 "numPmu1": 2,
                 "grossePrise": false
@@ -2410,6 +3036,169 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-07T13:59:15.238758+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 11,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 11,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+zeturf": {
+              "number": 11,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 7,
+              "name": "MATISSE DU PONT",
+              "source_url": "https://turfin.fr/course/2026-12-07/r1c6-vincennes-prix-de-cheroy",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Cheroy",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-07/r1c6-vincennes-prix-de-cheroy",
+                "sha256": "04e20e92aec1dd356f047e45e7ed794152c77a4973e56dd6246e43099eb4fd82",
+                "file": "preuves/04e20e92aec1dd356f047e45e7ed794152c77a4973e56dd6246e43099eb4fd82.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
+                "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+                "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
+              },
+              "captured_at": "2026-12-07T13:58:57.548699+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 7.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647501000,
+                "favoris": false,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 11,
+              "name": "MISTIGRI JIBE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE CHEROY",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
+                "sha256": "de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7",
+                "file": "preuves/de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
+                "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+                "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
+              },
+              "captured_at": "2026-12-07T13:58:57.972391+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647501000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 11,
+              "name": "MISTIGRI JIBE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE CHEROY",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
+                "sha256": "de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7",
+                "file": "preuves/de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
+                "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+                "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
+              },
+              "captured_at": "2026-12-07T13:58:58.022412+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647501000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 11,
+              "name": "MISTIGRI JIBE",
+              "source_url": "https://www.geny.com/course/1703051-2026-12-07-vincennes-prix-de-cheroy/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Cheroy",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703051-2026-12-07-vincennes-prix-de-cheroy/partants-pronostics",
+                "sha256": "9c980a4b605a8fb86cc844c06bd8521cefbca09e42da7c50c1f34a0a87c6a392",
+                "file": "preuves/9c980a4b605a8fb86cc844c06bd8521cefbca09e42da7c50c1f34a0a87c6a392.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
+                "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+                "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
+              },
+              "captured_at": "2026-12-07T13:59:15.238689+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647501000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -2729,6 +3518,159 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-07T13:59:35.316886+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 6,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_geny+zeturf": {
+              "number": 6,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 10,
+              "name": "INSERT BOY",
+              "source_url": "https://turfin.fr/course/2026-12-07/r1c7-vincennes-prix-des-alpes",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Des Alpes",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-07/r1c7-vincennes-prix-des-alpes",
+                "sha256": "b89abc2ed5d4c5151a1bf693fb2d53aa09b4ef1487fdf7150b04fd8205f34d5f",
+                "file": "preuves/b89abc2ed5d4c5151a1bf693fb2d53aa09b4ef1487fdf7150b04fd8205f34d5f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
+                "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+                "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
+              },
+              "captured_at": "2026-12-07T13:59:16.712077+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 12.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 1.62,
+                "dateRapport": 1796647520000,
+                "favoris": false,
+                "numPmu1": 10,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 9,
+              "name": "JADE RENARDIER",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES ALPES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
+                "sha256": "c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a",
+                "file": "preuves/c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
+                "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+                "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
+              },
+              "captured_at": "2026-12-07T13:59:17.156528+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 8.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 2.56,
+                "dateRapport": 1796647520000,
+                "favoris": false,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 6,
+              "name": "JOVIAL HAUFOR",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES ALPES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
+                "sha256": "c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a",
+                "file": "preuves/c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
+                "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+                "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
+              },
+              "captured_at": "2026-12-07T13:59:17.208476+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 3.84,
+                "dateRapport": 1796647520000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 6,
+              "name": "JOVIAL HAUFOR",
+              "source_url": "https://www.geny.com/course/1703053-2026-12-07-vincennes-prix-des-alpes/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix des Alpes",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703053-2026-12-07-vincennes-prix-des-alpes/partants-pronostics",
+                "sha256": "ee6c592c7499eb5055c37f3d1981c98b84bee8a51324a66beec294208dc17eed",
+                "file": "preuves/ee6c592c7499eb5055c37f3d1981c98b84bee8a51324a66beec294208dc17eed.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
+                "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+                "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
+              },
+              "captured_at": "2026-12-07T13:59:35.316797+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 3.84,
+                "dateRapport": 1796647520000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -3018,6 +3960,144 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-07T13:59:55.314389+01:00",
+          "groups": {},
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 6,
+              "name": "KEIGHT BLESS",
+              "source_url": "https://turfin.fr/course/2026-12-07/r1c8-vincennes-prix-de-brassac-les-mines",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Brassac Les Mines",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-07/r1c8-vincennes-prix-de-brassac-les-mines",
+                "sha256": "cf4ce2e573eeeee98ea5b5163ef8ae68299478879bef7c5c6e8eda02447822db",
+                "file": "preuves/cf4ce2e573eeeee98ea5b5163ef8ae68299478879bef7c5c6e8eda02447822db.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
+                "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+                "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
+              },
+              "captured_at": "2026-12-07T13:59:36.627611+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 3.92,
+                "dateRapport": 1796647541000,
+                "favoris": false,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 6,
+              "name": "KEIGHT BLESS",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE BRASSAC-LES-MINES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
+                "sha256": "faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796",
+                "file": "preuves/faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
+                "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+                "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
+              },
+              "captured_at": "2026-12-07T13:59:38.057209+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 3.92,
+                "dateRapport": 1796647541000,
+                "favoris": false,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 7,
+              "name": "INDY BOY (DEN)",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE BRASSAC-LES-MINES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
+                "sha256": "faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796",
+                "file": "preuves/faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
+                "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+                "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
+              },
+              "captured_at": "2026-12-07T13:59:38.109615+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647541000,
+                "favoris": true,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 7,
+              "name": "INDY BOY (DEN)",
+              "source_url": "https://www.geny.com/course/1703050-2026-12-07-vincennes-prix-de-brassac-les-mines/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Brassac-les-Mines",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703050-2026-12-07-vincennes-prix-de-brassac-les-mines/partants-pronostics",
+                "sha256": "7ac706fad0824ae02010735f00910ec3ba28ab5a78cf3c88901d16898f0ceb98",
+                "file": "preuves/7ac706fad0824ae02010735f00910ec3ba28ab5a78cf3c88901d16898f0ceb98.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
+                "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+                "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
+              },
+              "captured_at": "2026-12-07T13:59:55.314303+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1796647541000,
+                "favoris": true,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     }
@@ -3025,174 +4105,8 @@
   "notifications": [],
   "morning_preview": {
     "version": 7,
-    "captured_at": "2026-12-07T12:49:16.598212+01:00",
+    "captured_at": "2026-12-07T13:59:55.314459+01:00",
     "races": [
-      {
-        "date": "2026-12-07",
-        "id": "R1C1",
-        "c": 1,
-        "title": "PRIX LES MATHES-LA PALMYRE",
-        "departure": "2026-12-07T13:55:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 16,
-            "name": "LORD TURGOT",
-            "source_url": "https://turfin.fr/course/2026-12-07/r1c1-vincennes-prix-les-mathes-la-palmyre",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Les Mathes-La Palmyre",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-07/r1c1-vincennes-prix-les-mathes-la-palmyre",
-              "sha256": "b47dd323df6eb618749bd595792eb241c57698b0edc5721459c5d39639e76af3",
-              "file": "preuves/b47dd323df6eb618749bd595792eb241c57698b0edc5721459c5d39639e76af3.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C1/participants",
-              "sha256": "0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf",
-              "file": "preuves/0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf.gz"
-            },
-            "captured_at": "2026-12-07T12:46:34.821770+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1796643905000,
-              "favoris": true,
-              "numPmu1": 16,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 16,
-            "name": "LORD TURGOT",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du Quinté PRIX LES MATHES-LA PALMYRE",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html",
-              "sha256": "9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe",
-              "file": "preuves/9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C1/participants",
-              "sha256": "0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf",
-              "file": "preuves/0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf.gz"
-            },
-            "captured_at": "2026-12-07T12:46:36.190570+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1796643905000,
-              "favoris": true,
-              "numPmu1": 16,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 16,
-            "name": "LORD TURGOT",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du Quinté PRIX LES MATHES-LA PALMYRE",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html",
-              "sha256": "9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe",
-              "file": "preuves/9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C1/participants",
-              "sha256": "0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf",
-              "file": "preuves/0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf.gz"
-            },
-            "captured_at": "2026-12-07T12:46:36.283507+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1796643905000,
-              "favoris": true,
-              "numPmu1": 16,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 16,
-            "name": "LORD TURGOT",
-            "source_url": "https://www.geny.com/course/1703056-2026-12-07-vincennes-prix-les-mathes-la-palmyre/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix les Mathés-La Palmyre",
-            "evidence": {
-              "url": "https://www.geny.com/course/1703056-2026-12-07-vincennes-prix-les-mathes-la-palmyre/partants-pronostics",
-              "sha256": "6274df5cd22bcbf7a30d543dba2252dfb47e72e5b82b48fe0eac815103f3273f",
-              "file": "preuves/6274df5cd22bcbf7a30d543dba2252dfb47e72e5b82b48fe0eac815103f3273f.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C1/participants",
-              "sha256": "0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf",
-              "file": "preuves/0696345d5f6a7d74b4fed961f8a6946896b08926da1a79f15b38f0cc7b6519bf.gz"
-            },
-            "captured_at": "2026-12-07T12:46:56.821706+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1796643905000,
-              "favoris": true,
-              "numPmu1": 16,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-07/r1c1-vincennes-prix-les-mathes-la-palmyre",
-            "sha256": "b47dd323df6eb618749bd595792eb241c57698b0edc5721459c5d39639e76af3",
-            "file": "preuves/b47dd323df6eb618749bd595792eb241c57698b0edc5721459c5d39639e76af3.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html",
-            "sha256": "9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe",
-            "file": "preuves/9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html",
-            "sha256": "9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe",
-            "file": "preuves/9307ce1277d2208c7df2db016ebd8a6a3c280199406a1d302b4f40a7277c65fe.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1703056-2026-12-07-vincennes-prix-les-mathes-la-palmyre/partants-pronostics",
-            "sha256": "6274df5cd22bcbf7a30d543dba2252dfb47e72e5b82b48fe0eac815103f3273f",
-            "file": "preuves/6274df5cd22bcbf7a30d543dba2252dfb47e72e5b82b48fe0eac815103f3273f.gz"
-          }
-        }
-      },
       {
         "date": "2026-12-07",
         "id": "R1C2",
@@ -3211,15 +4125,15 @@
             "source_title": "Prix De Gex",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-07/r1c2-vincennes-prix-de-gex",
-              "sha256": "87e1fb9916f40763874e3e1cd4ffa0ebe810ca08fda4e34dcb274c5465e56e82",
-              "file": "preuves/87e1fb9916f40763874e3e1cd4ffa0ebe810ca08fda4e34dcb274c5465e56e82.gz"
+              "sha256": "66cb1e242c24304f746d41a64866b4cf9f0f23cf05993bca411106b14402d180",
+              "file": "preuves/66cb1e242c24304f746d41a64866b4cf9f0f23cf05993bca411106b14402d180.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
-              "sha256": "c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b",
-              "file": "preuves/c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b.gz"
+              "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+              "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
             },
-            "captured_at": "2026-12-07T12:46:58.014563+01:00",
+            "captured_at": "2026-12-07T13:57:33.408244+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3228,7 +4142,7 @@
               "rapport": 1.7,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643953000,
+              "dateRapport": 1796647553000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -3244,15 +4158,15 @@
             "source_title": "Le pronostic du PRIX DE GEX",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
-              "sha256": "14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f",
-              "file": "preuves/14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f.gz"
+              "sha256": "2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61",
+              "file": "preuves/2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
-              "sha256": "c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b",
-              "file": "preuves/c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b.gz"
+              "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+              "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
             },
-            "captured_at": "2026-12-07T12:46:58.479283+01:00",
+            "captured_at": "2026-12-07T13:57:34.901157+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3261,7 +4175,7 @@
               "rapport": 1.7,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643953000,
+              "dateRapport": 1796647553000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -3277,15 +4191,15 @@
             "source_title": "Le pronostic du PRIX DE GEX",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
-              "sha256": "14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f",
-              "file": "preuves/14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f.gz"
+              "sha256": "2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61",
+              "file": "preuves/2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
-              "sha256": "c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b",
-              "file": "preuves/c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b.gz"
+              "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+              "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
             },
-            "captured_at": "2026-12-07T12:46:58.563629+01:00",
+            "captured_at": "2026-12-07T13:57:34.953459+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3294,7 +4208,7 @@
               "rapport": 1.7,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643953000,
+              "dateRapport": 1796647553000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -3310,15 +4224,15 @@
             "source_title": "Prix de Gex",
             "evidence": {
               "url": "https://www.geny.com/course/1703049-2026-12-07-vincennes-prix-de-gex/partants-pronostics",
-              "sha256": "8d09763340296784e250bf97910ba78616e53d5d7cbd3f0f59b120dae88ba77e",
-              "file": "preuves/8d09763340296784e250bf97910ba78616e53d5d7cbd3f0f59b120dae88ba77e.gz"
+              "sha256": "6de76faa19a56ce6b1150039bff270bc5fbd217c951e31e0b2bff9cf668c25b5",
+              "file": "preuves/6de76faa19a56ce6b1150039bff270bc5fbd217c951e31e0b2bff9cf668c25b5.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C2/participants",
-              "sha256": "c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b",
-              "file": "preuves/c3a22a62b90aa108c02ed73f3d3489907a50860e1cbca467e08754f67bb1a87b.gz"
+              "sha256": "8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc",
+              "file": "preuves/8c62ba2ec3c4e020a68e4a88f0702819950cb2b1147dfc55a91c27263a61d5dc.gz"
             },
-            "captured_at": "2026-12-07T12:47:16.939159+01:00",
+            "captured_at": "2026-12-07T13:57:55.380575+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3327,7 +4241,7 @@
               "rapport": 1.7,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643953000,
+              "dateRapport": 1796647553000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -3336,28 +4250,31 @@
         },
         "groups": {},
         "errors": {},
+        "final_check_started_at": "2026-12-07T13:57:31.248838+01:00",
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-07/r1c2-vincennes-prix-de-gex",
-            "sha256": "87e1fb9916f40763874e3e1cd4ffa0ebe810ca08fda4e34dcb274c5465e56e82",
-            "file": "preuves/87e1fb9916f40763874e3e1cd4ffa0ebe810ca08fda4e34dcb274c5465e56e82.gz"
+            "sha256": "66cb1e242c24304f746d41a64866b4cf9f0f23cf05993bca411106b14402d180",
+            "file": "preuves/66cb1e242c24304f746d41a64866b4cf9f0f23cf05993bca411106b14402d180.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
-            "sha256": "14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f",
-            "file": "preuves/14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f.gz"
+            "sha256": "2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61",
+            "file": "preuves/2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425700_prix-de-gex.html",
-            "sha256": "14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f",
-            "file": "preuves/14c830d40b8350229e111424fffbe6b922aa44f92fe2caac30bfbedf5bf3985f.gz"
+            "sha256": "2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61",
+            "file": "preuves/2c5f47ac75b905d402b0a72de3c3ee66751b6f5be50becb233ec47452b486c61.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703049-2026-12-07-vincennes-prix-de-gex/partants-pronostics",
-            "sha256": "8d09763340296784e250bf97910ba78616e53d5d7cbd3f0f59b120dae88ba77e",
-            "file": "preuves/8d09763340296784e250bf97910ba78616e53d5d7cbd3f0f59b120dae88ba77e.gz"
+            "sha256": "6de76faa19a56ce6b1150039bff270bc5fbd217c951e31e0b2bff9cf668c25b5",
+            "file": "preuves/6de76faa19a56ce6b1150039bff270bc5fbd217c951e31e0b2bff9cf668c25b5.gz"
           }
-        }
+        },
+        "groups_frozen_at": "2026-12-07T13:32:24.541847+01:00",
+        "final_check_completed_at": "2026-12-07T13:57:31.709653+01:00"
       },
       {
         "date": "2026-12-07",
@@ -3377,15 +4294,15 @@
             "source_title": "Prix De La Reole",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-07/r1c3-vincennes-prix-de-la-reole",
-              "sha256": "f9593c203372e95e723ce74f35922b8cd6ee87a9c6b32b5925fa741ad65a6456",
-              "file": "preuves/f9593c203372e95e723ce74f35922b8cd6ee87a9c6b32b5925fa741ad65a6456.gz"
+              "sha256": "7cc9c22120601205153ee3481284fe418019c5853f1ebefde242a7d7e31ddc5e",
+              "file": "preuves/7cc9c22120601205153ee3481284fe418019c5853f1ebefde242a7d7e31ddc5e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
-              "sha256": "c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b",
-              "file": "preuves/c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b.gz"
+              "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+              "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
             },
-            "captured_at": "2026-12-07T12:47:18.341129+01:00",
+            "captured_at": "2026-12-07T13:57:56.798786+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3393,8 +4310,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 2.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -10.71,
-              "dateRapport": 1796643955000,
+              "nombreIndicateurTendance": -3.84,
+              "dateRapport": 1796647555000,
               "favoris": true,
               "numPmu1": 3,
               "grossePrise": false
@@ -3410,24 +4327,24 @@
             "source_title": "Le pronostic du PRIX DE LA REOLE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
-              "sha256": "6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd",
-              "file": "preuves/6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd.gz"
+              "sha256": "a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7",
+              "file": "preuves/a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
-              "sha256": "c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b",
-              "file": "preuves/c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b.gz"
+              "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+              "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
             },
-            "captured_at": "2026-12-07T12:47:18.804939+01:00",
+            "captured_at": "2026-12-07T13:57:57.218995+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 17.0,
+              "rapport": 18.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 8.64,
-              "dateRapport": 1796643955000,
+              "nombreIndicateurTendance": 1.65,
+              "dateRapport": 1796647555000,
               "favoris": false,
               "numPmu1": 12,
               "grossePrise": false
@@ -3443,24 +4360,24 @@
             "source_title": "Le pronostic du PRIX DE LA REOLE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
-              "sha256": "6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd",
-              "file": "preuves/6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd.gz"
+              "sha256": "a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7",
+              "file": "preuves/a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
-              "sha256": "c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b",
-              "file": "preuves/c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b.gz"
+              "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+              "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
             },
-            "captured_at": "2026-12-07T12:47:18.892199+01:00",
+            "captured_at": "2026-12-07T13:57:57.270728+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.9,
+              "rapport": 4.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 3.5,
-              "dateRapport": 1796643955000,
+              "nombreIndicateurTendance": 2.08,
+              "dateRapport": 1796647555000,
               "favoris": false,
               "numPmu1": 9,
               "grossePrise": false
@@ -3476,24 +4393,24 @@
             "source_title": "Prix de la Réole",
             "evidence": {
               "url": "https://www.geny.com/course/1703055-2026-12-07-vincennes-prix-de-la-reole/partants-pronostics",
-              "sha256": "3b3512b7cbbc2ef19b3281bd7256a5cebbdc562242c6e3302af5bf64850095be",
-              "file": "preuves/3b3512b7cbbc2ef19b3281bd7256a5cebbdc562242c6e3302af5bf64850095be.gz"
+              "sha256": "a37054bbc4d41eaaf225cc07b5684bb952847b5e797705408c96a2bc9d4c393f",
+              "file": "preuves/a37054bbc4d41eaaf225cc07b5684bb952847b5e797705408c96a2bc9d4c393f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C3/participants",
-              "sha256": "c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b",
-              "file": "preuves/c735161256ad1539ed398c7b59d9be460b7a8c2ab819f5009b42b64bee20ae6b.gz"
+              "sha256": "e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333",
+              "file": "preuves/e4626a8a70c69d92797bfb4605aa4e673622535c61690f74f2ba5d9450f53333.gz"
             },
-            "captured_at": "2026-12-07T12:47:36.657409+01:00",
+            "captured_at": "2026-12-07T13:58:15.515754+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.9,
+              "rapport": 4.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 3.5,
-              "dateRapport": 1796643955000,
+              "nombreIndicateurTendance": 2.08,
+              "dateRapport": 1796647555000,
               "favoris": false,
               "numPmu1": 9,
               "grossePrise": false
@@ -3505,23 +4422,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-07/r1c3-vincennes-prix-de-la-reole",
-            "sha256": "f9593c203372e95e723ce74f35922b8cd6ee87a9c6b32b5925fa741ad65a6456",
-            "file": "preuves/f9593c203372e95e723ce74f35922b8cd6ee87a9c6b32b5925fa741ad65a6456.gz"
+            "sha256": "7cc9c22120601205153ee3481284fe418019c5853f1ebefde242a7d7e31ddc5e",
+            "file": "preuves/7cc9c22120601205153ee3481284fe418019c5853f1ebefde242a7d7e31ddc5e.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
-            "sha256": "6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd",
-            "file": "preuves/6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd.gz"
+            "sha256": "a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7",
+            "file": "preuves/a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425701_prix-de-la-reole.html",
-            "sha256": "6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd",
-            "file": "preuves/6ff5e0f0a786d335f33deeae83375a1cc8b625dc6c1c78cfa8c0e936e51250cd.gz"
+            "sha256": "a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7",
+            "file": "preuves/a605067e04bc7fe7973dff0bfbc07bf3d1109eb403aa290c11801194207fd5d7.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703055-2026-12-07-vincennes-prix-de-la-reole/partants-pronostics",
-            "sha256": "3b3512b7cbbc2ef19b3281bd7256a5cebbdc562242c6e3302af5bf64850095be",
-            "file": "preuves/3b3512b7cbbc2ef19b3281bd7256a5cebbdc562242c6e3302af5bf64850095be.gz"
+            "sha256": "a37054bbc4d41eaaf225cc07b5684bb952847b5e797705408c96a2bc9d4c393f",
+            "file": "preuves/a37054bbc4d41eaaf225cc07b5684bb952847b5e797705408c96a2bc9d4c393f.gz"
           }
         }
       },
@@ -3543,24 +4460,24 @@
             "source_title": "Prix Des Camelias",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-07/r1c4-vincennes-prix-des-camelias",
-              "sha256": "fbc8af18234c40aad5fe3d2fe6e9bc3873aa9c14bef05892466591697291c197",
-              "file": "preuves/fbc8af18234c40aad5fe3d2fe6e9bc3873aa9c14bef05892466591697291c197.gz"
+              "sha256": "997be64780165fe40457b7434f912d68ce1e5de24a7e3f0ee660940d45732a0a",
+              "file": "preuves/997be64780165fe40457b7434f912d68ce1e5de24a7e3f0ee660940d45732a0a.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
-              "sha256": "ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554",
-              "file": "preuves/ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554.gz"
+              "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+              "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
             },
-            "captured_at": "2026-12-07T12:47:37.999734+01:00",
+            "captured_at": "2026-12-07T13:58:16.703539+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.4,
+              "rapport": 10.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.43,
-              "dateRapport": 1796643918000,
+              "nombreIndicateurTendance": 6.38,
+              "dateRapport": 1796647518000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -3576,24 +4493,24 @@
             "source_title": "Le pronostic du PRIX DES CAMELIAS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
-              "sha256": "562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304",
-              "file": "preuves/562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304.gz"
+              "sha256": "01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da",
+              "file": "preuves/01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
-              "sha256": "ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554",
-              "file": "preuves/ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554.gz"
+              "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+              "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
             },
-            "captured_at": "2026-12-07T12:47:38.480636+01:00",
+            "captured_at": "2026-12-07T13:58:17.122104+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.1,
+              "rapport": 3.4,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643918000,
+              "dateRapport": 1796647518000,
               "favoris": true,
               "numPmu1": 6,
               "grossePrise": false
@@ -3609,24 +4526,24 @@
             "source_title": "Le pronostic du PRIX DES CAMELIAS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
-              "sha256": "562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304",
-              "file": "preuves/562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304.gz"
+              "sha256": "01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da",
+              "file": "preuves/01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
-              "sha256": "ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554",
-              "file": "preuves/ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554.gz"
+              "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+              "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
             },
-            "captured_at": "2026-12-07T12:47:38.562950+01:00",
+            "captured_at": "2026-12-07T13:58:17.171441+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.4,
+              "rapport": 6.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643918000,
+              "nombreIndicateurTendance": -8.0,
+              "dateRapport": 1796647518000,
               "favoris": false,
               "numPmu1": 3,
               "grossePrise": false
@@ -3642,24 +4559,24 @@
             "source_title": "Prix des Camélias",
             "evidence": {
               "url": "https://www.geny.com/course/1703052-2026-12-07-vincennes-prix-des-camelias/partants-pronostics",
-              "sha256": "5cc36af636d7a48c620136b5c86db60fe60480c2fb9905d8817fe6a20a51c531",
-              "file": "preuves/5cc36af636d7a48c620136b5c86db60fe60480c2fb9905d8817fe6a20a51c531.gz"
+              "sha256": "ca2156d163c5e72570d032ba65a7af3ecc2c505523e7dde919de01aa8c23cd9a",
+              "file": "preuves/ca2156d163c5e72570d032ba65a7af3ecc2c505523e7dde919de01aa8c23cd9a.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C4/participants",
-              "sha256": "ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554",
-              "file": "preuves/ecbfed372f8069c7a284f0bd3eb0b87de89700f28b4111590f82fd039bc8a554.gz"
+              "sha256": "674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e",
+              "file": "preuves/674b4da40a470a03deb5933f9991cb9c4ef49a1ea0bd1d52f5e3f971c2b54e7e.gz"
             },
-            "captured_at": "2026-12-07T12:47:56.788891+01:00",
+            "captured_at": "2026-12-07T13:58:35.444802+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.4,
+              "rapport": 6.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643918000,
+              "nombreIndicateurTendance": -8.0,
+              "dateRapport": 1796647518000,
               "favoris": false,
               "numPmu1": 3,
               "grossePrise": false
@@ -3671,23 +4588,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-07/r1c4-vincennes-prix-des-camelias",
-            "sha256": "fbc8af18234c40aad5fe3d2fe6e9bc3873aa9c14bef05892466591697291c197",
-            "file": "preuves/fbc8af18234c40aad5fe3d2fe6e9bc3873aa9c14bef05892466591697291c197.gz"
+            "sha256": "997be64780165fe40457b7434f912d68ce1e5de24a7e3f0ee660940d45732a0a",
+            "file": "preuves/997be64780165fe40457b7434f912d68ce1e5de24a7e3f0ee660940d45732a0a.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
-            "sha256": "562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304",
-            "file": "preuves/562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304.gz"
+            "sha256": "01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da",
+            "file": "preuves/01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425702_prix-des-camelias.html",
-            "sha256": "562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304",
-            "file": "preuves/562680c3f8bb2c2fa366126549a960d4444370738a5553b5222a0c38e9b38304.gz"
+            "sha256": "01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da",
+            "file": "preuves/01f7b5397dbc81274e3d386ffcbab705dd4b8b4907b729182fbb677d9c1350da.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703052-2026-12-07-vincennes-prix-des-camelias/partants-pronostics",
-            "sha256": "5cc36af636d7a48c620136b5c86db60fe60480c2fb9905d8817fe6a20a51c531",
-            "file": "preuves/5cc36af636d7a48c620136b5c86db60fe60480c2fb9905d8817fe6a20a51c531.gz"
+            "sha256": "ca2156d163c5e72570d032ba65a7af3ecc2c505523e7dde919de01aa8c23cd9a",
+            "file": "preuves/ca2156d163c5e72570d032ba65a7af3ecc2c505523e7dde919de01aa8c23cd9a.gz"
           }
         }
       },
@@ -3709,24 +4626,24 @@
             "source_title": "Prix De Magny En Vexin",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-07/r1c5-vincennes-prix-de-magny-en-vexin",
-              "sha256": "6499a570f96c06d74e97a24983ffdc4951b6a642e805fd92cc0aa6ef2d52086c",
-              "file": "preuves/6499a570f96c06d74e97a24983ffdc4951b6a642e805fd92cc0aa6ef2d52086c.gz"
+              "sha256": "5a90c99b907e13ccfe3f54ec3bca5ada2d1b04a7427c0f7c15b77188494241c3",
+              "file": "preuves/5a90c99b907e13ccfe3f54ec3bca5ada2d1b04a7427c0f7c15b77188494241c3.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
-              "sha256": "6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487",
-              "file": "preuves/6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487.gz"
+              "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+              "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
             },
-            "captured_at": "2026-12-07T12:47:58.346284+01:00",
+            "captured_at": "2026-12-07T13:58:36.764753+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 9.7,
+              "rapport": 9.6,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -3.96,
-              "dateRapport": 1796643914000,
+              "nombreIndicateurTendance": -2.04,
+              "dateRapport": 1796647514000,
               "favoris": false,
               "numPmu1": 5,
               "grossePrise": false
@@ -3742,24 +4659,24 @@
             "source_title": "Le pronostic du PRIX DE MAGNY-EN-VEXIN",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
-              "sha256": "43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f",
-              "file": "preuves/43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f.gz"
+              "sha256": "40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f",
+              "file": "preuves/40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
-              "sha256": "6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487",
-              "file": "preuves/6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487.gz"
+              "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+              "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
             },
-            "captured_at": "2026-12-07T12:47:58.810619+01:00",
+            "captured_at": "2026-12-07T13:58:37.193128+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 23.0,
+              "rapport": 21.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 6.72,
-              "dateRapport": 1796643914000,
+              "nombreIndicateurTendance": -3.52,
+              "dateRapport": 1796647514000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -3775,24 +4692,24 @@
             "source_title": "Le pronostic du PRIX DE MAGNY-EN-VEXIN",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
-              "sha256": "43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f",
-              "file": "preuves/43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f.gz"
+              "sha256": "40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f",
+              "file": "preuves/40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
-              "sha256": "6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487",
-              "file": "preuves/6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487.gz"
+              "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+              "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
             },
-            "captured_at": "2026-12-07T12:47:58.894919+01:00",
+            "captured_at": "2026-12-07T13:58:37.244675+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
+              "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.34,
-              "dateRapport": 1796643914000,
+              "nombreIndicateurTendance": -4.16,
+              "dateRapport": 1796647514000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -3808,24 +4725,24 @@
             "source_title": "Prix de Magny-en-Vexin",
             "evidence": {
               "url": "https://www.geny.com/course/1703054-2026-12-07-vincennes-prix-de-magny-en-vexin/partants-pronostics",
-              "sha256": "c6684c8995bc134ada50311e7b234bd9cddc69bd2e30d91e8cb878f4a987bbe5",
-              "file": "preuves/c6684c8995bc134ada50311e7b234bd9cddc69bd2e30d91e8cb878f4a987bbe5.gz"
+              "sha256": "54c037daedc9a883490560437bb288ad7b6acf219604569b3345065899751aa1",
+              "file": "preuves/54c037daedc9a883490560437bb288ad7b6acf219604569b3345065899751aa1.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C5/participants",
-              "sha256": "6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487",
-              "file": "preuves/6de3d5e0301b3c372ab0c9017e31988bd977168588cd309f6267081a1d3b9487.gz"
+              "sha256": "58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483",
+              "file": "preuves/58ab34a8276c83342bbeb6f336b496f7d7edce340c8751850a3f4591dd980483.gz"
             },
-            "captured_at": "2026-12-07T12:48:16.768075+01:00",
+            "captured_at": "2026-12-07T13:58:56.122172+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
+              "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.34,
-              "dateRapport": 1796643914000,
+              "nombreIndicateurTendance": -4.16,
+              "dateRapport": 1796647514000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -3837,23 +4754,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-07/r1c5-vincennes-prix-de-magny-en-vexin",
-            "sha256": "6499a570f96c06d74e97a24983ffdc4951b6a642e805fd92cc0aa6ef2d52086c",
-            "file": "preuves/6499a570f96c06d74e97a24983ffdc4951b6a642e805fd92cc0aa6ef2d52086c.gz"
+            "sha256": "5a90c99b907e13ccfe3f54ec3bca5ada2d1b04a7427c0f7c15b77188494241c3",
+            "file": "preuves/5a90c99b907e13ccfe3f54ec3bca5ada2d1b04a7427c0f7c15b77188494241c3.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
-            "sha256": "43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f",
-            "file": "preuves/43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f.gz"
+            "sha256": "40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f",
+            "file": "preuves/40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425703_prix-de-magny-en-vexin.html",
-            "sha256": "43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f",
-            "file": "preuves/43b6240ea65430a3d23e078fe8a75c0b3d274b50ee5c731d47a6cd437b9edd5f.gz"
+            "sha256": "40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f",
+            "file": "preuves/40093fd192302df9e59b21af974985f2ae2689ce43d2820a03251c22adc2333f.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703054-2026-12-07-vincennes-prix-de-magny-en-vexin/partants-pronostics",
-            "sha256": "c6684c8995bc134ada50311e7b234bd9cddc69bd2e30d91e8cb878f4a987bbe5",
-            "file": "preuves/c6684c8995bc134ada50311e7b234bd9cddc69bd2e30d91e8cb878f4a987bbe5.gz"
+            "sha256": "54c037daedc9a883490560437bb288ad7b6acf219604569b3345065899751aa1",
+            "file": "preuves/54c037daedc9a883490560437bb288ad7b6acf219604569b3345065899751aa1.gz"
           }
         }
       },
@@ -3875,24 +4792,24 @@
             "source_title": "Prix De Cheroy",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-07/r1c6-vincennes-prix-de-cheroy",
-              "sha256": "920c553afbdd89ddda1251dc8f25ab5ba4a98e66cb054f9af7ec54bb0cc54a87",
-              "file": "preuves/920c553afbdd89ddda1251dc8f25ab5ba4a98e66cb054f9af7ec54bb0cc54a87.gz"
+              "sha256": "04e20e92aec1dd356f047e45e7ed794152c77a4973e56dd6246e43099eb4fd82",
+              "file": "preuves/04e20e92aec1dd356f047e45e7ed794152c77a4973e56dd6246e43099eb4fd82.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
-              "sha256": "7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406",
-              "file": "preuves/7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406.gz"
+              "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+              "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
             },
-            "captured_at": "2026-12-07T12:48:18.455581+01:00",
+            "captured_at": "2026-12-07T13:58:57.548699+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.8,
+              "rapport": 7.2,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643901000,
+              "dateRapport": 1796647501000,
               "favoris": false,
               "numPmu1": 7,
               "grossePrise": false
@@ -3908,24 +4825,24 @@
             "source_title": "Le pronostic du PRIX DE CHEROY",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
-              "sha256": "84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda",
-              "file": "preuves/84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda.gz"
+              "sha256": "de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7",
+              "file": "preuves/de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
-              "sha256": "7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406",
-              "file": "preuves/7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406.gz"
+              "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+              "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
             },
-            "captured_at": "2026-12-07T12:48:18.908801+01:00",
+            "captured_at": "2026-12-07T13:58:57.972391+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.9,
+              "rapport": 5.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.72,
-              "dateRapport": 1796643901000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1796647501000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -3941,24 +4858,24 @@
             "source_title": "Le pronostic du PRIX DE CHEROY",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
-              "sha256": "84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda",
-              "file": "preuves/84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda.gz"
+              "sha256": "de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7",
+              "file": "preuves/de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
-              "sha256": "7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406",
-              "file": "preuves/7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406.gz"
+              "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+              "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
             },
-            "captured_at": "2026-12-07T12:48:18.992919+01:00",
+            "captured_at": "2026-12-07T13:58:58.022412+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.9,
+              "rapport": 5.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.72,
-              "dateRapport": 1796643901000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1796647501000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -3974,24 +4891,24 @@
             "source_title": "Prix de Cheroy",
             "evidence": {
               "url": "https://www.geny.com/course/1703051-2026-12-07-vincennes-prix-de-cheroy/partants-pronostics",
-              "sha256": "4cffeaaee0c488e68d40fe565f8ba591d2f2e9ca7c26d76cbe54bc5d7ab38a20",
-              "file": "preuves/4cffeaaee0c488e68d40fe565f8ba591d2f2e9ca7c26d76cbe54bc5d7ab38a20.gz"
+              "sha256": "9c980a4b605a8fb86cc844c06bd8521cefbca09e42da7c50c1f34a0a87c6a392",
+              "file": "preuves/9c980a4b605a8fb86cc844c06bd8521cefbca09e42da7c50c1f34a0a87c6a392.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C6/participants",
-              "sha256": "7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406",
-              "file": "preuves/7957a2c3e28f37ca6e4882596d27522ba408eb50ff48610db11194d70a767406.gz"
+              "sha256": "0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b",
+              "file": "preuves/0f37bda2365b36c9cd28228e02bfb2697f66a67b9797d2d67bf867d0bc5d0a7b.gz"
             },
-            "captured_at": "2026-12-07T12:48:36.623454+01:00",
+            "captured_at": "2026-12-07T13:59:15.238689+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.9,
+              "rapport": 5.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.72,
-              "dateRapport": 1796643901000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1796647501000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -4003,23 +4920,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-07/r1c6-vincennes-prix-de-cheroy",
-            "sha256": "920c553afbdd89ddda1251dc8f25ab5ba4a98e66cb054f9af7ec54bb0cc54a87",
-            "file": "preuves/920c553afbdd89ddda1251dc8f25ab5ba4a98e66cb054f9af7ec54bb0cc54a87.gz"
+            "sha256": "04e20e92aec1dd356f047e45e7ed794152c77a4973e56dd6246e43099eb4fd82",
+            "file": "preuves/04e20e92aec1dd356f047e45e7ed794152c77a4973e56dd6246e43099eb4fd82.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
-            "sha256": "84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda",
-            "file": "preuves/84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda.gz"
+            "sha256": "de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7",
+            "file": "preuves/de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425704_prix-de-cheroy.html",
-            "sha256": "84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda",
-            "file": "preuves/84400965397e15542478d825b540691f16c67b94f6a119f5b1ff5486abc81fda.gz"
+            "sha256": "de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7",
+            "file": "preuves/de446e3b482802b151e167cd2cb48891f241aeb3a2a2b3c1bc602bfcd46732d7.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703051-2026-12-07-vincennes-prix-de-cheroy/partants-pronostics",
-            "sha256": "4cffeaaee0c488e68d40fe565f8ba591d2f2e9ca7c26d76cbe54bc5d7ab38a20",
-            "file": "preuves/4cffeaaee0c488e68d40fe565f8ba591d2f2e9ca7c26d76cbe54bc5d7ab38a20.gz"
+            "sha256": "9c980a4b605a8fb86cc844c06bd8521cefbca09e42da7c50c1f34a0a87c6a392",
+            "file": "preuves/9c980a4b605a8fb86cc844c06bd8521cefbca09e42da7c50c1f34a0a87c6a392.gz"
           }
         }
       },
@@ -4041,15 +4958,15 @@
             "source_title": "Prix Des Alpes",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-07/r1c7-vincennes-prix-des-alpes",
-              "sha256": "3af76d12fe84cf1f0857b690538685768281efcfdd7cdb9215e1297459dcc6e1",
-              "file": "preuves/3af76d12fe84cf1f0857b690538685768281efcfdd7cdb9215e1297459dcc6e1.gz"
+              "sha256": "b89abc2ed5d4c5151a1bf693fb2d53aa09b4ef1487fdf7150b04fd8205f34d5f",
+              "file": "preuves/b89abc2ed5d4c5151a1bf693fb2d53aa09b4ef1487fdf7150b04fd8205f34d5f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
-              "sha256": "d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f",
-              "file": "preuves/d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f.gz"
+              "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+              "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
             },
-            "captured_at": "2026-12-07T12:48:37.930514+01:00",
+            "captured_at": "2026-12-07T13:59:16.712077+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4057,8 +4974,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 12.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -2.41,
-              "dateRapport": 1796643920000,
+              "nombreIndicateurTendance": 1.62,
+              "dateRapport": 1796647520000,
               "favoris": false,
               "numPmu1": 10,
               "grossePrise": false
@@ -4074,24 +4991,24 @@
             "source_title": "Le pronostic du PRIX DES ALPES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
-              "sha256": "eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0",
-              "file": "preuves/eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0.gz"
+              "sha256": "c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a",
+              "file": "preuves/c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
-              "sha256": "d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f",
-              "file": "preuves/d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f.gz"
+              "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+              "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
             },
-            "captured_at": "2026-12-07T12:48:38.376907+01:00",
+            "captured_at": "2026-12-07T13:59:17.156528+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.6,
+              "rapport": 8.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -2.27,
-              "dateRapport": 1796643920000,
+              "nombreIndicateurTendance": 2.56,
+              "dateRapport": 1796647520000,
               "favoris": false,
               "numPmu1": 9,
               "grossePrise": false
@@ -4107,24 +5024,24 @@
             "source_title": "Le pronostic du PRIX DES ALPES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
-              "sha256": "eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0",
-              "file": "preuves/eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0.gz"
+              "sha256": "c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a",
+              "file": "preuves/c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
-              "sha256": "d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f",
-              "file": "preuves/d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f.gz"
+              "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+              "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
             },
-            "captured_at": "2026-12-07T12:48:38.461022+01:00",
+            "captured_at": "2026-12-07T13:59:17.208476+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
+              "rapport": 2.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643920000,
+              "nombreIndicateurTendance": 3.84,
+              "dateRapport": 1796647520000,
               "favoris": true,
               "numPmu1": 6,
               "grossePrise": false
@@ -4140,24 +5057,24 @@
             "source_title": "Prix des Alpes",
             "evidence": {
               "url": "https://www.geny.com/course/1703053-2026-12-07-vincennes-prix-des-alpes/partants-pronostics",
-              "sha256": "f169546d8f3c641f30606e771ff590e57bfc1bbebb2b47898c76429db19b23a3",
-              "file": "preuves/f169546d8f3c641f30606e771ff590e57bfc1bbebb2b47898c76429db19b23a3.gz"
+              "sha256": "ee6c592c7499eb5055c37f3d1981c98b84bee8a51324a66beec294208dc17eed",
+              "file": "preuves/ee6c592c7499eb5055c37f3d1981c98b84bee8a51324a66beec294208dc17eed.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C7/participants",
-              "sha256": "d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f",
-              "file": "preuves/d0f0375d5e6aff242a51356ec2749ffcf774d89822c49e6fe93ff3bc4c0e9a0f.gz"
+              "sha256": "37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089",
+              "file": "preuves/37e8aba5d7964c141b5b7f0c4825fef9b07c762af27639521c1b95030b1cf089.gz"
             },
-            "captured_at": "2026-12-07T12:48:56.601913+01:00",
+            "captured_at": "2026-12-07T13:59:35.316797+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
+              "rapport": 2.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796643920000,
+              "nombreIndicateurTendance": 3.84,
+              "dateRapport": 1796647520000,
               "favoris": true,
               "numPmu1": 6,
               "grossePrise": false
@@ -4169,23 +5086,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-07/r1c7-vincennes-prix-des-alpes",
-            "sha256": "3af76d12fe84cf1f0857b690538685768281efcfdd7cdb9215e1297459dcc6e1",
-            "file": "preuves/3af76d12fe84cf1f0857b690538685768281efcfdd7cdb9215e1297459dcc6e1.gz"
+            "sha256": "b89abc2ed5d4c5151a1bf693fb2d53aa09b4ef1487fdf7150b04fd8205f34d5f",
+            "file": "preuves/b89abc2ed5d4c5151a1bf693fb2d53aa09b4ef1487fdf7150b04fd8205f34d5f.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
-            "sha256": "eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0",
-            "file": "preuves/eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0.gz"
+            "sha256": "c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a",
+            "file": "preuves/c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425705_prix-des-alpes.html",
-            "sha256": "eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0",
-            "file": "preuves/eecf69065b982e369112beda6792c58d949b453e76dfe39f961cb9827738caf0.gz"
+            "sha256": "c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a",
+            "file": "preuves/c01d99613e60829c791f77391b59aee7e7e636d927002e29558bc4823e68b69a.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703053-2026-12-07-vincennes-prix-des-alpes/partants-pronostics",
-            "sha256": "f169546d8f3c641f30606e771ff590e57bfc1bbebb2b47898c76429db19b23a3",
-            "file": "preuves/f169546d8f3c641f30606e771ff590e57bfc1bbebb2b47898c76429db19b23a3.gz"
+            "sha256": "ee6c592c7499eb5055c37f3d1981c98b84bee8a51324a66beec294208dc17eed",
+            "file": "preuves/ee6c592c7499eb5055c37f3d1981c98b84bee8a51324a66beec294208dc17eed.gz"
           }
         }
       },
@@ -4207,15 +5124,15 @@
             "source_title": "Prix De Brassac Les Mines",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-07/r1c8-vincennes-prix-de-brassac-les-mines",
-              "sha256": "1ffa408fae01bbf98b6a49fac17ce38d6c49cc6aadbece5d50b4f7eb4504eb37",
-              "file": "preuves/1ffa408fae01bbf98b6a49fac17ce38d6c49cc6aadbece5d50b4f7eb4504eb37.gz"
+              "sha256": "cf4ce2e573eeeee98ea5b5163ef8ae68299478879bef7c5c6e8eda02447822db",
+              "file": "preuves/cf4ce2e573eeeee98ea5b5163ef8ae68299478879bef7c5c6e8eda02447822db.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
-              "sha256": "ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb",
-              "file": "preuves/ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb.gz"
+              "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+              "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
             },
-            "captured_at": "2026-12-07T12:48:57.952678+01:00",
+            "captured_at": "2026-12-07T13:59:36.627611+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4223,8 +5140,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 5.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.92,
-              "dateRapport": 1796643941000,
+              "nombreIndicateurTendance": 3.92,
+              "dateRapport": 1796647541000,
               "favoris": false,
               "numPmu1": 6,
               "grossePrise": false
@@ -4240,15 +5157,15 @@
             "source_title": "Le pronostic du PRIX DE BRASSAC-LES-MINES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
-              "sha256": "fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c",
-              "file": "preuves/fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c.gz"
+              "sha256": "faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796",
+              "file": "preuves/faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
-              "sha256": "ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb",
-              "file": "preuves/ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb.gz"
+              "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+              "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
             },
-            "captured_at": "2026-12-07T12:48:58.454906+01:00",
+            "captured_at": "2026-12-07T13:59:38.057209+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4256,8 +5173,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 5.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.92,
-              "dateRapport": 1796643941000,
+              "nombreIndicateurTendance": 3.92,
+              "dateRapport": 1796647541000,
               "favoris": false,
               "numPmu1": 6,
               "grossePrise": false
@@ -4273,24 +5190,24 @@
             "source_title": "Le pronostic du PRIX DE BRASSAC-LES-MINES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
-              "sha256": "fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c",
-              "file": "preuves/fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c.gz"
+              "sha256": "faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796",
+              "file": "preuves/faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
-              "sha256": "ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb",
-              "file": "preuves/ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb.gz"
+              "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+              "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
             },
-            "captured_at": "2026-12-07T12:48:58.542503+01:00",
+            "captured_at": "2026-12-07T13:59:38.109615+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.4,
+              "rapport": 4.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.32,
-              "dateRapport": 1796643941000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1796647541000,
               "favoris": true,
               "numPmu1": 7,
               "grossePrise": false
@@ -4306,24 +5223,24 @@
             "source_title": "Prix de Brassac-les-Mines",
             "evidence": {
               "url": "https://www.geny.com/course/1703050-2026-12-07-vincennes-prix-de-brassac-les-mines/partants-pronostics",
-              "sha256": "0ebaf4127ccd0cffe0aacaf7c813acdb7980c0bca50fcf18f12d2a0d052c9092",
-              "file": "preuves/0ebaf4127ccd0cffe0aacaf7c813acdb7980c0bca50fcf18f12d2a0d052c9092.gz"
+              "sha256": "7ac706fad0824ae02010735f00910ec3ba28ab5a78cf3c88901d16898f0ceb98",
+              "file": "preuves/7ac706fad0824ae02010735f00910ec3ba28ab5a78cf3c88901d16898f0ceb98.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/07122026/R1/C8/participants",
-              "sha256": "ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb",
-              "file": "preuves/ec4615b89a399444ff375c39ad2e2d3bff4822e8d48e511421d798cbde173fbb.gz"
+              "sha256": "6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2",
+              "file": "preuves/6cf29ddaf8396998b17ad50799a82b53e1823517c22827b6ca5b8f7441ab83c2.gz"
             },
-            "captured_at": "2026-12-07T12:49:16.598036+01:00",
+            "captured_at": "2026-12-07T13:59:55.314303+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.4,
+              "rapport": 4.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.32,
-              "dateRapport": 1796643941000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1796647541000,
               "favoris": true,
               "numPmu1": 7,
               "grossePrise": false
@@ -4335,23 +5252,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-07/r1c8-vincennes-prix-de-brassac-les-mines",
-            "sha256": "1ffa408fae01bbf98b6a49fac17ce38d6c49cc6aadbece5d50b4f7eb4504eb37",
-            "file": "preuves/1ffa408fae01bbf98b6a49fac17ce38d6c49cc6aadbece5d50b4f7eb4504eb37.gz"
+            "sha256": "cf4ce2e573eeeee98ea5b5163ef8ae68299478879bef7c5c6e8eda02447822db",
+            "file": "preuves/cf4ce2e573eeeee98ea5b5163ef8ae68299478879bef7c5c6e8eda02447822db.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
-            "sha256": "fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c",
-            "file": "preuves/fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c.gz"
+            "sha256": "faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796",
+            "file": "preuves/faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425706_prix-de-brassac-les-mines.html",
-            "sha256": "fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c",
-            "file": "preuves/fc9d77f5a4bd92abc34fe156d5ba0f590027ce99febbd9eade06af483625cf2c.gz"
+            "sha256": "faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796",
+            "file": "preuves/faa87ed51b78316e7996071120bc2cfe6742ae6e11bc35d59fddf3f8bb2eb796.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703050-2026-12-07-vincennes-prix-de-brassac-les-mines/partants-pronostics",
-            "sha256": "0ebaf4127ccd0cffe0aacaf7c813acdb7980c0bca50fcf18f12d2a0d052c9092",
-            "file": "preuves/0ebaf4127ccd0cffe0aacaf7c813acdb7980c0bca50fcf18f12d2a0d052c9092.gz"
+            "sha256": "7ac706fad0824ae02010735f00910ec3ba28ab5a78cf3c88901d16898f0ceb98",
+            "file": "preuves/7ac706fad0824ae02010735f00910ec3ba28ab5a78cf3c88901d16898f0ceb98.gz"
           }
         }
       }
