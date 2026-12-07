@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX LES MATHES-LA PALMYRE
 
-Collecte : 2026-12-07T12:39:19.855046+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-07T12:49:37.511998+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html) | 16 LORD TURGOT (cote 2.6) | 12 LE BILLET VERT (cote 6.0) | 10 LINNA DE VANDEL (cote 24.0) | 14 LAMONT DU DOUET (cote 57.0) | 13 LADY BIRD JENILAT (cote 16.0) | 9 LUSANIO DE WARNOC (cote 9.1) — Outsider ; 7 LERIKA DU CHENE (cote 14.0) — Outsider ; 11 LORD DE LOIRON (cote 35.0) — Outsider ; 11 LORD DE LOIRON (cote 35.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html) | 16 LORD TURGOT (cote 2.6) | 12 LE BILLET VERT (cote 6.0) | 9 LUSANIO DE WARNOC (cote 9.1) | 8 LAGNU MAG (cote 17.0) | 7 LERIKA DU CHENE (cote 14.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 12 LE BILLET VERT (cote 6.0) | 16 LORD TURGOT (cote 2.6) | 9 LUSANIO DE WARNOC (cote 9.1) | 8 LAGNU MAG (cote 17.0) | 13 LADY BIRD JENILAT (cote 16.0) | 10 LINNA DE VANDEL (cote 24.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 16 LORD TURGOT (cote 2.6) | 12 LE BILLET VERT (cote 6.0) | 8 LAGNU MAG (cote 17.0) | 3 LUCKY MESLOIS (cote 12.0) | 13 LADY BIRD JENILAT (cote 16.0) | 13 LADY BIRD JENILAT (cote 16.0) — Outsider ; 6 LEGACY JIEL (cote 15.0) — Outsider ; 9 LUSANIO DE WARNOC (cote 9.1) — Outsider ; 4 LOCO FLIGNY (cote 18.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 12 LE BILLET VERT (cote 6.0) | 16 LORD TURGOT (cote 2.6) | 6 LEGACY JIEL (cote 15.0) | 7 LERIKA DU CHENE (cote 14.0) | 9 LUSANIO DE WARNOC (cote 9.1) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html) | 16 LORD TURGOT (cote 2.4) | 12 LE BILLET VERT (cote 6.1) | 10 LINNA DE VANDEL (cote 25.0) | 14 LAMONT DU DOUET (cote 63.0) | 13 LADY BIRD JENILAT (cote 15.0) | 9 LUSANIO DE WARNOC (cote 9.4) — Outsider ; 7 LERIKA DU CHENE (cote 15.0) — Outsider ; 11 LORD DE LOIRON (cote 38.0) — Outsider ; 11 LORD DE LOIRON (cote 38.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-07/paris-vincennes/425699_prix-les-mathes-la-palmyre.html) | 16 LORD TURGOT (cote 2.4) | 12 LE BILLET VERT (cote 6.1) | 9 LUSANIO DE WARNOC (cote 9.4) | 8 LAGNU MAG (cote 17.0) | 7 LERIKA DU CHENE (cote 15.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 12 LE BILLET VERT (cote 6.1) | 16 LORD TURGOT (cote 2.4) | 9 LUSANIO DE WARNOC (cote 9.4) | 8 LAGNU MAG (cote 17.0) | 13 LADY BIRD JENILAT (cote 15.0) | 10 LINNA DE VANDEL (cote 25.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 16 LORD TURGOT (cote 2.4) | 12 LE BILLET VERT (cote 6.1) | 8 LAGNU MAG (cote 17.0) | 3 LUCKY MESLOIS (cote 12.0) | 13 LADY BIRD JENILAT (cote 15.0) | 13 LADY BIRD JENILAT (cote 15.0) — Outsider ; 6 LEGACY JIEL (cote 16.0) — Outsider ; 9 LUSANIO DE WARNOC (cote 9.4) — Outsider ; 4 LOCO FLIGNY (cote 19.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 12 LE BILLET VERT (cote 6.1) | 16 LORD TURGOT (cote 2.4) | 6 LEGACY JIEL (cote 16.0) | 7 LERIKA DU CHENE (cote 15.0) | 9 LUSANIO DE WARNOC (cote 9.4) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,11 +21,11 @@ Collecte : 2026-12-07T12:39:19.855046+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 16 LORD TURGOT (cote 2.6) | 5 |
-| 12 LE BILLET VERT (cote 6.0) | 5 |
+| 16 LORD TURGOT (cote 2.4) | 5 |
+| 12 LE BILLET VERT (cote 6.1) | 5 |
 | 8 LAGNU MAG (cote 17.0) | 3 |
-| 9 LUSANIO DE WARNOC (cote 9.1) | 3 |
-| 13 LADY BIRD JENILAT (cote 16.0) | 3 |
+| 9 LUSANIO DE WARNOC (cote 9.4) | 3 |
+| 13 LADY BIRD JENILAT (cote 15.0) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
