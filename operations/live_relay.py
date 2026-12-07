@@ -1,12 +1,13 @@
 """Short, public-runner watchdog. Dispatch controls, never selections or bets.
 
-Cron remains a fallback. Each bounded session hands off to the next until the
-last useful race window, with a hard Paris midnight boundary. Existing workflow
+Cron remains a fallback. Bounded sessions hand off across nights and dates;
+the overnight heartbeat never runs a betting programme. Existing workflow
 concurrency and predeparture receipt guards remain authoritative.
 """
 from datetime import datetime
 import json
 import os
+import sys
 import time
 from urllib.request import Request, urlopen
 
@@ -67,17 +68,37 @@ def targets(programme, now):
     return out
 
 
-def ready(runs, now, cooldown=0, ignore_id=None):
+def initial_targets(programme, now):
+    """Restore morning initialization independently of the delayed 08:00 cron."""
+    local = now.astimezone(TZ)
+    if not 8 <= local.hour < 10 or not french_races(programme):
+        return []
+    out = [('pmu_daily.yml', {'job': 'scorer'}, 3600)]
+    if experiment_open('comparaison_r1', local.date().isoformat()) and any(
+            m.get('numOfficiel') == 1 and m.get('pays', {}).get('code') in ('FRA', 'FRANCE')
+            and any(c['heureDepart']/1000 > now.timestamp() for c in m.get('courses', []))
+            for m in programme['programme']['reunions']):
+        out.append(('comparaison_r1.yml', {}, 3600))
+    if any(r['heureDepart']/1000 > now.timestamp()
+           and any(p.get('typePari') == 'E_QUINTE_PLUS' for p in r.get('paris', []))
+           for r in french_races(programme)):
+        out.append(('consensus_pronostics.yml', {}, 3600))
+    return out
+
+
+def ready(runs, now, cooldown=0, ignore_id=None, ignore_cooldown_events=()):
     runs = [r for r in runs if str(r['id']) != str(ignore_id)]
     if any(r.get('status') in ACTIVE for r in runs):
         return False
-    recent = [datetime.fromisoformat(r['created_at']) for r in runs if r.get('created_at')]
+    recent = [datetime.fromisoformat(r['created_at']) for r in runs
+              if r.get('created_at') and r.get('event') not in ignore_cooldown_events]
     return not recent or (now - max(recent)).total_seconds() >= cooldown
 
 
 def dispatch_if_ready(workflow, inputs, now, cooldown=0, ignore_id=None, api=github):
     runs = api(f'actions/workflows/{workflow}/runs?per_page=30')['workflow_runs']
-    if not ready(runs, now, cooldown, ignore_id):
+    ignored_events = ('push',) if workflow == 'pmu_daily.yml' else ()
+    if not ready(runs, now, cooldown, ignore_id, ignored_events):
         print('ALREADY_ACTIVE_OR_RECENT', workflow, flush=True)
         return False
     api(f'actions/workflows/{workflow}/dispatches', {'ref': 'main', 'inputs': inputs})
@@ -87,7 +108,10 @@ def dispatch_if_ready(workflow, inputs, now, cooldown=0, ignore_id=None, api=git
 
 def tick(programme, now, api=github):
     failures = []
-    for workflow, inputs, cooldown in targets(programme, now):
+    # Live controls take priority over morning initialization of the same workflow.
+    planned = {w: (inputs, delay) for w, inputs, delay in initial_targets(programme, now)}
+    planned.update({w: (inputs, delay) for w, inputs, delay in targets(programme, now)})
+    for workflow, (inputs, cooldown) in planned.items():
         try:
             dispatch_if_ready(workflow, inputs, now, cooldown, api=api)
         except Exception as error:
@@ -95,6 +119,17 @@ def tick(programme, now, api=github):
             failures.append(workflow)
             print('::warning::Dispatch unavailable: ' + workflow + ' (' + type(error).__name__ + ')', flush=True)
     return failures
+
+
+def recover(api=github, now=None):
+    """Independent workflow_run/cron fallback, including cancelled sessions."""
+    if api('')['private'] is not False:
+        raise RuntimeError('Public repository required; no paid private execution')
+    workflow = api(f'actions/workflows/{SELF}')
+    if workflow.get('state') != 'active':
+        print('RELAY_DISABLED: explicit pause respected', flush=True)
+        return False
+    return dispatch_if_ready(SELF, {}, now or datetime.now(TZ), api=api)
 
 
 def main(duration=480, interval=60):
@@ -105,19 +140,24 @@ def main(duration=480, interval=60):
     programme = None
     while True:
         now = datetime.now(TZ)
-        if now.date() != day or not session_open(now):
-            return
-        try:
-            with urlopen(API + now.strftime('%d%m%Y'), timeout=20) as response:
-                programme = json.load(response)
-        except Exception as error:
-            programme = None
-            print('::warning::Programme unavailable (' + type(error).__name__ + '); no speculative dispatch', flush=True)
-        if not session_open(now, programme):
-            print('All useful windows closed', flush=True)
-            return
-        if programme is not None:
-            tick(programme, now)
+        if now.date() != day:
+            day, programme = now.date(), None
+        phase = 'VEILLE_NOCTURNE'
+        if session_open(now):
+            # Once the last window has closed, avoid repeating PMU requests
+            # for the rest of this short session. Recheck at the next session.
+            if programme is None or session_open(now, programme):
+                try:
+                    with urlopen(API + now.strftime('%d%m%Y'), timeout=20) as response:
+                        programme = json.load(response)
+                except Exception as error:
+                    programme = None
+                    print('::warning::Programme unavailable (' + type(error).__name__ + '); no speculative dispatch', flush=True)
+            phase = 'PROGRAMME_INDISPONIBLE' if programme is None else 'VEILLE_APRES_COURSES'
+            if programme is not None and session_open(now, programme):
+                failures = tick(programme, now)
+                phase = 'CONTROLES_ERREUR' if failures else 'CONTROLES_OK'
+        print('RELAY_HEARTBEAT', now.isoformat(), phase, flush=True)
         if time.monotonic() - started >= duration - interval:
             # If cron already queued a successor, do not replace it. A failed or
             # uncertain dispatch stays visible; the independent cron can recover.
@@ -127,4 +167,8 @@ def main(duration=480, interval=60):
 
 
 if __name__ == '__main__':
-    main()
+    if '--recover' in sys.argv:
+        recover()
+    else:
+        # A deployment proves handoff quickly; normal sessions keep the 8m bound.
+        main(duration=120 if os.environ.get('GITHUB_EVENT_NAME') == 'push' else 480)
