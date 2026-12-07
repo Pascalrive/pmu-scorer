@@ -4,7 +4,7 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX LES MATHES-LA PALMYRE
 
-Collecte : 2026-12-07T11:47:04.227914+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-07T11:56:57.624963+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
