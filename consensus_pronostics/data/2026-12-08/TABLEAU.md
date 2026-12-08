@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX DE MANTES-LA-JOLIE
 
-Collecte : 2026-12-08T07:52:30.635542+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-08T19:52:20.522347+00:00. Avant départ : False. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-08/paris-vincennes/425792_prix-de-mantes-la-jolie.html) | 2 HORACE D'ARTHENAY (cote 5.1) | 4 GENERAL DE CONNEE (cote 5.7) | 14 HEAVEN D'ECAJEUL (cote 6.0) | 15 HELALI DE MONTCEAU (cote 13.0) | 10 GRANTCHESTER (cote 21.0) | 8 HERDUNO (cote 14.0) — Outsider ; 5 HIRIUS DE GUEZ (cote 18.0) — Outsider ; 7 GITANO JACK (cote 10.0) — Outsider ; 15 HELALI DE MONTCEAU (cote 13.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-08/paris-vincennes/425792_prix-de-mantes-la-jolie.html) | 1 GISARO (cote 9.4) | 14 HEAVEN D'ECAJEUL (cote 6.0) | 4 GENERAL DE CONNEE (cote 5.7) | 15 HELALI DE MONTCEAU (cote 13.0) | 7 GITANO JACK (cote 10.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 2 HORACE D'ARTHENAY (cote 5.1) | 14 HEAVEN D'ECAJEUL (cote 6.0) | 4 GENERAL DE CONNEE (cote 5.7) | 8 HERDUNO (cote 14.0) | 15 HELALI DE MONTCEAU (cote 13.0) | 7 GITANO JACK (cote 10.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 2 HORACE D'ARTHENAY (cote 5.1) | 14 HEAVEN D'ECAJEUL (cote 6.0) | 4 GENERAL DE CONNEE (cote 5.7) | 5 HIRIUS DE GUEZ (cote 18.0) | 10 GRANTCHESTER (cote 21.0) | 10 GRANTCHESTER (cote 21.0) — Outsider ; 15 HELALI DE MONTCEAU (cote 13.0) — Outsider ; 7 GITANO JACK (cote 10.0) — Outsider ; 8 HERDUNO (cote 14.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 2 HORACE D'ARTHENAY (cote 5.1) | 4 GENERAL DE CONNEE (cote 5.7) | 14 HEAVEN D'ECAJEUL (cote 6.0) | 1 GISARO (cote 9.4) | 7 GITANO JACK (cote 10.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-08/paris-vincennes/425792_prix-de-mantes-la-jolie.html) | 2 HORACE D'ARTHENAY (cote 5.4) | 4 GENERAL DE CONNEE (cote 5.7) | 14 HEAVEN D'ECAJEUL (cote 5.3) | 15 HELALI DE MONTCEAU (cote 17.0) | 10 GRANTCHESTER (cote 29.0) | 8 HERDUNO (cote 11.0) — Outsider ; 5 HIRIUS DE GUEZ (cote 17.0) — Outsider ; 7 GITANO JACK (cote 9.5) — Outsider ; 15 HELALI DE MONTCEAU (cote 17.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-08/paris-vincennes/425792_prix-de-mantes-la-jolie.html) | 1 GISARO (cote 5.9) | 14 HEAVEN D'ECAJEUL (cote 5.3) | 4 GENERAL DE CONNEE (cote 5.7) | 15 HELALI DE MONTCEAU (cote 17.0) | 7 GITANO JACK (cote 9.5) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 2 HORACE D'ARTHENAY (cote 5.4) | 14 HEAVEN D'ECAJEUL (cote 5.3) | 4 GENERAL DE CONNEE (cote 5.7) | 8 HERDUNO (cote 11.0) | 15 HELALI DE MONTCEAU (cote 17.0) | 7 GITANO JACK (cote 9.5) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 2 HORACE D'ARTHENAY (cote 5.4) | 14 HEAVEN D'ECAJEUL (cote 5.3) | 4 GENERAL DE CONNEE (cote 5.7) | 5 HIRIUS DE GUEZ (cote 17.0) | 10 GRANTCHESTER (cote 29.0) | 10 GRANTCHESTER (cote 29.0) — Outsider ; 15 HELALI DE MONTCEAU (cote 17.0) — Outsider ; 7 GITANO JACK (cote 9.5) — Outsider ; 8 HERDUNO (cote 11.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 2 HORACE D'ARTHENAY (cote 5.4) | 4 GENERAL DE CONNEE (cote 5.7) | 14 HEAVEN D'ECAJEUL (cote 5.3) | 1 GISARO (cote 5.9) | 7 GITANO JACK (cote 9.5) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,19 +21,19 @@ Collecte : 2026-12-08T07:52:30.635542+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 14 HEAVEN D'ECAJEUL (cote 6.0) | 5 |
+| 14 HEAVEN D'ECAJEUL (cote 5.3) | 5 |
 | 4 GENERAL DE CONNEE (cote 5.7) | 5 |
-| 2 HORACE D'ARTHENAY (cote 5.1) | 4 |
-| 15 HELALI DE MONTCEAU (cote 13.0) | 3 |
-| 1 GISARO (cote 9.4) | 2 |
+| 2 HORACE D'ARTHENAY (cote 5.4) | 4 |
+| 15 HELALI DE MONTCEAU (cote 17.0) | 3 |
+| 1 GISARO (cote 5.9) | 2 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
-| Statistique | 14 – 4 – 2 – 15 – 1 | 2 € |
-| Cotes | 2 – 4 – 14 – 1 – 7 | 2 € |
-| Bases + outsiders | 14 – 4 – 2 – 7 – 15 | 2 € |
+| Statistique | 14 – 4 – 2 – 15 – 1 | INCOMPLET : pas de simulation |
+| Cotes | 14 – 2 – 4 – 1 – 7 | INCOMPLET : pas de simulation |
+| Bases + outsiders | 14 – 4 – 2 – 7 – 8 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
 
@@ -53,7 +53,7 @@ Collecte : 2026-12-08T07:52:30.635542+00:00. Avant départ : True. Sources compl
 | 5 HIRIUS DE GUEZ | 1 |
 | 10 GRANTCHESTER | 1 |
 
-Évaluable : oui.
+Évaluable : non — collecte tardive ou moins de cinq sources complètes.
 
 <details><summary>Disponibilité des sources et règles de lecture</summary>
 
