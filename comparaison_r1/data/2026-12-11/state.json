@@ -577,7 +577,8 @@
       "last_reservation_check": {
         "at": "2026-12-11T16:02:18.011382+01:00",
         "stop": "ATTENTE_RESULTAT"
-      }
+      },
+      "settlement_error": "JSONDecodeError"
     },
     {
       "date": "2026-12-11",
@@ -1043,9 +1044,162 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-11T16:04:37.792671+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 10,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_geny+zeturf": {
+              "number": 10,
+              "sites": [
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 5,
+              "name": "PERSIAN DEVA",
+              "source_url": "https://turfin.fr/course/2026-12-11/r1c2-deauville-prix-des-colombages",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Des Colombages",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-11/r1c2-deauville-prix-des-colombages",
+                "sha256": "2eca068b9f545646044923c957c4b42a78094a4ade918f766b2b639c622e5f95",
+                "file": "preuves/2eca068b9f545646044923c957c4b42a78094a4ade918f766b2b639c622e5f95.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
+                "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+                "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
+              },
+              "captured_at": "2026-12-11T16:04:15.776799+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 9.1,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 4.59,
+                "dateRapport": 1797001206000,
+                "favoris": false,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 2,
+              "name": "MAC TYSON",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES COLOMBAGES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
+                "sha256": "717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09",
+                "file": "preuves/717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
+                "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+                "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
+              },
+              "captured_at": "2026-12-11T16:04:17.167115+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 7.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -3.75,
+                "dateRapport": 1797001206000,
+                "favoris": false,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 10,
+              "name": "MANUAE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES COLOMBAGES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
+                "sha256": "717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09",
+                "file": "preuves/717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
+                "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+                "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
+              },
+              "captured_at": "2026-12-11T16:04:17.235656+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001206000,
+                "favoris": true,
+                "numPmu1": 10,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 10,
+              "name": "MANUAE",
+              "source_url": "https://www.geny.com/course/1703970-2026-12-11-deauville-prix-des-colombages/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix des Colombages",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703970-2026-12-11-deauville-prix-des-colombages/partants-pronostics",
+                "sha256": "cdae1e3824ae282ee3341b5d9355709578b4fd011fe5249170e24e03ac94df84",
+                "file": "preuves/cdae1e3824ae282ee3341b5d9355709578b4fd011fe5249170e24e03ac94df84.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
+                "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+                "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
+              },
+              "captured_at": "2026-12-11T16:04:37.792559+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001206000,
+                "favoris": true,
+                "numPmu1": 10,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ],
-      "final_check_started_at": "2026-12-11T15:59:33.334995+01:00",
+      "final_check_started_at": "2026-12-11T16:04:13.420391+01:00",
       "source_checks": {
         "turfin": {
           "url": "https://turfin.fr/course/2026-12-11/r1c2-deauville-prix-des-colombages",
@@ -1069,7 +1223,7 @@
         }
       },
       "groups_frozen_at": "2026-12-11T15:39:53.377637+01:00",
-      "final_check_completed_at": "2026-12-11T15:59:33.764754+01:00"
+      "final_check_completed_at": "2026-12-11T16:04:13.722003+01:00"
     },
     {
       "date": "2026-12-11",
@@ -1381,6 +1535,159 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 1.63,
                 "dateRapport": 1796996741000,
+                "favoris": false,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-11T16:04:57.872841+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 15,
+              "sites": [
+                "turfin",
+                "zeturf"
+              ]
+            },
+            "groupe_turfin+zeturf": {
+              "number": 15,
+              "sites": [
+                "turfin",
+                "zeturf"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 15,
+              "name": "TOMOE GOZEN",
+              "source_url": "https://turfin.fr/course/2026-12-11/r1c3-deauville-prix-des-mas",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Des Mas",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-11/r1c3-deauville-prix-des-mas",
+                "sha256": "cbf41e451e609cf13c606586002b4929484ea1e37ef26a8a404b3356dd3c9c16",
+                "file": "preuves/cbf41e451e609cf13c606586002b4929484ea1e37ef26a8a404b3356dd3c9c16.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
+                "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+                "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
+              },
+              "captured_at": "2026-12-11T16:04:39.224778+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 8.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 1.19,
+                "dateRapport": 1797001241000,
+                "favoris": false,
+                "numPmu1": 15,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 5,
+              "name": "PLAY THE GAME",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES MAS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
+                "sha256": "6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e",
+                "file": "preuves/6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
+                "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+                "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
+              },
+              "captured_at": "2026-12-11T16:04:39.756649+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -9.23,
+                "dateRapport": 1797001241000,
+                "favoris": true,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 15,
+              "name": "TOMOE GOZEN",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES MAS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
+                "sha256": "6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e",
+                "file": "preuves/6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
+                "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+                "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
+              },
+              "captured_at": "2026-12-11T16:04:39.827443+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 8.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 1.19,
+                "dateRapport": 1797001241000,
+                "favoris": false,
+                "numPmu1": 15,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 2,
+              "name": "AVEC DES SI",
+              "source_url": "https://www.geny.com/course/1703971-2026-12-11-deauville-prix-des-mas/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix des Mas",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703971-2026-12-11-deauville-prix-des-mas/partants-pronostics",
+                "sha256": "b1d6b020b82e76a3570003e16ddb28059e99371474a3195ced63d60b8f1430cc",
+                "file": "preuves/b1d6b020b82e76a3570003e16ddb28059e99371474a3195ced63d60b8f1430cc.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
+                "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+                "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
+              },
+              "captured_at": "2026-12-11T16:04:57.872745+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 17.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 6.7,
+                "dateRapport": 1797001241000,
                 "favoris": false,
                 "numPmu1": 2,
                 "grossePrise": false
@@ -1706,6 +2013,159 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-11T16:05:18.004657+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 1,
+              "sites": [
+                "canalturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny": {
+              "number": 1,
+              "sites": [
+                "canalturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 8,
+              "name": "HELLO MASTER",
+              "source_url": "https://turfin.fr/course/2026-12-11/r1c4-deauville-prix-des-chaumines",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Des Chaumines",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-11/r1c4-deauville-prix-des-chaumines",
+                "sha256": "e4e66c9ffcfc0ee9e381eb2ac350a53d91d16db95acaad463b938c1aae62f617",
+                "file": "preuves/e4e66c9ffcfc0ee9e381eb2ac350a53d91d16db95acaad463b938c1aae62f617.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
+                "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+                "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
+              },
+              "captured_at": "2026-12-11T16:04:59.087584+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 14.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 4.47,
+                "dateRapport": 1797001220000,
+                "favoris": false,
+                "numPmu1": 8,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 1,
+              "name": "THIBERVILLE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES CHAUMINES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
+                "sha256": "9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7",
+                "file": "preuves/9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
+                "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+                "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
+              },
+              "captured_at": "2026-12-11T16:04:59.591362+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001220000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 5,
+              "name": "PROTAGONIST",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES CHAUMINES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
+                "sha256": "9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7",
+                "file": "preuves/9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
+                "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+                "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
+              },
+              "captured_at": "2026-12-11T16:04:59.658277+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 12.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -0.81,
+                "dateRapport": 1797001220000,
+                "favoris": false,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 1,
+              "name": "THIBERVILLE",
+              "source_url": "https://www.geny.com/course/1703972-2026-12-11-deauville-prix-des-chaumines/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix des Chaumines",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703972-2026-12-11-deauville-prix-des-chaumines/partants-pronostics",
+                "sha256": "5f70d45206fd3404f3c4e7a926c2c80eed40e3ed1f1a81c621b2a841ceb381a0",
+                "file": "preuves/5f70d45206fd3404f3c4e7a926c2c80eed40e3ed1f1a81c621b2a841ceb381a0.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
+                "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+                "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
+              },
+              "captured_at": "2026-12-11T16:05:18.004545+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001220000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -2019,6 +2479,159 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 3.12,
                 "dateRapport": 1796996701000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-11T16:05:37.717849+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 6,
+              "sites": [
+                "turfin",
+                "geny"
+              ]
+            },
+            "groupe_geny+turfin": {
+              "number": 6,
+              "sites": [
+                "turfin",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 6,
+              "name": "NOT LIKE US",
+              "source_url": "https://turfin.fr/course/2026-12-11/r1c5-deauville-prix-des-chaumieres",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Des Chaumieres",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-11/r1c5-deauville-prix-des-chaumieres",
+                "sha256": "11a1e3411cda863cd03ea5a2827416c8f17a5469b00853ce464041d724c8046c",
+                "file": "preuves/11a1e3411cda863cd03ea5a2827416c8f17a5469b00853ce464041d724c8046c.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
+                "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+                "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
+              },
+              "captured_at": "2026-12-11T16:05:19.489451+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001201000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 1,
+              "name": "TAMISE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES CHAUMIERES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
+                "sha256": "230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177",
+                "file": "preuves/230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
+                "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+                "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
+              },
+              "captured_at": "2026-12-11T16:05:20.012570+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 20.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -0.97,
+                "dateRapport": 1797001201000,
+                "favoris": false,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 5,
+              "name": "SPIRITO",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DES CHAUMIERES",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
+                "sha256": "230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177",
+                "file": "preuves/230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
+                "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+                "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
+              },
+              "captured_at": "2026-12-11T16:05:20.080441+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.4,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 3.22,
+                "dateRapport": 1797001201000,
+                "favoris": false,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 6,
+              "name": "NOT LIKE US",
+              "source_url": "https://www.geny.com/course/1703973-2026-12-11-deauville-prix-des-chaumieres/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix des Chaumières",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703973-2026-12-11-deauville-prix-des-chaumieres/partants-pronostics",
+                "sha256": "10c5a7ebd80ba27b4f87c7fb0e651ae984b606321c0639f85cff42fa98a23f5a",
+                "file": "preuves/10c5a7ebd80ba27b4f87c7fb0e651ae984b606321c0639f85cff42fa98a23f5a.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
+                "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+                "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
+              },
+              "captured_at": "2026-12-11T16:05:37.717747+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001201000,
                 "favoris": true,
                 "numPmu1": 6,
                 "grossePrise": false
@@ -2370,6 +2983,172 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-11T16:05:57.967748+01:00",
+          "groups": {
+            "accord_4_sur_4": {
+              "number": 6,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 6,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+turfin+zeturf": {
+              "number": 6,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 6,
+              "name": "FOREST GALORE",
+              "source_url": "https://turfin.fr/course/2026-12-11/r1c6-deauville-prix-du-sentier-du-littoral",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Du Sentier Du Littoral",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-11/r1c6-deauville-prix-du-sentier-du-littoral",
+                "sha256": "332b4af6afab6b9507d6f9b597e8f67ea4d3a53bbcd626851784c3a4ce93492b",
+                "file": "preuves/332b4af6afab6b9507d6f9b597e8f67ea4d3a53bbcd626851784c3a4ce93492b.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
+                "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+                "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
+              },
+              "captured_at": "2026-12-11T16:05:38.905379+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001231000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 6,
+              "name": "FOREST GALORE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DU SENTIER DU LITTORAL",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
+                "sha256": "36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e",
+                "file": "preuves/36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
+                "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+                "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
+              },
+              "captured_at": "2026-12-11T16:05:39.402195+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001231000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 6,
+              "name": "FOREST GALORE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DU SENTIER DU LITTORAL",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
+                "sha256": "36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e",
+                "file": "preuves/36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
+                "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+                "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
+              },
+              "captured_at": "2026-12-11T16:05:39.467279+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001231000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 6,
+              "name": "FOREST GALORE",
+              "source_url": "https://www.geny.com/course/1703974-2026-12-11-deauville-prix-du-sentier-du-littoral/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix du Sentier du Littoral",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703974-2026-12-11-deauville-prix-du-sentier-du-littoral/partants-pronostics",
+                "sha256": "f01fefe1318e4ad692e740742c81334f70fa27734ea38d8ce67caf0458dd7d62",
+                "file": "preuves/f01fefe1318e4ad692e740742c81334f70fa27734ea38d8ce67caf0458dd7d62.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
+                "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+                "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
+              },
+              "captured_at": "2026-12-11T16:05:57.967658+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001231000,
+                "favoris": true,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -2683,6 +3462,159 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 1.23,
                 "dateRapport": 1796996720000,
+                "favoris": false,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-11T16:06:17.598976+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 2,
+              "sites": [
+                "turfin",
+                "canalturf"
+              ]
+            },
+            "groupe_canalturf+turfin": {
+              "number": 2,
+              "sites": [
+                "turfin",
+                "canalturf"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 2,
+              "name": "STELA TREZY",
+              "source_url": "https://turfin.fr/course/2026-12-11/r1c7-deauville-prix-de-beuvron-en-auge",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Beuvron-En-Auge",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-11/r1c7-deauville-prix-de-beuvron-en-auge",
+                "sha256": "a1d258d9bc6be8c43a36908aaa37b53eb017bb8c8eaeeab04ee5d514f5fc138d",
+                "file": "preuves/a1d258d9bc6be8c43a36908aaa37b53eb017bb8c8eaeeab04ee5d514f5fc138d.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
+                "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+                "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
+              },
+              "captured_at": "2026-12-11T16:05:59.338109+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 2.43,
+                "dateRapport": 1797001220000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 2,
+              "name": "STELA TREZY",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE BEUVRON-EN-AUGE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
+                "sha256": "24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d",
+                "file": "preuves/24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
+                "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+                "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
+              },
+              "captured_at": "2026-12-11T16:05:59.840565+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 2.43,
+                "dateRapport": 1797001220000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 3,
+              "name": "FILLETTE DU HOULEY",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE BEUVRON-EN-AUGE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
+                "sha256": "24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d",
+                "file": "preuves/24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
+                "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+                "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
+              },
+              "captured_at": "2026-12-11T16:05:59.905081+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 1.96,
+                "dateRapport": 1797001220000,
+                "favoris": false,
+                "numPmu1": 3,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 9,
+              "name": "YZYA",
+              "source_url": "https://www.geny.com/course/1703975-2026-12-11-deauville-prix-de-beuvron-en-auge/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Beuvron-en-Auge",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703975-2026-12-11-deauville-prix-de-beuvron-en-auge/partants-pronostics",
+                "sha256": "7d9adc6b971533da34c9a90aed6ed215d00cbc8d1c9f234337595ac111cedee3",
+                "file": "preuves/7d9adc6b971533da34c9a90aed6ed215d00cbc8d1c9f234337595ac111cedee3.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
+                "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+                "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
+              },
+              "captured_at": "2026-12-11T16:06:17.598886+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 8.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001220000,
                 "favoris": false,
                 "numPmu1": 9,
                 "grossePrise": false
@@ -3028,6 +3960,169 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-11T16:06:37.689454+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 1,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 1,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+zeturf": {
+              "number": 1,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 5,
+              "name": "MIGHTY BOY",
+              "source_url": "https://turfin.fr/course/2026-12-11/r1c8-deauville-prix-de-barneville",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Barneville",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-11/r1c8-deauville-prix-de-barneville",
+                "sha256": "23514588cb26b6f01aee97f4bd67d42063648320b47ae695b65f56e5f388a792",
+                "file": "preuves/23514588cb26b6f01aee97f4bd67d42063648320b47ae695b65f56e5f388a792.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
+                "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+                "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
+              },
+              "captured_at": "2026-12-11T16:06:18.668853+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 9.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001214000,
+                "favoris": false,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 1,
+              "name": "DON'T SHUT ME DOWN",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du Quinté PRIX DE BARNEVILLE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
+                "sha256": "e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e",
+                "file": "preuves/e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
+                "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+                "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
+              },
+              "captured_at": "2026-12-11T16:06:19.214393+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.1,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001214000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 1,
+              "name": "DON'T SHUT ME DOWN",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du Quinté PRIX DE BARNEVILLE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
+                "sha256": "e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e",
+                "file": "preuves/e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
+                "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+                "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
+              },
+              "captured_at": "2026-12-11T16:06:19.283513+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.1,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001214000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 1,
+              "name": "DON'T SHUT ME DOWN",
+              "source_url": "https://www.geny.com/course/1703976-2026-12-11-deauville-prix-de-barneville/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Barneville",
+              "evidence": {
+                "url": "https://www.geny.com/course/1703976-2026-12-11-deauville-prix-de-barneville/partants-pronostics",
+                "sha256": "556d998980a2be3b359c8225c043b6623feed8d2e1555725ec4d95dbb2e74e9f",
+                "file": "preuves/556d998980a2be3b359c8225c043b6623feed8d2e1555725ec4d95dbb2e74e9f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
+                "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+                "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
+              },
+              "captured_at": "2026-12-11T16:06:37.689346+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.1,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797001214000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     }
@@ -3035,174 +4130,8 @@
   "notifications": [],
   "morning_preview": {
     "version": 7,
-    "captured_at": "2026-12-11T14:57:13.068731+01:00",
+    "captured_at": "2026-12-11T16:06:37.689556+01:00",
     "races": [
-      {
-        "date": "2026-12-11",
-        "id": "R1C1",
-        "c": 1,
-        "title": "PRIX D'ECQUEMAUVILLE",
-        "departure": "2026-12-11T16:03:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 7,
-            "name": "TREVOR SENORA",
-            "source_url": "https://turfin.fr/course/2026-12-11/r1c1-deauville-prix-d-ecquemauville",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix D'ecquemauville",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-11/r1c1-deauville-prix-d-ecquemauville",
-              "sha256": "c963b8b36fc3263e6cb777c28d48f3b84a78869a84d8a5cb78bf1619bceda159",
-              "file": "preuves/c963b8b36fc3263e6cb777c28d48f3b84a78869a84d8a5cb78bf1619bceda159.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C1/participants",
-              "sha256": "ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00",
-              "file": "preuves/ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00.gz"
-            },
-            "captured_at": "2026-12-11T14:54:31.323631+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.8,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.44,
-              "dateRapport": 1796996748000,
-              "favoris": false,
-              "numPmu1": 7,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 7,
-            "name": "TREVOR SENORA",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426105_prix-d-ecquemauville.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX D'ECQUEMAUVILLE",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426105_prix-d-ecquemauville.html",
-              "sha256": "224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011",
-              "file": "preuves/224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C1/participants",
-              "sha256": "ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00",
-              "file": "preuves/ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00.gz"
-            },
-            "captured_at": "2026-12-11T14:54:32.564896+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.8,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.44,
-              "dateRapport": 1796996748000,
-              "favoris": false,
-              "numPmu1": 7,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 7,
-            "name": "TREVOR SENORA",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426105_prix-d-ecquemauville.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX D'ECQUEMAUVILLE",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426105_prix-d-ecquemauville.html",
-              "sha256": "224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011",
-              "file": "preuves/224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C1/participants",
-              "sha256": "ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00",
-              "file": "preuves/ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00.gz"
-            },
-            "captured_at": "2026-12-11T14:54:32.655440+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.8,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.44,
-              "dateRapport": 1796996748000,
-              "favoris": false,
-              "numPmu1": 7,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 7,
-            "name": "TREVOR SENORA",
-            "source_url": "https://www.geny.com/course/1703969-2026-12-11-deauville-prix-d-ecquemauville/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix d'Ecquemauville",
-            "evidence": {
-              "url": "https://www.geny.com/course/1703969-2026-12-11-deauville-prix-d-ecquemauville/partants-pronostics",
-              "sha256": "0792bf641f1d94e7662c2fd207325b3ad4baf0e20a33fd47947bb8db7823ed43",
-              "file": "preuves/0792bf641f1d94e7662c2fd207325b3ad4baf0e20a33fd47947bb8db7823ed43.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C1/participants",
-              "sha256": "ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00",
-              "file": "preuves/ea6e5d9f22a46ffbbeed80629fd7610d82d29855e09cce119c8fc0418dec4a00.gz"
-            },
-            "captured_at": "2026-12-11T14:54:53.195629+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.8,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.44,
-              "dateRapport": 1796996748000,
-              "favoris": false,
-              "numPmu1": 7,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-11/r1c1-deauville-prix-d-ecquemauville",
-            "sha256": "c963b8b36fc3263e6cb777c28d48f3b84a78869a84d8a5cb78bf1619bceda159",
-            "file": "preuves/c963b8b36fc3263e6cb777c28d48f3b84a78869a84d8a5cb78bf1619bceda159.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426105_prix-d-ecquemauville.html",
-            "sha256": "224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011",
-            "file": "preuves/224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426105_prix-d-ecquemauville.html",
-            "sha256": "224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011",
-            "file": "preuves/224c97a914810885078c2b221d27ef640e54d78d1c6689ddd658dc94b2bb4011.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1703969-2026-12-11-deauville-prix-d-ecquemauville/partants-pronostics",
-            "sha256": "0792bf641f1d94e7662c2fd207325b3ad4baf0e20a33fd47947bb8db7823ed43",
-            "file": "preuves/0792bf641f1d94e7662c2fd207325b3ad4baf0e20a33fd47947bb8db7823ed43.gz"
-          }
-        }
-      },
       {
         "date": "2026-12-11",
         "id": "R1C2",
@@ -3221,15 +4150,15 @@
             "source_title": "Prix Des Colombages",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-11/r1c2-deauville-prix-des-colombages",
-              "sha256": "82f72ccc14138e2891b4f762b7f3f3741f51b04620527524945f5d79d479a25c",
-              "file": "preuves/82f72ccc14138e2891b4f762b7f3f3741f51b04620527524945f5d79d479a25c.gz"
+              "sha256": "2eca068b9f545646044923c957c4b42a78094a4ade918f766b2b639c622e5f95",
+              "file": "preuves/2eca068b9f545646044923c957c4b42a78094a4ade918f766b2b639c622e5f95.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
-              "sha256": "f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169",
-              "file": "preuves/f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169.gz"
+              "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+              "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
             },
-            "captured_at": "2026-12-11T14:54:54.847746+01:00",
+            "captured_at": "2026-12-11T16:04:15.776799+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3237,8 +4166,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 9.1,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.08,
-              "dateRapport": 1796996706000,
+              "nombreIndicateurTendance": 4.59,
+              "dateRapport": 1797001206000,
               "favoris": false,
               "numPmu1": 5,
               "grossePrise": false
@@ -3254,24 +4183,24 @@
             "source_title": "Le pronostic du PRIX DES COLOMBAGES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
-              "sha256": "945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf",
-              "file": "preuves/945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf.gz"
+              "sha256": "717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09",
+              "file": "preuves/717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
-              "sha256": "f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169",
-              "file": "preuves/f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169.gz"
+              "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+              "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
             },
-            "captured_at": "2026-12-11T14:54:55.299049+01:00",
+            "captured_at": "2026-12-11T16:04:17.167115+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.0,
+              "rapport": 7.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -4.76,
-              "dateRapport": 1796996706000,
+              "nombreIndicateurTendance": -3.75,
+              "dateRapport": 1797001206000,
               "favoris": false,
               "numPmu1": 2,
               "grossePrise": false
@@ -3287,15 +4216,15 @@
             "source_title": "Le pronostic du PRIX DES COLOMBAGES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
-              "sha256": "945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf",
-              "file": "preuves/945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf.gz"
+              "sha256": "717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09",
+              "file": "preuves/717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
-              "sha256": "f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169",
-              "file": "preuves/f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169.gz"
+              "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+              "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
             },
-            "captured_at": "2026-12-11T14:54:55.387720+01:00",
+            "captured_at": "2026-12-11T16:04:17.235656+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3303,8 +4232,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 4.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.38,
-              "dateRapport": 1796996706000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001206000,
               "favoris": true,
               "numPmu1": 10,
               "grossePrise": false
@@ -3320,15 +4249,15 @@
             "source_title": "Prix des Colombages",
             "evidence": {
               "url": "https://www.geny.com/course/1703970-2026-12-11-deauville-prix-des-colombages/partants-pronostics",
-              "sha256": "ac4781ce852751590b0ebf761bcc1f3e1e98f351ce9ec877d557708b596edb42",
-              "file": "preuves/ac4781ce852751590b0ebf761bcc1f3e1e98f351ce9ec877d557708b596edb42.gz"
+              "sha256": "cdae1e3824ae282ee3341b5d9355709578b4fd011fe5249170e24e03ac94df84",
+              "file": "preuves/cdae1e3824ae282ee3341b5d9355709578b4fd011fe5249170e24e03ac94df84.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C2/participants",
-              "sha256": "f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169",
-              "file": "preuves/f4afd2dd31405eaa28627f369b0fbc03781135490be10bed4bbca8ec559dc169.gz"
+              "sha256": "b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468",
+              "file": "preuves/b39453da3f9020d461474caf9e5f89768a97011264fe2f293f2ada98fc2aa468.gz"
             },
-            "captured_at": "2026-12-11T14:55:13.099915+01:00",
+            "captured_at": "2026-12-11T16:04:37.792559+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3336,8 +4265,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 4.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.38,
-              "dateRapport": 1796996706000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001206000,
               "favoris": true,
               "numPmu1": 10,
               "grossePrise": false
@@ -3346,28 +4275,31 @@
         },
         "groups": {},
         "errors": {},
+        "final_check_started_at": "2026-12-11T16:04:13.420391+01:00",
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-11/r1c2-deauville-prix-des-colombages",
-            "sha256": "82f72ccc14138e2891b4f762b7f3f3741f51b04620527524945f5d79d479a25c",
-            "file": "preuves/82f72ccc14138e2891b4f762b7f3f3741f51b04620527524945f5d79d479a25c.gz"
+            "sha256": "2eca068b9f545646044923c957c4b42a78094a4ade918f766b2b639c622e5f95",
+            "file": "preuves/2eca068b9f545646044923c957c4b42a78094a4ade918f766b2b639c622e5f95.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
-            "sha256": "945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf",
-            "file": "preuves/945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf.gz"
+            "sha256": "717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09",
+            "file": "preuves/717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426106_prix-des-colombages.html",
-            "sha256": "945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf",
-            "file": "preuves/945f52a2f8afe2eb49378f7ef80135a2cf20b0863ce91dafc8ed4e6c452afadf.gz"
+            "sha256": "717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09",
+            "file": "preuves/717a65a5a93ca9280b29e72cd666420ff097422ab5ca72ccbd810c0c85433d09.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703970-2026-12-11-deauville-prix-des-colombages/partants-pronostics",
-            "sha256": "ac4781ce852751590b0ebf761bcc1f3e1e98f351ce9ec877d557708b596edb42",
-            "file": "preuves/ac4781ce852751590b0ebf761bcc1f3e1e98f351ce9ec877d557708b596edb42.gz"
+            "sha256": "cdae1e3824ae282ee3341b5d9355709578b4fd011fe5249170e24e03ac94df84",
+            "file": "preuves/cdae1e3824ae282ee3341b5d9355709578b4fd011fe5249170e24e03ac94df84.gz"
           }
-        }
+        },
+        "groups_frozen_at": "2026-12-11T15:39:53.377637+01:00",
+        "final_check_completed_at": "2026-12-11T16:04:13.722003+01:00"
       },
       {
         "date": "2026-12-11",
@@ -3387,24 +4319,24 @@
             "source_title": "Prix Des Mas",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-11/r1c3-deauville-prix-des-mas",
-              "sha256": "41005ccfb90d4427b255d94ece6bfbc3805b685a079ea0d7ddb42830d8ece6ab",
-              "file": "preuves/41005ccfb90d4427b255d94ece6bfbc3805b685a079ea0d7ddb42830d8ece6ab.gz"
+              "sha256": "cbf41e451e609cf13c606586002b4929484ea1e37ef26a8a404b3356dd3c9c16",
+              "file": "preuves/cbf41e451e609cf13c606586002b4929484ea1e37ef26a8a404b3356dd3c9c16.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
-              "sha256": "2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182",
-              "file": "preuves/2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182.gz"
+              "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+              "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
             },
-            "captured_at": "2026-12-11T14:55:14.450156+01:00",
+            "captured_at": "2026-12-11T16:04:39.224778+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 10.0,
+              "rapport": 8.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -3.8,
-              "dateRapport": 1796996741000,
+              "nombreIndicateurTendance": 1.19,
+              "dateRapport": 1797001241000,
               "favoris": false,
               "numPmu1": 15,
               "grossePrise": false
@@ -3420,24 +4352,24 @@
             "source_title": "Le pronostic du PRIX DES MAS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
-              "sha256": "6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e",
-              "file": "preuves/6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e.gz"
+              "sha256": "6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e",
+              "file": "preuves/6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
-              "sha256": "2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182",
-              "file": "preuves/2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182.gz"
+              "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+              "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
             },
-            "captured_at": "2026-12-11T14:55:14.916304+01:00",
+            "captured_at": "2026-12-11T16:04:39.756649+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.4,
+              "rapport": 5.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.58,
-              "dateRapport": 1796996741000,
+              "nombreIndicateurTendance": -9.23,
+              "dateRapport": 1797001241000,
               "favoris": true,
               "numPmu1": 5,
               "grossePrise": false
@@ -3453,24 +4385,24 @@
             "source_title": "Le pronostic du PRIX DES MAS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
-              "sha256": "6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e",
-              "file": "preuves/6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e.gz"
+              "sha256": "6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e",
+              "file": "preuves/6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
-              "sha256": "2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182",
-              "file": "preuves/2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182.gz"
+              "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+              "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
             },
-            "captured_at": "2026-12-11T14:55:15.005005+01:00",
+            "captured_at": "2026-12-11T16:04:39.827443+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 10.0,
+              "rapport": 8.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -3.8,
-              "dateRapport": 1796996741000,
+              "nombreIndicateurTendance": 1.19,
+              "dateRapport": 1797001241000,
               "favoris": false,
               "numPmu1": 15,
               "grossePrise": false
@@ -3486,24 +4418,24 @@
             "source_title": "Prix des Mas",
             "evidence": {
               "url": "https://www.geny.com/course/1703971-2026-12-11-deauville-prix-des-mas/partants-pronostics",
-              "sha256": "1b38cfe14a5eb0f729bf2c32768a44ef407beef5232795be561af92c9394516e",
-              "file": "preuves/1b38cfe14a5eb0f729bf2c32768a44ef407beef5232795be561af92c9394516e.gz"
+              "sha256": "b1d6b020b82e76a3570003e16ddb28059e99371474a3195ced63d60b8f1430cc",
+              "file": "preuves/b1d6b020b82e76a3570003e16ddb28059e99371474a3195ced63d60b8f1430cc.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C3/participants",
-              "sha256": "2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182",
-              "file": "preuves/2d619441aa351ffa32bb2694b07f1bad1f575d63fdfac6b380c17711dc918182.gz"
+              "sha256": "f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82",
+              "file": "preuves/f5c509b5293df4c0153141439c1bda7cb8638d1b1dc18cd6c2aeb18f60438d82.gz"
             },
-            "captured_at": "2026-12-11T14:55:33.150227+01:00",
+            "captured_at": "2026-12-11T16:04:57.872745+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 18.0,
+              "rapport": 17.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.63,
-              "dateRapport": 1796996741000,
+              "nombreIndicateurTendance": 6.7,
+              "dateRapport": 1797001241000,
               "favoris": false,
               "numPmu1": 2,
               "grossePrise": false
@@ -3515,23 +4447,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-11/r1c3-deauville-prix-des-mas",
-            "sha256": "41005ccfb90d4427b255d94ece6bfbc3805b685a079ea0d7ddb42830d8ece6ab",
-            "file": "preuves/41005ccfb90d4427b255d94ece6bfbc3805b685a079ea0d7ddb42830d8ece6ab.gz"
+            "sha256": "cbf41e451e609cf13c606586002b4929484ea1e37ef26a8a404b3356dd3c9c16",
+            "file": "preuves/cbf41e451e609cf13c606586002b4929484ea1e37ef26a8a404b3356dd3c9c16.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
-            "sha256": "6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e",
-            "file": "preuves/6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e.gz"
+            "sha256": "6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e",
+            "file": "preuves/6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426107_prix-des-mas.html",
-            "sha256": "6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e",
-            "file": "preuves/6c31a2952ce02dcc985e26f2e9430faceca4d291fed46f3720f822f0f9b6bd6e.gz"
+            "sha256": "6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e",
+            "file": "preuves/6d13a0ea2592a4dc0f6d423a7eb8dbf81291b864f4c530721e6eaecd95cae89e.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703971-2026-12-11-deauville-prix-des-mas/partants-pronostics",
-            "sha256": "1b38cfe14a5eb0f729bf2c32768a44ef407beef5232795be561af92c9394516e",
-            "file": "preuves/1b38cfe14a5eb0f729bf2c32768a44ef407beef5232795be561af92c9394516e.gz"
+            "sha256": "b1d6b020b82e76a3570003e16ddb28059e99371474a3195ced63d60b8f1430cc",
+            "file": "preuves/b1d6b020b82e76a3570003e16ddb28059e99371474a3195ced63d60b8f1430cc.gz"
           }
         }
       },
@@ -3553,24 +4485,24 @@
             "source_title": "Prix Des Chaumines",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-11/r1c4-deauville-prix-des-chaumines",
-              "sha256": "0b8112902b3e1087c7bf2894bebc64a5b915f31ad1d1bc0cdce03105cef27d0f",
-              "file": "preuves/0b8112902b3e1087c7bf2894bebc64a5b915f31ad1d1bc0cdce03105cef27d0f.gz"
+              "sha256": "e4e66c9ffcfc0ee9e381eb2ac350a53d91d16db95acaad463b938c1aae62f617",
+              "file": "preuves/e4e66c9ffcfc0ee9e381eb2ac350a53d91d16db95acaad463b938c1aae62f617.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
-              "sha256": "6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356",
-              "file": "preuves/6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356.gz"
+              "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+              "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
             },
-            "captured_at": "2026-12-11T14:55:34.508939+01:00",
+            "captured_at": "2026-12-11T16:04:59.087584+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 13.0,
+              "rapport": 14.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.72,
-              "dateRapport": 1796996720000,
+              "nombreIndicateurTendance": 4.47,
+              "dateRapport": 1797001220000,
               "favoris": false,
               "numPmu1": 8,
               "grossePrise": false
@@ -3586,24 +4518,24 @@
             "source_title": "Le pronostic du PRIX DES CHAUMINES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
-              "sha256": "62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f",
-              "file": "preuves/62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f.gz"
+              "sha256": "9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7",
+              "file": "preuves/9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
-              "sha256": "6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356",
-              "file": "preuves/6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356.gz"
+              "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+              "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
             },
-            "captured_at": "2026-12-11T14:55:34.990505+01:00",
+            "captured_at": "2026-12-11T16:04:59.591362+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.3,
+              "rapport": 3.6,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796996720000,
+              "dateRapport": 1797001220000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -3619,24 +4551,24 @@
             "source_title": "Le pronostic du PRIX DES CHAUMINES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
-              "sha256": "62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f",
-              "file": "preuves/62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f.gz"
+              "sha256": "9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7",
+              "file": "preuves/9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
-              "sha256": "6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356",
-              "file": "preuves/6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356.gz"
+              "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+              "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
             },
-            "captured_at": "2026-12-11T14:55:35.080758+01:00",
+            "captured_at": "2026-12-11T16:04:59.658277+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 11.0,
+              "rapport": 12.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.66,
-              "dateRapport": 1796996720000,
+              "nombreIndicateurTendance": -0.81,
+              "dateRapport": 1797001220000,
               "favoris": false,
               "numPmu1": 5,
               "grossePrise": false
@@ -3652,24 +4584,24 @@
             "source_title": "Prix des Chaumines",
             "evidence": {
               "url": "https://www.geny.com/course/1703972-2026-12-11-deauville-prix-des-chaumines/partants-pronostics",
-              "sha256": "2fb30f1a161291a1049b9607d1178352d3f33cbaaa83f14427bc9426a0c841e3",
-              "file": "preuves/2fb30f1a161291a1049b9607d1178352d3f33cbaaa83f14427bc9426a0c841e3.gz"
+              "sha256": "5f70d45206fd3404f3c4e7a926c2c80eed40e3ed1f1a81c621b2a841ceb381a0",
+              "file": "preuves/5f70d45206fd3404f3c4e7a926c2c80eed40e3ed1f1a81c621b2a841ceb381a0.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C4/participants",
-              "sha256": "6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356",
-              "file": "preuves/6e4ae784e7a0866c95af49338ba9db7bb53f4df923df4f912be79cb007de0356.gz"
+              "sha256": "3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65",
+              "file": "preuves/3ee39ed84da7a16879e667b72a8fd383cc1c7466a63e4f149f1c5e22837adf65.gz"
             },
-            "captured_at": "2026-12-11T14:55:53.152122+01:00",
+            "captured_at": "2026-12-11T16:05:18.004545+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.3,
+              "rapport": 3.6,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796996720000,
+              "dateRapport": 1797001220000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -3681,23 +4613,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-11/r1c4-deauville-prix-des-chaumines",
-            "sha256": "0b8112902b3e1087c7bf2894bebc64a5b915f31ad1d1bc0cdce03105cef27d0f",
-            "file": "preuves/0b8112902b3e1087c7bf2894bebc64a5b915f31ad1d1bc0cdce03105cef27d0f.gz"
+            "sha256": "e4e66c9ffcfc0ee9e381eb2ac350a53d91d16db95acaad463b938c1aae62f617",
+            "file": "preuves/e4e66c9ffcfc0ee9e381eb2ac350a53d91d16db95acaad463b938c1aae62f617.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
-            "sha256": "62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f",
-            "file": "preuves/62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f.gz"
+            "sha256": "9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7",
+            "file": "preuves/9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426108_prix-des-chaumines.html",
-            "sha256": "62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f",
-            "file": "preuves/62507b672e3e99482c34b4aeb9d4a8b9108f09f370e5340998ab30359b6c129f.gz"
+            "sha256": "9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7",
+            "file": "preuves/9dbd891829c5d42baf958b32798d911917fc0413b7634abc722bddbce1b5f1b7.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703972-2026-12-11-deauville-prix-des-chaumines/partants-pronostics",
-            "sha256": "2fb30f1a161291a1049b9607d1178352d3f33cbaaa83f14427bc9426a0c841e3",
-            "file": "preuves/2fb30f1a161291a1049b9607d1178352d3f33cbaaa83f14427bc9426a0c841e3.gz"
+            "sha256": "5f70d45206fd3404f3c4e7a926c2c80eed40e3ed1f1a81c621b2a841ceb381a0",
+            "file": "preuves/5f70d45206fd3404f3c4e7a926c2c80eed40e3ed1f1a81c621b2a841ceb381a0.gz"
           }
         }
       },
@@ -3719,24 +4651,24 @@
             "source_title": "Prix Des Chaumieres",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-11/r1c5-deauville-prix-des-chaumieres",
-              "sha256": "e932a7ba44afe52bb52035b474f71bab947479279a0557d5af59cf0afcaa99d3",
-              "file": "preuves/e932a7ba44afe52bb52035b474f71bab947479279a0557d5af59cf0afcaa99d3.gz"
+              "sha256": "11a1e3411cda863cd03ea5a2827416c8f17a5469b00853ce464041d724c8046c",
+              "file": "preuves/11a1e3411cda863cd03ea5a2827416c8f17a5469b00853ce464041d724c8046c.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
-              "sha256": "e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3",
-              "file": "preuves/e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3.gz"
+              "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+              "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
             },
-            "captured_at": "2026-12-11T14:55:54.084534+01:00",
+            "captured_at": "2026-12-11T16:05:19.489451+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.3,
+              "rapport": 3.6,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 3.12,
-              "dateRapport": 1796996701000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001201000,
               "favoris": true,
               "numPmu1": 6,
               "grossePrise": false
@@ -3752,24 +4684,24 @@
             "source_title": "Le pronostic du PRIX DES CHAUMIERES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
-              "sha256": "199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d",
-              "file": "preuves/199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d.gz"
+              "sha256": "230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177",
+              "file": "preuves/230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
-              "sha256": "e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3",
-              "file": "preuves/e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3.gz"
+              "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+              "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
             },
-            "captured_at": "2026-12-11T14:55:54.543803+01:00",
+            "captured_at": "2026-12-11T16:05:20.012570+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 19.0,
+              "rapport": 20.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.63,
-              "dateRapport": 1796996701000,
+              "nombreIndicateurTendance": -0.97,
+              "dateRapport": 1797001201000,
               "favoris": false,
               "numPmu1": 1,
               "grossePrise": false
@@ -3785,24 +4717,24 @@
             "source_title": "Le pronostic du PRIX DES CHAUMIERES",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
-              "sha256": "199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d",
-              "file": "preuves/199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d.gz"
+              "sha256": "230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177",
+              "file": "preuves/230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
-              "sha256": "e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3",
-              "file": "preuves/e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3.gz"
+              "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+              "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
             },
-            "captured_at": "2026-12-11T14:55:54.633162+01:00",
+            "captured_at": "2026-12-11T16:05:20.080441+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.9,
+              "rapport": 6.4,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796996701000,
+              "nombreIndicateurTendance": 3.22,
+              "dateRapport": 1797001201000,
               "favoris": false,
               "numPmu1": 5,
               "grossePrise": false
@@ -3818,24 +4750,24 @@
             "source_title": "Prix des Chaumières",
             "evidence": {
               "url": "https://www.geny.com/course/1703973-2026-12-11-deauville-prix-des-chaumieres/partants-pronostics",
-              "sha256": "67f2557f802e2c651b2290eee552d94258946db9cfe68fc6165e30a9b7e45a67",
-              "file": "preuves/67f2557f802e2c651b2290eee552d94258946db9cfe68fc6165e30a9b7e45a67.gz"
+              "sha256": "10c5a7ebd80ba27b4f87c7fb0e651ae984b606321c0639f85cff42fa98a23f5a",
+              "file": "preuves/10c5a7ebd80ba27b4f87c7fb0e651ae984b606321c0639f85cff42fa98a23f5a.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C5/participants",
-              "sha256": "e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3",
-              "file": "preuves/e05131c1efc44e1e3495480be4724a4876e44aae081cedd4707f731edb2850c3.gz"
+              "sha256": "ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa",
+              "file": "preuves/ca28f7999a97ac060df0e64893ea4edcd4b5b5d10929d0cdeab7be4d692d61aa.gz"
             },
-            "captured_at": "2026-12-11T14:56:13.032314+01:00",
+            "captured_at": "2026-12-11T16:05:37.717747+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.3,
+              "rapport": 3.6,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 3.12,
-              "dateRapport": 1796996701000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001201000,
               "favoris": true,
               "numPmu1": 6,
               "grossePrise": false
@@ -3847,23 +4779,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-11/r1c5-deauville-prix-des-chaumieres",
-            "sha256": "e932a7ba44afe52bb52035b474f71bab947479279a0557d5af59cf0afcaa99d3",
-            "file": "preuves/e932a7ba44afe52bb52035b474f71bab947479279a0557d5af59cf0afcaa99d3.gz"
+            "sha256": "11a1e3411cda863cd03ea5a2827416c8f17a5469b00853ce464041d724c8046c",
+            "file": "preuves/11a1e3411cda863cd03ea5a2827416c8f17a5469b00853ce464041d724c8046c.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
-            "sha256": "199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d",
-            "file": "preuves/199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d.gz"
+            "sha256": "230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177",
+            "file": "preuves/230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426109_prix-des-chaumieres.html",
-            "sha256": "199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d",
-            "file": "preuves/199625da66beb10a137cf67334b57f3910974a83b47eb92b188d484083a4408d.gz"
+            "sha256": "230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177",
+            "file": "preuves/230637c8be514fba2d6d7ef801f8da52e87b55418d1a60e2622eb41e32517177.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703973-2026-12-11-deauville-prix-des-chaumieres/partants-pronostics",
-            "sha256": "67f2557f802e2c651b2290eee552d94258946db9cfe68fc6165e30a9b7e45a67",
-            "file": "preuves/67f2557f802e2c651b2290eee552d94258946db9cfe68fc6165e30a9b7e45a67.gz"
+            "sha256": "10c5a7ebd80ba27b4f87c7fb0e651ae984b606321c0639f85cff42fa98a23f5a",
+            "file": "preuves/10c5a7ebd80ba27b4f87c7fb0e651ae984b606321c0639f85cff42fa98a23f5a.gz"
           }
         }
       },
@@ -3885,27 +4817,27 @@
             "source_title": "Prix Du Sentier Du Littoral",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-11/r1c6-deauville-prix-du-sentier-du-littoral",
-              "sha256": "7db0751f86f6131fff961ce6b325a90c6447fa156a1a563e78b30038a2e84d8b",
-              "file": "preuves/7db0751f86f6131fff961ce6b325a90c6447fa156a1a563e78b30038a2e84d8b.gz"
+              "sha256": "332b4af6afab6b9507d6f9b597e8f67ea4d3a53bbcd626851784c3a4ce93492b",
+              "file": "preuves/332b4af6afab6b9507d6f9b597e8f67ea4d3a53bbcd626851784c3a4ce93492b.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
-              "sha256": "14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee",
-              "file": "preuves/14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee.gz"
+              "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+              "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
             },
-            "captured_at": "2026-12-11T14:56:14.487360+01:00",
+            "captured_at": "2026-12-11T16:05:38.905379+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
+              "rapport": 2.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -17.24,
-              "dateRapport": 1796996731000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001231000,
               "favoris": true,
               "numPmu1": 6,
-              "grossePrise": true
+              "grossePrise": false
             }
           },
           "canalturf": {
@@ -3918,27 +4850,27 @@
             "source_title": "Le pronostic du PRIX DU SENTIER DU LITTORAL",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
-              "sha256": "6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c",
-              "file": "preuves/6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c.gz"
+              "sha256": "36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e",
+              "file": "preuves/36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
-              "sha256": "14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee",
-              "file": "preuves/14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee.gz"
+              "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+              "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
             },
-            "captured_at": "2026-12-11T14:56:14.931989+01:00",
+            "captured_at": "2026-12-11T16:05:39.402195+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
+              "rapport": 2.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -17.24,
-              "dateRapport": 1796996731000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001231000,
               "favoris": true,
               "numPmu1": 6,
-              "grossePrise": true
+              "grossePrise": false
             }
           },
           "zeturf": {
@@ -3951,27 +4883,27 @@
             "source_title": "Le pronostic du PRIX DU SENTIER DU LITTORAL",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
-              "sha256": "6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c",
-              "file": "preuves/6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c.gz"
+              "sha256": "36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e",
+              "file": "preuves/36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
-              "sha256": "14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee",
-              "file": "preuves/14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee.gz"
+              "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+              "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
             },
-            "captured_at": "2026-12-11T14:56:15.020505+01:00",
+            "captured_at": "2026-12-11T16:05:39.467279+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
+              "rapport": 2.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -17.24,
-              "dateRapport": 1796996731000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001231000,
               "favoris": true,
               "numPmu1": 6,
-              "grossePrise": true
+              "grossePrise": false
             }
           },
           "geny": {
@@ -3984,27 +4916,27 @@
             "source_title": "Prix du Sentier du Littoral",
             "evidence": {
               "url": "https://www.geny.com/course/1703974-2026-12-11-deauville-prix-du-sentier-du-littoral/partants-pronostics",
-              "sha256": "e5583f75a2facdd3a48d5a53fe57097fa9ecc7f4e0e6d855df9f40081822cc11",
-              "file": "preuves/e5583f75a2facdd3a48d5a53fe57097fa9ecc7f4e0e6d855df9f40081822cc11.gz"
+              "sha256": "f01fefe1318e4ad692e740742c81334f70fa27734ea38d8ce67caf0458dd7d62",
+              "file": "preuves/f01fefe1318e4ad692e740742c81334f70fa27734ea38d8ce67caf0458dd7d62.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C6/participants",
-              "sha256": "14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee",
-              "file": "preuves/14a96094b1d19be39c89e986cbbc7c334f3b0b3c0c201af0f0d5920c078043ee.gz"
+              "sha256": "425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a",
+              "file": "preuves/425859fa88ad00f7610c9674b7e7c645527bd19081a54a4de1f80578429aa59a.gz"
             },
-            "captured_at": "2026-12-11T14:56:32.973018+01:00",
+            "captured_at": "2026-12-11T16:05:57.967658+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
+              "rapport": 2.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -17.24,
-              "dateRapport": 1796996731000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001231000,
               "favoris": true,
               "numPmu1": 6,
-              "grossePrise": true
+              "grossePrise": false
             }
           }
         },
@@ -4013,23 +4945,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-11/r1c6-deauville-prix-du-sentier-du-littoral",
-            "sha256": "7db0751f86f6131fff961ce6b325a90c6447fa156a1a563e78b30038a2e84d8b",
-            "file": "preuves/7db0751f86f6131fff961ce6b325a90c6447fa156a1a563e78b30038a2e84d8b.gz"
+            "sha256": "332b4af6afab6b9507d6f9b597e8f67ea4d3a53bbcd626851784c3a4ce93492b",
+            "file": "preuves/332b4af6afab6b9507d6f9b597e8f67ea4d3a53bbcd626851784c3a4ce93492b.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
-            "sha256": "6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c",
-            "file": "preuves/6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c.gz"
+            "sha256": "36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e",
+            "file": "preuves/36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426110_prix-du-sentier-du-littoral.html",
-            "sha256": "6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c",
-            "file": "preuves/6ea8421daa13196dbe4205c576e1c631f0b4c7b709379ba7e6c4bc21341b617c.gz"
+            "sha256": "36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e",
+            "file": "preuves/36bdb5c7e3fec63dd6036f3274f08877f7a9a81c0b6f6e25309276ec0e242f3e.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703974-2026-12-11-deauville-prix-du-sentier-du-littoral/partants-pronostics",
-            "sha256": "e5583f75a2facdd3a48d5a53fe57097fa9ecc7f4e0e6d855df9f40081822cc11",
-            "file": "preuves/e5583f75a2facdd3a48d5a53fe57097fa9ecc7f4e0e6d855df9f40081822cc11.gz"
+            "sha256": "f01fefe1318e4ad692e740742c81334f70fa27734ea38d8ce67caf0458dd7d62",
+            "file": "preuves/f01fefe1318e4ad692e740742c81334f70fa27734ea38d8ce67caf0458dd7d62.gz"
           }
         }
       },
@@ -4051,24 +4983,24 @@
             "source_title": "Prix De Beuvron-En-Auge",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-11/r1c7-deauville-prix-de-beuvron-en-auge",
-              "sha256": "48db4197ba204dabdec75a19d28d23cd8a4ecc26012ae8647b15bba1fae176c7",
-              "file": "preuves/48db4197ba204dabdec75a19d28d23cd8a4ecc26012ae8647b15bba1fae176c7.gz"
+              "sha256": "a1d258d9bc6be8c43a36908aaa37b53eb017bb8c8eaeeab04ee5d514f5fc138d",
+              "file": "preuves/a1d258d9bc6be8c43a36908aaa37b53eb017bb8c8eaeeab04ee5d514f5fc138d.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
-              "sha256": "c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c",
-              "file": "preuves/c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c.gz"
+              "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+              "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
             },
-            "captured_at": "2026-12-11T14:56:34.064744+01:00",
+            "captured_at": "2026-12-11T16:05:59.338109+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.9,
+              "rapport": 4.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.63,
-              "dateRapport": 1796996720000,
+              "nombreIndicateurTendance": 2.43,
+              "dateRapport": 1797001220000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -4084,24 +5016,24 @@
             "source_title": "Le pronostic du PRIX DE BEUVRON-EN-AUGE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
-              "sha256": "143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c",
-              "file": "preuves/143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c.gz"
+              "sha256": "24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d",
+              "file": "preuves/24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
-              "sha256": "c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c",
-              "file": "preuves/c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c.gz"
+              "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+              "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
             },
-            "captured_at": "2026-12-11T14:56:34.539649+01:00",
+            "captured_at": "2026-12-11T16:05:59.840565+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.9,
+              "rapport": 4.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.63,
-              "dateRapport": 1796996720000,
+              "nombreIndicateurTendance": 2.43,
+              "dateRapport": 1797001220000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -4117,24 +5049,24 @@
             "source_title": "Le pronostic du PRIX DE BEUVRON-EN-AUGE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
-              "sha256": "143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c",
-              "file": "preuves/143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c.gz"
+              "sha256": "24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d",
+              "file": "preuves/24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
-              "sha256": "c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c",
-              "file": "preuves/c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c.gz"
+              "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+              "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
             },
-            "captured_at": "2026-12-11T14:56:34.626372+01:00",
+            "captured_at": "2026-12-11T16:05:59.905081+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.5,
+              "rapport": 5.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -3.5,
-              "dateRapport": 1796996720000,
+              "nombreIndicateurTendance": 1.96,
+              "dateRapport": 1797001220000,
               "favoris": false,
               "numPmu1": 3,
               "grossePrise": false
@@ -4150,24 +5082,24 @@
             "source_title": "Prix de Beuvron-en-Auge",
             "evidence": {
               "url": "https://www.geny.com/course/1703975-2026-12-11-deauville-prix-de-beuvron-en-auge/partants-pronostics",
-              "sha256": "e287a5225f5607ac181c1aefe7822a54e4a29434a8eedd458f652fceb25be6ac",
-              "file": "preuves/e287a5225f5607ac181c1aefe7822a54e4a29434a8eedd458f652fceb25be6ac.gz"
+              "sha256": "7d9adc6b971533da34c9a90aed6ed215d00cbc8d1c9f234337595ac111cedee3",
+              "file": "preuves/7d9adc6b971533da34c9a90aed6ed215d00cbc8d1c9f234337595ac111cedee3.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C7/participants",
-              "sha256": "c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c",
-              "file": "preuves/c1b51b068f5ba282ae6ea887188dd4b75510f5f81a1d8fb30e8ab065d8f9907c.gz"
+              "sha256": "8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f",
+              "file": "preuves/8877be50ff8d491f7644db0b36870e1351037c16b2de494ea929ba0d696c5b5f.gz"
             },
-            "captured_at": "2026-12-11T14:56:52.978040+01:00",
+            "captured_at": "2026-12-11T16:06:17.598886+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.2,
+              "rapport": 8.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.23,
-              "dateRapport": 1796996720000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001220000,
               "favoris": false,
               "numPmu1": 9,
               "grossePrise": false
@@ -4179,23 +5111,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-11/r1c7-deauville-prix-de-beuvron-en-auge",
-            "sha256": "48db4197ba204dabdec75a19d28d23cd8a4ecc26012ae8647b15bba1fae176c7",
-            "file": "preuves/48db4197ba204dabdec75a19d28d23cd8a4ecc26012ae8647b15bba1fae176c7.gz"
+            "sha256": "a1d258d9bc6be8c43a36908aaa37b53eb017bb8c8eaeeab04ee5d514f5fc138d",
+            "file": "preuves/a1d258d9bc6be8c43a36908aaa37b53eb017bb8c8eaeeab04ee5d514f5fc138d.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
-            "sha256": "143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c",
-            "file": "preuves/143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c.gz"
+            "sha256": "24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d",
+            "file": "preuves/24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426111_prix-de-beuvron-en-auge.html",
-            "sha256": "143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c",
-            "file": "preuves/143db78822e9783da064336e94b58ce6ddbfaa989136a0556334660e307b3a5c.gz"
+            "sha256": "24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d",
+            "file": "preuves/24a7d26af2b1e98a3854730b34357835b8f64d4b1ee0452cc2c5ad3a4e3df62d.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703975-2026-12-11-deauville-prix-de-beuvron-en-auge/partants-pronostics",
-            "sha256": "e287a5225f5607ac181c1aefe7822a54e4a29434a8eedd458f652fceb25be6ac",
-            "file": "preuves/e287a5225f5607ac181c1aefe7822a54e4a29434a8eedd458f652fceb25be6ac.gz"
+            "sha256": "7d9adc6b971533da34c9a90aed6ed215d00cbc8d1c9f234337595ac111cedee3",
+            "file": "preuves/7d9adc6b971533da34c9a90aed6ed215d00cbc8d1c9f234337595ac111cedee3.gz"
           }
         }
       },
@@ -4217,15 +5149,15 @@
             "source_title": "Prix De Barneville",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-11/r1c8-deauville-prix-de-barneville",
-              "sha256": "9ee2a8f4124c2ef68be47f8022399e092b427844970a9a7659142c59320675bc",
-              "file": "preuves/9ee2a8f4124c2ef68be47f8022399e092b427844970a9a7659142c59320675bc.gz"
+              "sha256": "23514588cb26b6f01aee97f4bd67d42063648320b47ae695b65f56e5f388a792",
+              "file": "preuves/23514588cb26b6f01aee97f4bd67d42063648320b47ae695b65f56e5f388a792.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
-              "sha256": "5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20",
-              "file": "preuves/5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20.gz"
+              "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+              "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
             },
-            "captured_at": "2026-12-11T14:56:54.052402+01:00",
+            "captured_at": "2026-12-11T16:06:18.668853+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4234,7 +5166,7 @@
               "rapport": 9.9,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1796996714000,
+              "dateRapport": 1797001214000,
               "favoris": false,
               "numPmu1": 5,
               "grossePrise": false
@@ -4250,24 +5182,24 @@
             "source_title": "Le pronostic du Quinté PRIX DE BARNEVILLE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
-              "sha256": "4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463",
-              "file": "preuves/4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463.gz"
+              "sha256": "e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e",
+              "file": "preuves/e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
-              "sha256": "5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20",
-              "file": "preuves/5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20.gz"
+              "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+              "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
             },
-            "captured_at": "2026-12-11T14:56:54.539491+01:00",
+            "captured_at": "2026-12-11T16:06:19.214393+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.4,
+              "rapport": 5.1,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.81,
-              "dateRapport": 1796996714000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001214000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -4283,24 +5215,24 @@
             "source_title": "Le pronostic du Quinté PRIX DE BARNEVILLE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
-              "sha256": "4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463",
-              "file": "preuves/4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463.gz"
+              "sha256": "e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e",
+              "file": "preuves/e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
-              "sha256": "5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20",
-              "file": "preuves/5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20.gz"
+              "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+              "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
             },
-            "captured_at": "2026-12-11T14:56:54.632519+01:00",
+            "captured_at": "2026-12-11T16:06:19.283513+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.4,
+              "rapport": 5.1,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.81,
-              "dateRapport": 1796996714000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001214000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -4316,24 +5248,24 @@
             "source_title": "Prix de Barneville",
             "evidence": {
               "url": "https://www.geny.com/course/1703976-2026-12-11-deauville-prix-de-barneville/partants-pronostics",
-              "sha256": "ab570aff1ad22b53b50080bbd4457d00df24fd11b7cf428ad102c715e8ecaf10",
-              "file": "preuves/ab570aff1ad22b53b50080bbd4457d00df24fd11b7cf428ad102c715e8ecaf10.gz"
+              "sha256": "556d998980a2be3b359c8225c043b6623feed8d2e1555725ec4d95dbb2e74e9f",
+              "file": "preuves/556d998980a2be3b359c8225c043b6623feed8d2e1555725ec4d95dbb2e74e9f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/11122026/R1/C8/participants",
-              "sha256": "5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20",
-              "file": "preuves/5fb813ff1719c78e88706397502abdd2279c1e148f47f0a17409f64bdd57bd20.gz"
+              "sha256": "2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495",
+              "file": "preuves/2f91c81202bf39a68ab8a708d5ecbdd648d5131f4e67de96373b78747e742495.gz"
             },
-            "captured_at": "2026-12-11T14:57:13.068529+01:00",
+            "captured_at": "2026-12-11T16:06:37.689346+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.4,
+              "rapport": 5.1,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.81,
-              "dateRapport": 1796996714000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797001214000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -4345,23 +5277,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-11/r1c8-deauville-prix-de-barneville",
-            "sha256": "9ee2a8f4124c2ef68be47f8022399e092b427844970a9a7659142c59320675bc",
-            "file": "preuves/9ee2a8f4124c2ef68be47f8022399e092b427844970a9a7659142c59320675bc.gz"
+            "sha256": "23514588cb26b6f01aee97f4bd67d42063648320b47ae695b65f56e5f388a792",
+            "file": "preuves/23514588cb26b6f01aee97f4bd67d42063648320b47ae695b65f56e5f388a792.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
-            "sha256": "4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463",
-            "file": "preuves/4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463.gz"
+            "sha256": "e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e",
+            "file": "preuves/e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html",
-            "sha256": "4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463",
-            "file": "preuves/4eaf0358bd65089b01e921ff6c7788380200a86f1d9cd93bca009277a53b4463.gz"
+            "sha256": "e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e",
+            "file": "preuves/e4205949fb55043a1e41d2ae3749c53a5c7e403fcec0f1f4078a55765a32d31e.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1703976-2026-12-11-deauville-prix-de-barneville/partants-pronostics",
-            "sha256": "ab570aff1ad22b53b50080bbd4457d00df24fd11b7cf428ad102c715e8ecaf10",
-            "file": "preuves/ab570aff1ad22b53b50080bbd4457d00df24fd11b7cf428ad102c715e8ecaf10.gz"
+            "sha256": "556d998980a2be3b359c8225c043b6623feed8d2e1555725ec4d95dbb2e74e9f",
+            "file": "preuves/556d998980a2be3b359c8225c043b6623feed8d2e1555725ec4d95dbb2e74e9f.gz"
           }
         }
       }
