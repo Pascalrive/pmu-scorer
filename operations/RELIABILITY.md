@@ -1,4 +1,4 @@
-# Contrôles et bilans — correctifs des 5 et 7 décembre 2026
+# Contrôles et bilans — correctifs des 5, 7 et 11 décembre 2026
 
 Les règles de pari, plafonds, périodes d'essai et comptes restent inchangés.
 
@@ -59,3 +59,18 @@ pronostics ont été envoyés : contrôler le run enfant et son journal de reçu
 
 Aucune mise manquée n'est reconstituée. Les rapports manquants restent en attente.
 Les envois Telegram incertains ne sont pas retentés automatiquement.
+
+## File bloquée : correctif du 11 décembre
+
+Une session de relais `queued` depuis au moins quinze minutes est vérifiée à
+nouveau dans l'API, puis annulée uniquement si elle est toujours en attente.
+L'annulation doit être confirmée (`completed`) avant tout remplacement. Si elle
+ne l'est pas, la récupération échoue explicitement et sera retentée. Aucun run
+en cours, collecteur, programme de pari ou en attente sans horodatage vérifiable
+n'est annulé. Le run courant est exclu uniquement au passage de relais.
+
+La recherche des relais en attente est paginée séparément de la liste récente :
+un ancien blocage ne peut plus être masqué par trente nouveaux runs terminés.
+Le workflow de récupération démarre aussi lors des changements du code du relais.
+Il conserve la vérification du dépôt public et de la désactivation manuelle.
+Un run vert ne prouve toujours pas un envoi : vérifier les reçus avant départ.

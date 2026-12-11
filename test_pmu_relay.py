@@ -61,7 +61,7 @@ class RelayTests(unittest.TestCase):
         self.assertEqual(api.call_args.args[1], {'ref': 'main', 'inputs': {}})
         api.reset_mock(); api.return_value = {'workflow_runs': [running, {'id': 43, 'status': 'queued'}]}
         self.assertFalse(relay.dispatch_if_ready(relay.SELF, {}, self.now, ignore_id='42', api=api))
-        self.assertEqual(api.call_count, 1)
+        self.assertEqual(api.call_count, 2)
 
     def test_one_failed_account_does_not_block_others(self):
         with patch.object(relay, 'dispatch_if_ready', side_effect=[RuntimeError('API'), True, True, True]) as dispatch:
@@ -167,14 +167,14 @@ class RelayTests(unittest.TestCase):
     def test_recovery_restarts_cancelled_or_failed_session(self):
         for conclusion in ('cancelled', 'failure', 'timed_out', 'success'):
             api = Mock(side_effect=[{'private':False}, {'state':'active'},
-                       {'workflow_runs':[{'id':1,'status':'completed','conclusion':conclusion}]}, None])
+                       {'workflow_runs':[{'id':1,'status':'completed','conclusion':conclusion}]}, {'workflow_runs':[]}, None])
             self.assertTrue(relay.recover(api, self.now))
             self.assertEqual(api.call_args.args[1], {'ref':'main','inputs':{}})
 
     def test_recovery_respects_running_session_and_explicit_disable(self):
         api = Mock(side_effect=[{'private':False}, {'state':'active'},
-                   {'workflow_runs':[{'id':1,'status':'queued'}]}])
-        self.assertFalse(relay.recover(api, self.now)); self.assertEqual(api.call_count,3)
+                   {'workflow_runs':[{'id':1,'status':'queued'}]}, {'workflow_runs':[]}])
+        self.assertFalse(relay.recover(api, self.now)); self.assertEqual(api.call_count,4)
         api = Mock(side_effect=[{'private':False}, {'state':'disabled_manually'}])
         self.assertFalse(relay.recover(api, self.now)); self.assertEqual(api.call_count,2)
 
@@ -182,6 +182,59 @@ class RelayTests(unittest.TestCase):
         api = Mock(return_value={'private':True})
         with self.assertRaises(RuntimeError): relay.recover(api, self.now)
         self.assertEqual(api.call_count,1)
+
+    def test_old_queue_hidden_by_recent_runs_is_cancelled_then_replaced(self):
+        old = {'id': 7, 'status': 'queued', 'created_at': (self.now-timedelta(days=4)).isoformat()}
+        done = dict(old, status='completed', conclusion='cancelled')
+        replies = [{'workflow_runs':[{'id':9,'status':'completed'}]},
+                   {'workflow_runs':[old]}, old, None, done, None]
+        api = Mock(side_effect=replies)
+        self.assertTrue(relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api))
+        self.assertIn(unittest.mock.call('actions/runs/7/cancel', {}), api.call_args_list)
+        self.assertEqual(api.call_args.args[0], f'actions/workflows/{relay.SELF}/dispatches')
+
+    def test_stale_queue_that_started_is_never_cancelled(self):
+        old = {'id':7,'status':'queued','created_at':(self.now-timedelta(hours=1)).isoformat()}
+        api = Mock(side_effect=[{'workflow_runs':[]},{'workflow_runs':[old]},dict(old,status='in_progress')])
+        self.assertFalse(relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api))
+        self.assertFalse(any(c.args[0].endswith('/cancel') for c in api.call_args_list))
+
+    def test_unconfirmed_cancel_fails_closed(self):
+        old = {'id':7,'status':'queued','created_at':(self.now-timedelta(hours=1)).isoformat()}
+        api = Mock(side_effect=[{'workflow_runs':[]},{'workflow_runs':[old]},old,None]+[old]*4)
+        with patch.object(relay.time,'sleep'), self.assertRaisesRegex(RuntimeError,'not confirmed'):
+            relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api)
+        self.assertFalse(any(c.args[0].endswith('/dispatches') for c in api.call_args_list))
+
+    def test_stale_queue_never_cancels_other_programmes(self):
+        old = {'id':7,'status':'queued','created_at':(self.now-timedelta(days=4)).isoformat()}
+        api = Mock(return_value={'workflow_runs':[old]})
+        self.assertFalse(relay.dispatch_if_ready('pmu_daily.yml', {}, self.now, api=api))
+        self.assertEqual(api.call_count,1)
+
+    def test_recent_unknown_time_and_current_queue_preserved(self):
+        for run in [{'id':7,'status':'queued'},
+                    {'id':7,'status':'queued','created_at':self.now.isoformat()},
+                    {'id':7,'status':'in_progress','created_at':(self.now-timedelta(days=4)).isoformat()}]:
+            self.assertFalse(relay.stale_relay(run,self.now))
+        old={'id':7,'status':'queued','created_at':(self.now-timedelta(days=4)).isoformat()}
+        self.assertFalse(relay.stale_relay(old,self.now,ignore_id='7'))
+
+    def test_queue_pagination(self):
+        page=[{'id':n,'status':'queued'} for n in range(100)]
+        api=Mock(side_effect=[{'workflow_runs':page},{'workflow_runs':[{'id':101,'status':'queued'}]}])
+        self.assertEqual(len(relay.relay_queue(api)),101)
+        self.assertIn('page=2',api.call_args.args[0])
+
+    def test_cancel_http_202_and_dispatch_http_204(self):
+        response=Mock();response.__enter__=Mock(return_value=response);response.__exit__=Mock(return_value=False)
+        with patch.dict(os.environ,{'GITHUB_REPOSITORY':'owner/repo','GH_TOKEN':'test'}), patch.object(relay,'urlopen',return_value=response):
+            response.status=202
+            relay.github('actions/runs/7/cancel',{})
+            with self.assertRaises(RuntimeError):relay.github('actions/workflows/x.yml/dispatches',{})
+            response.status=204
+            relay.github('actions/workflows/x.yml/dispatches',{})
+
 
 
 class NightlyDateTests(unittest.TestCase):
