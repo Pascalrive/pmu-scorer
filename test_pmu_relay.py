@@ -236,6 +236,49 @@ class RelayTests(unittest.TestCase):
             relay.github('actions/workflows/x.yml/dispatches',{})
 
 
+    def test_jobless_old_409_ghost_is_quarantined_without_claiming_cancel(self):
+        from urllib.error import HTTPError
+        old={'id':7,'status':'queued','created_at':(self.now-timedelta(days=4)).isoformat()}
+        conflict=lambda: HTTPError('https://api.github.com',409,'Conflict',{},None)
+        api=Mock(side_effect=[{'workflow_runs':[]},{'workflow_runs':[old]},old,
+                             conflict(),old,conflict(),old,{'total_count':0,'jobs':[]},None])
+        self.assertTrue(relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api))
+        self.assertIn(unittest.mock.call('actions/runs/7/force-cancel',{}),api.call_args_list)
+
+    def test_cancel_conflict_with_actual_job_does_not_dispatch(self):
+        from urllib.error import HTTPError
+        old={'id':7,'status':'queued','created_at':(self.now-timedelta(days=4)).isoformat()}
+        conflict=lambda: HTTPError('https://api.github.com',409,'Conflict',{},None)
+        api=Mock(side_effect=[{'workflow_runs':[]},{'workflow_runs':[old]},old,
+                             conflict(),old,conflict(),old,{'total_count':1,'jobs':[{'status':'queued'}]}])
+        with self.assertRaisesRegex(RuntimeError,'without proof'):
+            relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api)
+        self.assertFalse(any(c.args[0].endswith('/dispatches') for c in api.call_args_list))
+
+    def test_force_cancel_is_verified(self):
+        from urllib.error import HTTPError
+        old={'id':7,'status':'queued','created_at':(self.now-timedelta(hours=2)).isoformat()}
+        api=Mock(side_effect=[{'workflow_runs':[]},{'workflow_runs':[old]},old,
+                             HTTPError('https://api.github.com',409,'Conflict',{},None),old,None,
+                             dict(old,status='completed'),None])
+        self.assertTrue(relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api))
+
+    def test_auth_failure_does_not_quarantine(self):
+        from urllib.error import HTTPError
+        old={'id':7,'status':'queued','created_at':(self.now-timedelta(days=4)).isoformat()}
+        api=Mock(side_effect=[{'workflow_runs':[]},{'workflow_runs':[old]},old,
+                             HTTPError('https://api.github.com',403,'Forbidden',{},None)])
+        with self.assertRaises(HTTPError):relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api)
+        self.assertEqual(api.call_count,4)
+
+    def test_conflict_after_job_started_preserves_it(self):
+        from urllib.error import HTTPError
+        old={'id':7,'status':'queued','created_at':(self.now-timedelta(days=4)).isoformat()}
+        api=Mock(side_effect=[{'workflow_runs':[]},{'workflow_runs':[old]},old,
+                             HTTPError('https://api.github.com',409,'Conflict',{},None),dict(old,status='in_progress')])
+        self.assertFalse(relay.dispatch_if_ready(relay.SELF, {}, self.now, api=api))
+
+
 
 class NightlyDateTests(unittest.TestCase):
     def test_midnight_delay_and_same_evening_use_same_date(self):
