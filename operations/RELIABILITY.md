@@ -74,3 +74,18 @@ un ancien blocage ne peut plus être masqué par trente nouveaux runs terminés.
 Le workflow de récupération démarre aussi lors des changements du code du relais.
 Il conserve la vérification du dépôt public et de la désactivation manuelle.
 Un run vert ne prouve toujours pas un envoi : vérifier les reçus avant départ.
+
+### État incohérent côté GitHub (HTTP 409)
+
+Si l'annulation normale répond 409, le relais relit l'état et tente `force-cancel`.
+Si les deux annulations répondent 409, que l'état relu reste queued depuis au
+moins une heure, et que l'API jobs confirme `total_count=0` et `jobs=[]`, ce seul
+relais orphelin est exclu du blocage et signalé par un avertissement explicite.
+Son statut GitHub n'est pas présenté comme annulé. Toute présence de job, erreur
+d'autorisation ou preuve incomplète bloque cette exception. Les autres workflows
+et les runs en cours restent protégés. Le verrou du relais est passé à
+`pmu-live-relay-v2` pour isoler l'ancien verrou potentiellement bloqué. Les verrous
+des collecteurs et leurs reçus pré-départ ne changent pas.
+
+Référence GitHub : https://docs.github.com/en/actions/how-tos/troubleshoot-workflows
+Un nettoyage définitif de l'enregistrement orphelin peut nécessiter GitHub Support.

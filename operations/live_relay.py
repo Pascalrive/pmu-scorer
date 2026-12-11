@@ -10,6 +10,7 @@ import os
 import sys
 import time
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 from operations.live_window import API, TZ, experiment_open, useful
 
@@ -28,7 +29,7 @@ def github(path, payload=None):
                  'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
     with urlopen(request, timeout=20) as response:
         if payload is not None:
-            expected = 202 if path.endswith('/cancel') else 204
+            expected = 202 if path.endswith(('/cancel', '/force-cancel')) else 204
             if response.status != expected:
                 raise RuntimeError('GitHub action not acknowledged')
             return None
@@ -126,7 +127,33 @@ def clear_stale_relays(runs, now, ignore_id, api):
             path = f'actions/runs/{run["id"]}'
             run = api(path)  # Recheck immediately before cancelling.
             if stale_relay(run, now, ignore_id):
-                api(path + '/cancel', {})
+                try:
+                    api(path + '/cancel', {})
+                except HTTPError as error:
+                    if error.code != 409:
+                        raise
+                    # GitHub can expose an unscheduled, jobless ghost as queued.
+                    # Try the documented fallback before quarantining this record.
+                    run = api(path)
+                    if not stale_relay(run, now, ignore_id):
+                        result.append(run)
+                        continue
+                    try:
+                        api(path + '/force-cancel', {})
+                    except HTTPError as forced:
+                        if forced.code != 409:
+                            raise
+                        run = api(path)
+                        jobs = api(path + '/jobs?per_page=100')
+                        if (stale_relay(run, now, ignore_id)
+                                and (now-datetime.fromisoformat(run['created_at'])).total_seconds() >= 3600
+                                and jobs.get('total_count') == 0 and jobs.get('jobs') == []):
+                            # No job can write selections or send Telegram here.
+                            # Leave the actual GitHub record untouched and visible.
+                            print('::warning::GITHUB_ORPHAN_RELAY_QUARANTINED ' + str(run['id'])
+                                  + ' queued, zero jobs, cancel/force-cancel HTTP 409', flush=True)
+                            continue
+                        raise RuntimeError('Conflicting cancellation without proof of a jobless orphan') from forced
                 print('STALE_RELAY_CANCEL_REQUESTED', run['id'], flush=True)
                 for attempt in range(4):
                     run = api(path)
