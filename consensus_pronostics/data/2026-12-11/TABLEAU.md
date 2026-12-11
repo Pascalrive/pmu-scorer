@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C8 — PRIX DE BARNEVILLE
 
-Collecte : 2026-12-11T00:50:09.971948+00:00. Avant départ : True. Sources complètes : 4/8.
+Collecte : 2026-12-11T05:53:31.014296+00:00. Avant départ : True. Sources complètes : 4/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html) | 1 DON'T SHUT ME DOWN (cote indisponible) | 7 DARK ROCKSTER (cote indisponible) | 13 DEMPY (cote indisponible) | 6 GUINESS STAR (cote indisponible) | 5 MIGHTY BOY (cote indisponible) | 9 MISTERWINNER (cote indisponible) — Outsider ; 3 MISTER GATZ (cote indisponible) — Outsider ; 4 A BEAUREGARD (cote indisponible) — Outsider ; 13 DEMPY (cote indisponible) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html) | 1 DON'T SHUT ME DOWN (cote indisponible) | 6 GUINESS STAR (cote indisponible) | 7 DARK ROCKSTER (cote indisponible) | 13 DEMPY (cote indisponible) | 5 MIGHTY BOY (cote indisponible) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 6 GUINESS STAR (cote indisponible) | 1 DON'T SHUT ME DOWN (cote indisponible) | 5 MIGHTY BOY (cote indisponible) | 13 DEMPY (cote indisponible) | 16 VENDOMYA (cote indisponible) | 12 VENTOSILLA (cote indisponible) — Coup de folie |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html) | 1 DON'T SHUT ME DOWN (cote 11.0) | 7 DARK ROCKSTER (cote 27.0) | 13 DEMPY (cote 8.9) | 6 GUINESS STAR (cote 5.2) | 5 MIGHTY BOY (cote 21.0) | 9 MISTERWINNER (cote 27.0) — Outsider ; 3 MISTER GATZ (cote 13.0) — Outsider ; 4 A BEAUREGARD (cote 27.0) — Outsider ; 13 DEMPY (cote 8.9) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-11/deauville/426112_prix-de-barneville.html) | 1 DON'T SHUT ME DOWN (cote 11.0) | 6 GUINESS STAR (cote 5.2) | 7 DARK ROCKSTER (cote 27.0) | 13 DEMPY (cote 8.9) | 5 MIGHTY BOY (cote 21.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 6 GUINESS STAR (cote 5.2) | 1 DON'T SHUT ME DOWN (cote 11.0) | 5 MIGHTY BOY (cote 21.0) | 13 DEMPY (cote 8.9) | 16 VENDOMYA (cote 25.0) | 12 VENTOSILLA (cote 18.0) — Coup de folie |
 | Stats-Quinté | — | — | — | — | — | Indisponible |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 1 DON'T SHUT ME DOWN (cote indisponible) | 6 GUINESS STAR (cote indisponible) | 7 DARK ROCKSTER (cote indisponible) | 13 DEMPY (cote indisponible) | 3 MISTER GATZ (cote indisponible) | Non publié |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 1 DON'T SHUT ME DOWN (cote 11.0) | 6 GUINESS STAR (cote 5.2) | 7 DARK ROCKSTER (cote 27.0) | 13 DEMPY (cote 8.9) | 3 MISTER GATZ (cote 13.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,18 +21,18 @@ Collecte : 2026-12-11T00:50:09.971948+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 1 DON'T SHUT ME DOWN (cote indisponible) | 4 |
-| 6 GUINESS STAR (cote indisponible) | 4 |
-| 13 DEMPY (cote indisponible) | 4 |
-| 7 DARK ROCKSTER (cote indisponible) | 3 |
-| 5 MIGHTY BOY (cote indisponible) | 3 |
+| 1 DON'T SHUT ME DOWN (cote 11.0) | 4 |
+| 6 GUINESS STAR (cote 5.2) | 4 |
+| 13 DEMPY (cote 8.9) | 4 |
+| 7 DARK ROCKSTER (cote 27.0) | 3 |
+| 5 MIGHTY BOY (cote 21.0) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 1 – 6 – 13 – 7 – 5 | INCOMPLET : pas de simulation |
-| Cotes |  | INCOMPLET : pas de simulation |
+| Cotes | 6 – 15 – 13 – 8 – 1 | INCOMPLET : pas de simulation |
 | Bases + outsiders | 1 – 6 – 13 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
