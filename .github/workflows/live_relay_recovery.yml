@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/live_relay_recovery.yml'
+      - 'operations/live_relay.py'
 permissions:
   contents: read
   actions: write
@@ -33,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Reprendre seulement si aucun relais ne tourne
+      - name: Verifier la file puis reprendre le relais
         env:
           GH_TOKEN: ${{ github.token }}
         run: python -m operations.live_relay --recover

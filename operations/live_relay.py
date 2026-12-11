@@ -15,6 +15,7 @@ from operations.live_window import API, TZ, experiment_open, useful
 
 SELF = 'live_relay.yml'
 ACTIVE = {'queued', 'in_progress', 'waiting', 'pending', 'requested'}
+STALE_RELAY_QUEUE_SECONDS = 15 * 60
 
 
 def github(path, payload=None):
@@ -27,8 +28,9 @@ def github(path, payload=None):
                  'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
     with urlopen(request, timeout=20) as response:
         if payload is not None:
-            if response.status != 204:
-                raise RuntimeError('Dispatch not acknowledged')
+            expected = 202 if path.endswith('/cancel') else 204
+            if response.status != expected:
+                raise RuntimeError('GitHub action not acknowledged')
             return None
         return json.load(response)
 
@@ -95,8 +97,57 @@ def ready(runs, now, cooldown=0, ignore_id=None, ignore_cooldown_events=()):
     return not recent or (now - max(recent)).total_seconds() >= cooldown
 
 
+def relay_queue(api):
+    """Find old queued relays even when newer cron runs hide them on page one."""
+    found = []
+    for page in range(1, 11):
+        rows = api(f'actions/workflows/{SELF}/runs?status=queued&per_page=100&page={page}')['workflow_runs']
+        found.extend(rows)
+        if len(rows) < 100:
+            return found
+    raise RuntimeError('Relay queue exceeds audit limit; no speculative dispatch')
+
+
+def stale_relay(run, now, ignore_id=None):
+    if str(run.get('id')) == str(ignore_id) or run.get('status') != 'queued':
+        return False
+    try:
+        created = datetime.fromisoformat(run['created_at'])
+        return created.tzinfo is not None and (now-created).total_seconds() >= STALE_RELAY_QUEUE_SECONDS
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def clear_stale_relays(runs, now, ignore_id, api):
+    """Cancel only queued watchdogs, never a collector or a running session."""
+    result = []
+    for run in runs:
+        if stale_relay(run, now, ignore_id):
+            path = f'actions/runs/{run["id"]}'
+            run = api(path)  # Recheck immediately before cancelling.
+            if stale_relay(run, now, ignore_id):
+                api(path + '/cancel', {})
+                print('STALE_RELAY_CANCEL_REQUESTED', run['id'], flush=True)
+                for attempt in range(4):
+                    run = api(path)
+                    if run.get('status') == 'completed':
+                        print('STALE_RELAY_CANCEL_CONFIRMED', run['id'], flush=True)
+                        break
+                    if attempt < 3:
+                        time.sleep(2)
+                else:
+                    raise RuntimeError('Stale relay cancellation not confirmed; retry recovery')
+        result.append(run)
+    return result
+
+
 def dispatch_if_ready(workflow, inputs, now, cooldown=0, ignore_id=None, api=github):
     runs = api(f'actions/workflows/{workflow}/runs?per_page=30')['workflow_runs']
+    if workflow == SELF:
+        # Merge a separate queue query so an old blocker cannot disappear behind
+        # thirty completed cron sessions. Current run is excluded only at handoff.
+        runs = list({r['id']: r for r in runs + relay_queue(api)}.values())
+        runs = clear_stale_relays(runs, now, ignore_id, api)
     ignored_events = ('push',) if workflow == 'pmu_daily.yml' else ()
     if not ready(runs, now, cooldown, ignore_id, ignored_events):
         print('ALREADY_ACTIVE_OR_RECENT', workflow, flush=True)
@@ -159,8 +210,8 @@ def main(duration=480, interval=60):
                 phase = 'CONTROLES_ERREUR' if failures else 'CONTROLES_OK'
         print('RELAY_HEARTBEAT', now.isoformat(), phase, flush=True)
         if time.monotonic() - started >= duration - interval:
-            # If cron already queued a successor, do not replace it. A failed or
-            # uncertain dispatch stays visible; the independent cron can recover.
+            # Keep a recent queued successor; cancel and verify a stale queued
+            # watchdog before replacement. Uncertain cancellation fails visibly.
             dispatch_if_ready(SELF, {}, datetime.now(TZ), ignore_id=os.environ.get('GITHUB_RUN_ID'))
             return
         time.sleep(interval)
