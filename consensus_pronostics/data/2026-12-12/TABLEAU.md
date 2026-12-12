@@ -4,7 +4,7 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C4 — PRIX OCTAVE DOUESNEL
 
-Collecte : 2026-12-12T14:49:37.178623+00:00. Avant départ : False. Sources complètes : 5/8.
+Collecte : 2026-12-12T14:59:45.668734+00:00. Avant départ : False. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
