@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C4 — PRIX OCTAVE DOUESNEL
 
-Collecte : 2026-12-12T08:47:28.749427+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-12T13:05:53.378956+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html) | 11 MENTOR DE PLAY (cote 6.4) | 15 GUGLIELMO JET (cote 4.2) | 10 RECYCLE CASH (cote 18.0) | 14 MAITRE JACQUES (cote 5.7) | 16 MACK DE BLARY (cote 8.2) | 9 PERFECT CHEST (cote 22.0) — Outsider ; 7 GAP KRONOS (cote 18.0) — Outsider ; 4 MANHATTAN EMGE (cote 16.0) — Outsider ; 4 MANHATTAN EMGE (cote 16.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html) | 14 MAITRE JACQUES (cote 5.7) | 16 MACK DE BLARY (cote 8.2) | 15 GUGLIELMO JET (cote 4.2) | 11 MENTOR DE PLAY (cote 6.4) | 5 GOLDEN GIO (cote 13.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 15 GUGLIELMO JET (cote 4.2) | 16 MACK DE BLARY (cote 8.2) | 14 MAITRE JACQUES (cote 5.7) | 5 GOLDEN GIO (cote 13.0) | 8 GIOTTO EK (cote 20.0) | 7 GAP KRONOS (cote 18.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 11 MENTOR DE PLAY (cote 6.4) | 14 MAITRE JACQUES (cote 5.7) | 15 GUGLIELMO JET (cote 4.2) | 10 RECYCLE CASH (cote 18.0) | 5 GOLDEN GIO (cote 13.0) | 5 GOLDEN GIO (cote 13.0) — Outsider ; 4 MANHATTAN EMGE (cote 16.0) — Outsider ; 13 WISE GUY (cote 15.0) — Outsider ; 8 GIOTTO EK (cote 20.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 15 GUGLIELMO JET (cote 4.2) | 16 MACK DE BLARY (cote 8.2) | 14 MAITRE JACQUES (cote 5.7) | 5 GOLDEN GIO (cote 13.0) | 13 WISE GUY (cote 15.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html) | 11 MENTOR DE PLAY (cote 7.0) | 15 GUGLIELMO JET (cote 3.7) | 10 RECYCLE CASH (cote 17.0) | 14 MAITRE JACQUES (cote 5.9) | 16 MACK DE BLARY (cote 7.6) | 9 PERFECT CHEST (cote 26.0) — Outsider ; 7 GAP KRONOS (cote 20.0) — Outsider ; 4 MANHATTAN EMGE (cote 17.0) — Outsider ; 4 MANHATTAN EMGE (cote 17.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html) | 14 MAITRE JACQUES (cote 5.9) | 16 MACK DE BLARY (cote 7.6) | 15 GUGLIELMO JET (cote 3.7) | 11 MENTOR DE PLAY (cote 7.0) | 5 GOLDEN GIO (cote 12.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 15 GUGLIELMO JET (cote 3.7) | 16 MACK DE BLARY (cote 7.6) | 14 MAITRE JACQUES (cote 5.9) | 5 GOLDEN GIO (cote 12.0) | 8 GIOTTO EK (cote 25.0) | 7 GAP KRONOS (cote 20.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 11 MENTOR DE PLAY (cote 7.0) | 14 MAITRE JACQUES (cote 5.9) | 15 GUGLIELMO JET (cote 3.7) | 10 RECYCLE CASH (cote 17.0) | 5 GOLDEN GIO (cote 12.0) | 5 GOLDEN GIO (cote 12.0) — Outsider ; 4 MANHATTAN EMGE (cote 17.0) — Outsider ; 13 WISE GUY (cote 18.0) — Outsider ; 8 GIOTTO EK (cote 25.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 15 GUGLIELMO JET (cote 3.7) | 16 MACK DE BLARY (cote 7.6) | 14 MAITRE JACQUES (cote 5.9) | 5 GOLDEN GIO (cote 12.0) | 13 WISE GUY (cote 18.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,11 +21,11 @@ Collecte : 2026-12-12T08:47:28.749427+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 15 GUGLIELMO JET (cote 4.2) | 5 |
-| 14 MAITRE JACQUES (cote 5.7) | 5 |
-| 16 MACK DE BLARY (cote 8.2) | 4 |
-| 5 GOLDEN GIO (cote 13.0) | 4 |
-| 11 MENTOR DE PLAY (cote 6.4) | 3 |
+| 15 GUGLIELMO JET (cote 3.7) | 5 |
+| 14 MAITRE JACQUES (cote 5.9) | 5 |
+| 16 MACK DE BLARY (cote 7.6) | 4 |
+| 5 GOLDEN GIO (cote 12.0) | 4 |
+| 11 MENTOR DE PLAY (cote 7.0) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
