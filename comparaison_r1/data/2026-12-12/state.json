@@ -1574,7 +1574,8 @@
       "last_reservation_check": {
         "at": "2026-12-12T13:55:50.945455+01:00",
         "stop": "ATTENTE_RESULTAT"
-      }
+      },
+      "settlement_error": "JSONDecodeError"
     },
     {
       "date": "2026-12-12",
@@ -2233,9 +2234,172 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-12T13:58:26.565697+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 1,
+              "sites": [
+                "turfin",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 1,
+              "sites": [
+                "turfin",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_geny+turfin+zeturf": {
+              "number": 1,
+              "sites": [
+                "turfin",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 1,
+              "name": "LOVING STAR",
+              "source_url": "https://turfin.fr/course/2026-12-12/r1c3-vincennes-prix-d-hennebont",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix D'hennebont",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-12/r1c3-vincennes-prix-d-hennebont",
+                "sha256": "c52cf1acc121124031f47866957c8ea3e270902b816ba0c7f9607bc5cf6df2ec",
+                "file": "preuves/c52cf1acc121124031f47866957c8ea3e270902b816ba0c7f9607bc5cf6df2ec.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
+                "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+                "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
+              },
+              "captured_at": "2026-12-12T13:58:03.229258+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.4,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079539000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 13,
+              "name": "LEADER BOURBON",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX D'HENNEBONT",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
+                "sha256": "9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63",
+                "file": "preuves/9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
+                "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+                "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
+              },
+              "captured_at": "2026-12-12T13:58:05.983373+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 17.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079539000,
+                "favoris": false,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 1,
+              "name": "LOVING STAR",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX D'HENNEBONT",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
+                "sha256": "9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63",
+                "file": "preuves/9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
+                "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+                "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
+              },
+              "captured_at": "2026-12-12T13:58:06.036187+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.4,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079539000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 1,
+              "name": "LOVING STAR",
+              "source_url": "https://www.geny.com/course/1704266-2026-12-12-vincennes-prix-d-hennebont/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix d'Hennebont",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704266-2026-12-12-vincennes-prix-d-hennebont/partants-pronostics",
+                "sha256": "6c01ee737330d387f80279cadd63ea4730746c35d3e868b0bb0118fa44ccdcec",
+                "file": "preuves/6c01ee737330d387f80279cadd63ea4730746c35d3e868b0bb0118fa44ccdcec.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
+                "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+                "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
+              },
+              "captured_at": "2026-12-12T13:58:26.565621+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.4,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079539000,
+                "favoris": true,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ],
-      "final_check_started_at": "2026-12-12T13:55:50.165111+01:00",
+      "final_check_started_at": "2026-12-12T13:58:00.850737+01:00",
       "source_checks": {
         "turfin": {
           "url": "https://turfin.fr/course/2026-12-12/r1c3-vincennes-prix-d-hennebont",
@@ -2259,7 +2423,7 @@
         }
       },
       "groups_frozen_at": "2026-12-12T13:34:08.347512+01:00",
-      "final_check_completed_at": "2026-12-12T13:55:50.526538+01:00"
+      "final_check_completed_at": "2026-12-12T13:58:01.209575+01:00"
     },
     {
       "date": "2026-12-12",
@@ -2730,6 +2894,159 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-12T13:58:46.787502+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 15,
+              "sites": [
+                "turfin",
+                "geny"
+              ]
+            },
+            "groupe_geny+turfin": {
+              "number": 15,
+              "sites": [
+                "turfin",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 15,
+              "name": "GUGLIELMO JET",
+              "source_url": "https://turfin.fr/course/2026-12-12/r1c4-vincennes-prix-octave-douesnel",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Octave Douesnel",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-12/r1c4-vincennes-prix-octave-douesnel",
+                "sha256": "180e39f0a1b20004e0056d7dae2890eadbaa049ba5b526d4e24a05a822ba643b",
+                "file": "preuves/180e39f0a1b20004e0056d7dae2890eadbaa049ba5b526d4e24a05a822ba643b.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
+                "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+                "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
+              },
+              "captured_at": "2026-12-12T13:58:28.153388+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079524000,
+                "favoris": true,
+                "numPmu1": 15,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 11,
+              "name": "MENTOR DE PLAY",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du Quinté PRIX OCTAVE DOUESNEL",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
+                "sha256": "7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679",
+                "file": "preuves/7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
+                "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+                "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
+              },
+              "captured_at": "2026-12-12T13:58:28.894973+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.8,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -2.85,
+                "dateRapport": 1797079524000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 14,
+              "name": "MAITRE JACQUES",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du Quinté PRIX OCTAVE DOUESNEL",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
+                "sha256": "7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679",
+                "file": "preuves/7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
+                "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+                "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
+              },
+              "captured_at": "2026-12-12T13:58:28.949364+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -3.22,
+                "dateRapport": 1797079524000,
+                "favoris": false,
+                "numPmu1": 14,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 15,
+              "name": "GUGLIELMO JET",
+              "source_url": "https://www.geny.com/course/1704261-2026-12-12-vincennes-prix-octave-douesnel/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Octave Douesnel",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704261-2026-12-12-vincennes-prix-octave-douesnel/partants-pronostics",
+                "sha256": "5aa1a97ad14334c116cf1626c52bb0e5656e5ad20a5fa6f764661a3a65f1a768",
+                "file": "preuves/5aa1a97ad14334c116cf1626c52bb0e5656e5ad20a5fa6f764661a3a65f1a768.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
+                "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+                "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
+              },
+              "captured_at": "2026-12-12T13:58:46.787422+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079524000,
+                "favoris": true,
+                "numPmu1": 15,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -3151,6 +3468,144 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 0.0,
                 "dateRapport": 1797075912000,
+                "favoris": true,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-12T13:59:06.700580+01:00",
+          "groups": {},
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 11,
+              "name": "LAROZE DU GERS",
+              "source_url": "https://turfin.fr/course/2026-12-12/r1c5-vincennes-prix-narquois",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Narquois",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-12/r1c5-vincennes-prix-narquois",
+                "sha256": "aae273d86807057e468bfa230a870b9e27b84d40a4052cd601dee3138db6e288",
+                "file": "preuves/aae273d86807057e468bfa230a870b9e27b84d40a4052cd601dee3138db6e288.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
+                "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+                "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
+              },
+              "captured_at": "2026-12-12T13:58:48.194500+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 1.96,
+                "dateRapport": 1797079512000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 11,
+              "name": "LAROZE DU GERS",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX NARQUOIS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
+                "sha256": "bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca",
+                "file": "preuves/bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
+                "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+                "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
+              },
+              "captured_at": "2026-12-12T13:58:48.892486+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 1.96,
+                "dateRapport": 1797079512000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 13,
+              "name": "LORD DELO",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX NARQUOIS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
+                "sha256": "bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca",
+                "file": "preuves/bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
+                "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+                "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
+              },
+              "captured_at": "2026-12-12T13:58:48.943273+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -5.88,
+                "dateRapport": 1797079512000,
+                "favoris": true,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 13,
+              "name": "LORD DELO",
+              "source_url": "https://www.geny.com/course/1704263-2026-12-12-vincennes-prix-narquois/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Narquois",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704263-2026-12-12-vincennes-prix-narquois/partants-pronostics",
+                "sha256": "c30299a08a4fb2601dd5d84c6b7b4e38f7f8cd97e866b5f1d1f0ee746ea28c2f",
+                "file": "preuves/c30299a08a4fb2601dd5d84c6b7b4e38f7f8cd97e866b5f1d1f0ee746ea28c2f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
+                "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+                "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
+              },
+              "captured_at": "2026-12-12T13:59:06.700508+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -5.88,
+                "dateRapport": 1797079512000,
                 "favoris": true,
                 "numPmu1": 13,
                 "grossePrise": false
@@ -3668,6 +4123,172 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-12T13:59:26.596294+01:00",
+          "groups": {
+            "accord_4_sur_4": {
+              "number": 12,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 12,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+turfin+zeturf": {
+              "number": 12,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 12,
+              "name": "JACKPOT MEARAS",
+              "source_url": "https://turfin.fr/course/2026-12-12/r1c6-vincennes-prix-de-pornichet",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Pornichet",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-12/r1c6-vincennes-prix-de-pornichet",
+                "sha256": "b20b5f4c6ec9498e202f2b6bfaafed4e3e91b8951831b2d94e25dced00118eea",
+                "file": "preuves/b20b5f4c6ec9498e202f2b6bfaafed4e3e91b8951831b2d94e25dced00118eea.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
+                "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+                "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
+              },
+              "captured_at": "2026-12-12T13:59:08.399621+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079507000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 12,
+              "name": "JACKPOT MEARAS",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE PORNICHET",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
+                "sha256": "ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0",
+                "file": "preuves/ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
+                "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+                "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
+              },
+              "captured_at": "2026-12-12T13:59:09.101864+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079507000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 12,
+              "name": "JACKPOT MEARAS",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE PORNICHET",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
+                "sha256": "ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0",
+                "file": "preuves/ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
+                "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+                "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
+              },
+              "captured_at": "2026-12-12T13:59:09.153046+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079507000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 12,
+              "name": "JACKPOT MEARAS",
+              "source_url": "https://www.geny.com/course/1704259-2026-12-12-vincennes-prix-de-pornichet/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Pornichet",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704259-2026-12-12-vincennes-prix-de-pornichet/partants-pronostics",
+                "sha256": "71d5bc1bd890ad6b11b4f410f8b377e41a9a5559da8241b55366e0e1e1de35e1",
+                "file": "preuves/71d5bc1bd890ad6b11b4f410f8b377e41a9a5559da8241b55366e0e1e1de35e1.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
+                "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+                "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
+              },
+              "captured_at": "2026-12-12T13:59:26.596216+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079507000,
+                "favoris": true,
+                "numPmu1": 12,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -4092,6 +4713,144 @@
                 "favoris": false,
                 "numPmu1": 12,
                 "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-12T13:59:46.929321+01:00",
+          "groups": {},
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 15,
+              "name": "KASH QUICK",
+              "source_url": "https://turfin.fr/course/2026-12-12/r1c7-vincennes-prix-jean-frere",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Jean Frere",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-12/r1c7-vincennes-prix-jean-frere",
+                "sha256": "c78a7b28b1d92a737e4bb6102b06c4aea24b8bdac0470d3f42f3e643e6bc2135",
+                "file": "preuves/c78a7b28b1d92a737e4bb6102b06c4aea24b8bdac0470d3f42f3e643e6bc2135.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
+                "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+                "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
+              },
+              "captured_at": "2026-12-12T13:59:28.381484+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 5.26,
+                "dateRapport": 1797079559000,
+                "favoris": true,
+                "numPmu1": 15,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 15,
+              "name": "KASH QUICK",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX JEAN FRERE (PRIX DE LAON)",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
+                "sha256": "eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133",
+                "file": "preuves/eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
+                "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+                "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
+              },
+              "captured_at": "2026-12-12T13:59:29.117208+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 5.26,
+                "dateRapport": 1797079559000,
+                "favoris": true,
+                "numPmu1": 15,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 12,
+              "name": "KING GEORGES",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX JEAN FRERE (PRIX DE LAON)",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
+                "sha256": "eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133",
+                "file": "preuves/eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
+                "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+                "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
+              },
+              "captured_at": "2026-12-12T13:59:29.170570+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.1,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -23.75,
+                "dateRapport": 1797079559000,
+                "favoris": false,
+                "numPmu1": 12,
+                "grossePrise": true
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 12,
+              "name": "KING GEORGES",
+              "source_url": "https://www.geny.com/course/1704264-2026-12-12-vincennes-prix-jean-frere-prix-de-laon/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Jean Frère - Prix de Laon",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704264-2026-12-12-vincennes-prix-jean-frere-prix-de-laon/partants-pronostics",
+                "sha256": "5029540c439222e1ec43df92df6d4b7027c2ab913ccf9ff2262205b377394dec",
+                "file": "preuves/5029540c439222e1ec43df92df6d4b7027c2ab913ccf9ff2262205b377394dec.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
+                "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+                "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
+              },
+              "captured_at": "2026-12-12T13:59:46.929231+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.1,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -23.75,
+                "dateRapport": 1797079559000,
+                "favoris": false,
+                "numPmu1": 12,
+                "grossePrise": true
               }
             }
           }
@@ -4591,6 +5350,169 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": -4.16,
                 "dateRapport": 1797075936000,
+                "favoris": true,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-12T14:00:06.948680+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 13,
+              "sites": [
+                "turfin",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 13,
+              "sites": [
+                "turfin",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_geny+turfin+zeturf": {
+              "number": 13,
+              "sites": [
+                "turfin",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 13,
+              "name": "MADRID HAUFOR",
+              "source_url": "https://turfin.fr/course/2026-12-12/r1c8-vincennes-prix-ariste-hemard",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Ariste Hemard",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-12/r1c8-vincennes-prix-ariste-hemard",
+                "sha256": "76d58dc224de2f5c3205a40c17e825d68be71b6eadd7084d04f658fa9a5af5a7",
+                "file": "preuves/76d58dc224de2f5c3205a40c17e825d68be71b6eadd7084d04f658fa9a5af5a7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
+                "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+                "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
+              },
+              "captured_at": "2026-12-12T13:59:48.420016+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079536000,
+                "favoris": true,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 15,
+              "name": "MAGIC NIGHT",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX ARISTE HEMARD",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
+                "sha256": "1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503",
+                "file": "preuves/1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
+                "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+                "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
+              },
+              "captured_at": "2026-12-12T13:59:49.125873+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.9,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -2.81,
+                "dateRapport": 1797079536000,
+                "favoris": false,
+                "numPmu1": 15,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 13,
+              "name": "MADRID HAUFOR",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX ARISTE HEMARD",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
+                "sha256": "1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503",
+                "file": "preuves/1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
+                "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+                "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
+              },
+              "captured_at": "2026-12-12T13:59:49.177952+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079536000,
+                "favoris": true,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 13,
+              "name": "MADRID HAUFOR",
+              "source_url": "https://www.geny.com/course/1704267-2026-12-12-vincennes-prix-ariste-hemard/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Ariste Hemard",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704267-2026-12-12-vincennes-prix-ariste-hemard/partants-pronostics",
+                "sha256": "b097ca5dc889e0255acc45a8fb46e003a7a57eb7ef656346e918411661899e49",
+                "file": "preuves/b097ca5dc889e0255acc45a8fb46e003a7a57eb7ef656346e918411661899e49.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
+                "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+                "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
+              },
+              "captured_at": "2026-12-12T14:00:06.948577+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797079536000,
                 "favoris": true,
                 "numPmu1": 13,
                 "grossePrise": false
@@ -5099,6 +6021,169 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-12T14:00:26.539995+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 9,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 9,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+zeturf": {
+              "number": 9,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 6,
+              "name": "NINA",
+              "source_url": "https://turfin.fr/course/2026-12-12/r1c9-vincennes-prix-de-marans",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Marans",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-12/r1c9-vincennes-prix-de-marans",
+                "sha256": "ccbd8c2f43b83c47fd5aea2a6ec3ea466609f93937db893bfb45a93be6f41e17",
+                "file": "preuves/ccbd8c2f43b83c47fd5aea2a6ec3ea466609f93937db893bfb45a93be6f41e17.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
+                "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+                "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
+              },
+              "captured_at": "2026-12-12T14:00:08.828790+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.4,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -4.34,
+                "dateRapport": 1797079548000,
+                "favoris": false,
+                "numPmu1": 6,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 9,
+              "name": "NONALISA",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE MARANS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
+                "sha256": "02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a",
+                "file": "preuves/02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
+                "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+                "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
+              },
+              "captured_at": "2026-12-12T14:00:09.554378+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -5.71,
+                "dateRapport": 1797079548000,
+                "favoris": true,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 9,
+              "name": "NONALISA",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE MARANS",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
+                "sha256": "02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a",
+                "file": "preuves/02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
+                "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+                "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
+              },
+              "captured_at": "2026-12-12T14:00:09.603714+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -5.71,
+                "dateRapport": 1797079548000,
+                "favoris": true,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 9,
+              "name": "NONALISA",
+              "source_url": "https://www.geny.com/course/1704262-2026-12-12-vincennes-prix-de-marans/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Marans",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704262-2026-12-12-vincennes-prix-de-marans/partants-pronostics",
+                "sha256": "6e0dde9e6e66dbb544dbca5f71803c4a6e37f98a2bbcbb1959814a1aeb838124",
+                "file": "preuves/6e0dde9e6e66dbb544dbca5f71803c4a6e37f98a2bbcbb1959814a1aeb838124.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
+                "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+                "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
+              },
+              "captured_at": "2026-12-12T14:00:26.539927+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 3.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -5.71,
+                "dateRapport": 1797079548000,
+                "favoris": true,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     }
@@ -5106,343 +6191,8 @@
   "notifications": [],
   "morning_preview": {
     "version": 7,
-    "captured_at": "2026-12-12T12:48:05.830371+01:00",
+    "captured_at": "2026-12-12T14:00:26.540061+01:00",
     "races": [
-      {
-        "date": "2026-12-12",
-        "id": "R1C1",
-        "c": 1,
-        "title": "PRIX DE CASTILLONNES",
-        "departure": "2026-12-12T13:23:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 10,
-            "name": "JOKER DE FROULAY",
-            "source_url": "https://turfin.fr/course/2026-12-12/r1c1-vincennes-prix-de-castillonnes",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix De Castillonnes",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-12/r1c1-vincennes-prix-de-castillonnes",
-              "sha256": "c5743c3672f122d5a10d6dd1ebbd0e0601415fe8626c8cf0062f2d67f72f4ed3",
-              "file": "preuves/c5743c3672f122d5a10d6dd1ebbd0e0601415fe8626c8cf0062f2d67f72f4ed3.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C1/participants",
-              "sha256": "80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20",
-              "file": "preuves/80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20.gz"
-            },
-            "captured_at": "2026-12-12T12:45:03.493925+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1797075003000,
-              "favoris": true,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 10,
-            "name": "JOKER DE FROULAY",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426215_prix-de-castillonnes.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DE CASTILLONNES",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426215_prix-de-castillonnes.html",
-              "sha256": "a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828",
-              "file": "preuves/a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C1/participants",
-              "sha256": "80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20",
-              "file": "preuves/80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20.gz"
-            },
-            "captured_at": "2026-12-12T12:45:05.244107+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1797075003000,
-              "favoris": true,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 10,
-            "name": "JOKER DE FROULAY",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426215_prix-de-castillonnes.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DE CASTILLONNES",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426215_prix-de-castillonnes.html",
-              "sha256": "a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828",
-              "file": "preuves/a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C1/participants",
-              "sha256": "80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20",
-              "file": "preuves/80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20.gz"
-            },
-            "captured_at": "2026-12-12T12:45:05.293744+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1797075003000,
-              "favoris": true,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 10,
-            "name": "JOKER DE FROULAY",
-            "source_url": "https://www.geny.com/course/1704260-2026-12-12-vincennes-prix-de-castillonnes/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix de Castillonnès",
-            "evidence": {
-              "url": "https://www.geny.com/course/1704260-2026-12-12-vincennes-prix-de-castillonnes/partants-pronostics",
-              "sha256": "a98dc5fe52f535d1ba91a418b3e68b0945317a737d9b45ae3627fcde88c64427",
-              "file": "preuves/a98dc5fe52f535d1ba91a418b3e68b0945317a737d9b45ae3627fcde88c64427.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C1/participants",
-              "sha256": "80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20",
-              "file": "preuves/80e8e3cbe5a6fb1314e75f2439740f8e5684a025e2bc81a5518f2e56b3ebac20.gz"
-            },
-            "captured_at": "2026-12-12T12:45:25.827031+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.16,
-              "dateRapport": 1797075003000,
-              "favoris": true,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "final_check_started_at": "2026-12-12T12:45:01.074301+01:00",
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-12/r1c1-vincennes-prix-de-castillonnes",
-            "sha256": "c5743c3672f122d5a10d6dd1ebbd0e0601415fe8626c8cf0062f2d67f72f4ed3",
-            "file": "preuves/c5743c3672f122d5a10d6dd1ebbd0e0601415fe8626c8cf0062f2d67f72f4ed3.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426215_prix-de-castillonnes.html",
-            "sha256": "a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828",
-            "file": "preuves/a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426215_prix-de-castillonnes.html",
-            "sha256": "a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828",
-            "file": "preuves/a87ce6c51f8a3305e5f1b8b1e9cfdbb45417d8ca2039e50ded92852b7c5a1828.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1704260-2026-12-12-vincennes-prix-de-castillonnes/partants-pronostics",
-            "sha256": "a98dc5fe52f535d1ba91a418b3e68b0945317a737d9b45ae3627fcde88c64427",
-            "file": "preuves/a98dc5fe52f535d1ba91a418b3e68b0945317a737d9b45ae3627fcde88c64427.gz"
-          }
-        },
-        "groups_frozen_at": "2026-12-12T12:25:18.808726+01:00",
-        "final_check_completed_at": "2026-12-12T12:45:01.474471+01:00"
-      },
-      {
-        "date": "2026-12-12",
-        "id": "R1C2",
-        "c": 2,
-        "title": "PRIX DE LA CHAISE DIEU",
-        "departure": "2026-12-12T13:58:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 14,
-            "name": "NICE HAUFOR",
-            "source_url": "https://turfin.fr/course/2026-12-12/r1c2-vincennes-prix-de-la-chaise-dieu",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix De La Chaise Dieu",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-12/r1c2-vincennes-prix-de-la-chaise-dieu",
-              "sha256": "0fc29901da4112e645d2e4b1106d857349855cfc1ce942185524d375e450e00a",
-              "file": "preuves/0fc29901da4112e645d2e4b1106d857349855cfc1ce942185524d375e450e00a.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C2/participants",
-              "sha256": "a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754",
-              "file": "preuves/a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754.gz"
-            },
-            "captured_at": "2026-12-12T12:45:27.184570+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 1.2,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075026000,
-              "favoris": true,
-              "numPmu1": 14,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 14,
-            "name": "NICE HAUFOR",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426216_prix-de-la-chaise-dieu.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DE LA CHAISE DIEU",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426216_prix-de-la-chaise-dieu.html",
-              "sha256": "8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d",
-              "file": "preuves/8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C2/participants",
-              "sha256": "a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754",
-              "file": "preuves/a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754.gz"
-            },
-            "captured_at": "2026-12-12T12:45:27.887617+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 1.2,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075026000,
-              "favoris": true,
-              "numPmu1": 14,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 14,
-            "name": "NICE HAUFOR",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426216_prix-de-la-chaise-dieu.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DE LA CHAISE DIEU",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426216_prix-de-la-chaise-dieu.html",
-              "sha256": "8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d",
-              "file": "preuves/8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C2/participants",
-              "sha256": "a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754",
-              "file": "preuves/a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754.gz"
-            },
-            "captured_at": "2026-12-12T12:45:27.939177+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 1.2,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075026000,
-              "favoris": true,
-              "numPmu1": 14,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 14,
-            "name": "NICE HAUFOR",
-            "source_url": "https://www.geny.com/course/1704265-2026-12-12-vincennes-prix-de-la-chaise-dieu/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix de la Chaise Dieu",
-            "evidence": {
-              "url": "https://www.geny.com/course/1704265-2026-12-12-vincennes-prix-de-la-chaise-dieu/partants-pronostics",
-              "sha256": "c9c6e6554063fd3ee64eb3747e365186dcc448e119323b27607d978c0234d78b",
-              "file": "preuves/c9c6e6554063fd3ee64eb3747e365186dcc448e119323b27607d978c0234d78b.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C2/participants",
-              "sha256": "a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754",
-              "file": "preuves/a9f76f4cd49f1fa29d4f90714901cee0c5382dd7179caddff0739630061de754.gz"
-            },
-            "captured_at": "2026-12-12T12:45:46.466691+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 1.2,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075026000,
-              "favoris": true,
-              "numPmu1": 14,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-12/r1c2-vincennes-prix-de-la-chaise-dieu",
-            "sha256": "0fc29901da4112e645d2e4b1106d857349855cfc1ce942185524d375e450e00a",
-            "file": "preuves/0fc29901da4112e645d2e4b1106d857349855cfc1ce942185524d375e450e00a.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426216_prix-de-la-chaise-dieu.html",
-            "sha256": "8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d",
-            "file": "preuves/8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426216_prix-de-la-chaise-dieu.html",
-            "sha256": "8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d",
-            "file": "preuves/8e73bce036aaf06260e052da91794b8e64ac70da08f54666d569eff7dd0ba17d.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1704265-2026-12-12-vincennes-prix-de-la-chaise-dieu/partants-pronostics",
-            "sha256": "c9c6e6554063fd3ee64eb3747e365186dcc448e119323b27607d978c0234d78b",
-            "file": "preuves/c9c6e6554063fd3ee64eb3747e365186dcc448e119323b27607d978c0234d78b.gz"
-          }
-        }
-      },
       {
         "date": "2026-12-12",
         "id": "R1C3",
@@ -5461,24 +6211,24 @@
             "source_title": "Prix D'hennebont",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-12/r1c3-vincennes-prix-d-hennebont",
-              "sha256": "1f16010068d3417fbe6de1ffc7687d6258126f7f1010e6ab7f28428c082ce2b5",
-              "file": "preuves/1f16010068d3417fbe6de1ffc7687d6258126f7f1010e6ab7f28428c082ce2b5.gz"
+              "sha256": "c52cf1acc121124031f47866957c8ea3e270902b816ba0c7f9607bc5cf6df2ec",
+              "file": "preuves/c52cf1acc121124031f47866957c8ea3e270902b816ba0c7f9607bc5cf6df2ec.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
-              "sha256": "9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5",
-              "file": "preuves/9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5.gz"
+              "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+              "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
             },
-            "captured_at": "2026-12-12T12:45:47.918542+01:00",
+            "captured_at": "2026-12-12T13:58:03.229258+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.5,
+              "rapport": 3.4,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075939000,
+              "dateRapport": 1797079539000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -5494,24 +6244,24 @@
             "source_title": "Le pronostic du PRIX D'HENNEBONT",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
-              "sha256": "a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77",
-              "file": "preuves/a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77.gz"
+              "sha256": "9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63",
+              "file": "preuves/9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
-              "sha256": "9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5",
-              "file": "preuves/9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5.gz"
+              "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+              "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
             },
-            "captured_at": "2026-12-12T12:45:48.622029+01:00",
+            "captured_at": "2026-12-12T13:58:05.983373+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 18.0,
+              "rapport": 17.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.65,
-              "dateRapport": 1797075939000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797079539000,
               "favoris": false,
               "numPmu1": 13,
               "grossePrise": false
@@ -5527,24 +6277,24 @@
             "source_title": "Le pronostic du PRIX D'HENNEBONT",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
-              "sha256": "a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77",
-              "file": "preuves/a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77.gz"
+              "sha256": "9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63",
+              "file": "preuves/9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
-              "sha256": "9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5",
-              "file": "preuves/9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5.gz"
+              "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+              "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
             },
-            "captured_at": "2026-12-12T12:45:48.673805+01:00",
+            "captured_at": "2026-12-12T13:58:06.036187+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.5,
+              "rapport": 3.4,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075939000,
+              "dateRapport": 1797079539000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -5560,24 +6310,24 @@
             "source_title": "Prix d'Hennebont",
             "evidence": {
               "url": "https://www.geny.com/course/1704266-2026-12-12-vincennes-prix-d-hennebont/partants-pronostics",
-              "sha256": "e9bec39b7061f3464bbc182ce13f0220c3d1bf3c6e4765067aa41ccc03ad10cc",
-              "file": "preuves/e9bec39b7061f3464bbc182ce13f0220c3d1bf3c6e4765067aa41ccc03ad10cc.gz"
+              "sha256": "6c01ee737330d387f80279cadd63ea4730746c35d3e868b0bb0118fa44ccdcec",
+              "file": "preuves/6c01ee737330d387f80279cadd63ea4730746c35d3e868b0bb0118fa44ccdcec.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C3/participants",
-              "sha256": "9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5",
-              "file": "preuves/9e9ce4dae5a8f584c1dfea5c812a309592f7c7b98c9b0db7a3e27e19c9b5f7c5.gz"
+              "sha256": "3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca",
+              "file": "preuves/3f6535b70a599d2b4971e5ee6c21f40dfef580cc6209746363e56e0a5f3960ca.gz"
             },
-            "captured_at": "2026-12-12T12:46:05.867673+01:00",
+            "captured_at": "2026-12-12T13:58:26.565621+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.5,
+              "rapport": 3.4,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075939000,
+              "dateRapport": 1797079539000,
               "favoris": true,
               "numPmu1": 1,
               "grossePrise": false
@@ -5586,28 +6336,31 @@
         },
         "groups": {},
         "errors": {},
+        "final_check_started_at": "2026-12-12T13:58:00.850737+01:00",
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-12/r1c3-vincennes-prix-d-hennebont",
-            "sha256": "1f16010068d3417fbe6de1ffc7687d6258126f7f1010e6ab7f28428c082ce2b5",
-            "file": "preuves/1f16010068d3417fbe6de1ffc7687d6258126f7f1010e6ab7f28428c082ce2b5.gz"
+            "sha256": "c52cf1acc121124031f47866957c8ea3e270902b816ba0c7f9607bc5cf6df2ec",
+            "file": "preuves/c52cf1acc121124031f47866957c8ea3e270902b816ba0c7f9607bc5cf6df2ec.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
-            "sha256": "a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77",
-            "file": "preuves/a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77.gz"
+            "sha256": "9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63",
+            "file": "preuves/9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426217_prix-d-hennebont.html",
-            "sha256": "a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77",
-            "file": "preuves/a5c2f013deb653807c9daa9102b9b19e00bc4528d972214626cf9a6eaca87f77.gz"
+            "sha256": "9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63",
+            "file": "preuves/9fbd857946d2759bae5dd051bc6b50074b6b86052b3a85f2be7555dd55f90b63.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704266-2026-12-12-vincennes-prix-d-hennebont/partants-pronostics",
-            "sha256": "e9bec39b7061f3464bbc182ce13f0220c3d1bf3c6e4765067aa41ccc03ad10cc",
-            "file": "preuves/e9bec39b7061f3464bbc182ce13f0220c3d1bf3c6e4765067aa41ccc03ad10cc.gz"
+            "sha256": "6c01ee737330d387f80279cadd63ea4730746c35d3e868b0bb0118fa44ccdcec",
+            "file": "preuves/6c01ee737330d387f80279cadd63ea4730746c35d3e868b0bb0118fa44ccdcec.gz"
           }
-        }
+        },
+        "groups_frozen_at": "2026-12-12T13:34:08.347512+01:00",
+        "final_check_completed_at": "2026-12-12T13:58:01.209575+01:00"
       },
       {
         "date": "2026-12-12",
@@ -5627,24 +6380,24 @@
             "source_title": "Prix Octave Douesnel",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-12/r1c4-vincennes-prix-octave-douesnel",
-              "sha256": "fc97cd55e44cf6b863140f8f01f318439e1e2a6d6e9a634ef7122bf372d510a5",
-              "file": "preuves/fc97cd55e44cf6b863140f8f01f318439e1e2a6d6e9a634ef7122bf372d510a5.gz"
+              "sha256": "180e39f0a1b20004e0056d7dae2890eadbaa049ba5b526d4e24a05a822ba643b",
+              "file": "preuves/180e39f0a1b20004e0056d7dae2890eadbaa049ba5b526d4e24a05a822ba643b.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
-              "sha256": "0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c",
-              "file": "preuves/0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c.gz"
+              "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+              "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
             },
-            "captured_at": "2026-12-12T12:46:07.578978+01:00",
+            "captured_at": "2026-12-12T13:58:28.153388+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.0,
+              "rapport": 3.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.56,
-              "dateRapport": 1797075924000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797079524000,
               "favoris": true,
               "numPmu1": 15,
               "grossePrise": false
@@ -5660,24 +6413,24 @@
             "source_title": "Le pronostic du Quinté PRIX OCTAVE DOUESNEL",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
-              "sha256": "b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672",
-              "file": "preuves/b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672.gz"
+              "sha256": "7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679",
+              "file": "preuves/7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
-              "sha256": "0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c",
-              "file": "preuves/0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c.gz"
+              "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+              "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
             },
-            "captured_at": "2026-12-12T12:46:08.304670+01:00",
+            "captured_at": "2026-12-12T13:58:28.894973+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 7.1,
+              "rapport": 6.8,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075924000,
+              "nombreIndicateurTendance": -2.85,
+              "dateRapport": 1797079524000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -5693,24 +6446,24 @@
             "source_title": "Le pronostic du Quinté PRIX OCTAVE DOUESNEL",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
-              "sha256": "b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672",
-              "file": "preuves/b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672.gz"
+              "sha256": "7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679",
+              "file": "preuves/7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
-              "sha256": "0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c",
-              "file": "preuves/0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c.gz"
+              "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+              "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
             },
-            "captured_at": "2026-12-12T12:46:08.358103+01:00",
+            "captured_at": "2026-12-12T13:58:28.949364+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.4,
+              "rapport": 6.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075924000,
+              "nombreIndicateurTendance": -3.22,
+              "dateRapport": 1797079524000,
               "favoris": false,
               "numPmu1": 14,
               "grossePrise": false
@@ -5726,24 +6479,24 @@
             "source_title": "Prix Octave Douesnel",
             "evidence": {
               "url": "https://www.geny.com/course/1704261-2026-12-12-vincennes-prix-octave-douesnel/partants-pronostics",
-              "sha256": "0982801f6f948b24468d57b4b08e95bca7f7d493124be556c0c583a653a934af",
-              "file": "preuves/0982801f6f948b24468d57b4b08e95bca7f7d493124be556c0c583a653a934af.gz"
+              "sha256": "5aa1a97ad14334c116cf1626c52bb0e5656e5ad20a5fa6f764661a3a65f1a768",
+              "file": "preuves/5aa1a97ad14334c116cf1626c52bb0e5656e5ad20a5fa6f764661a3a65f1a768.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C4/participants",
-              "sha256": "0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c",
-              "file": "preuves/0d3d772b3a4923631d3b9d92ece44415155d68d5bbdd2a7869844db9ac9ead6c.gz"
+              "sha256": "bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3",
+              "file": "preuves/bce586e2980fd77bfc31e2deaacae20ee4847775959e88cca7b05c3c8c533bb3.gz"
             },
-            "captured_at": "2026-12-12T12:46:26.515834+01:00",
+            "captured_at": "2026-12-12T13:58:46.787422+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.0,
+              "rapport": 3.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.56,
-              "dateRapport": 1797075924000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797079524000,
               "favoris": true,
               "numPmu1": 15,
               "grossePrise": false
@@ -5755,23 +6508,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-12/r1c4-vincennes-prix-octave-douesnel",
-            "sha256": "fc97cd55e44cf6b863140f8f01f318439e1e2a6d6e9a634ef7122bf372d510a5",
-            "file": "preuves/fc97cd55e44cf6b863140f8f01f318439e1e2a6d6e9a634ef7122bf372d510a5.gz"
+            "sha256": "180e39f0a1b20004e0056d7dae2890eadbaa049ba5b526d4e24a05a822ba643b",
+            "file": "preuves/180e39f0a1b20004e0056d7dae2890eadbaa049ba5b526d4e24a05a822ba643b.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
-            "sha256": "b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672",
-            "file": "preuves/b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672.gz"
+            "sha256": "7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679",
+            "file": "preuves/7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426218_prix-octave-douesnel.html",
-            "sha256": "b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672",
-            "file": "preuves/b8f6ba23df9e9e9d9ff0e6d627e17be5b860eeeef58d394b0ccb00f79e37d672.gz"
+            "sha256": "7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679",
+            "file": "preuves/7c2bde7ddc525d161ca200d7527b3383c1a2bea9702555e0e62ea6f12d5f6679.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704261-2026-12-12-vincennes-prix-octave-douesnel/partants-pronostics",
-            "sha256": "0982801f6f948b24468d57b4b08e95bca7f7d493124be556c0c583a653a934af",
-            "file": "preuves/0982801f6f948b24468d57b4b08e95bca7f7d493124be556c0c583a653a934af.gz"
+            "sha256": "5aa1a97ad14334c116cf1626c52bb0e5656e5ad20a5fa6f764661a3a65f1a768",
+            "file": "preuves/5aa1a97ad14334c116cf1626c52bb0e5656e5ad20a5fa6f764661a3a65f1a768.gz"
           }
         }
       },
@@ -5793,24 +6546,24 @@
             "source_title": "Prix Narquois",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-12/r1c5-vincennes-prix-narquois",
-              "sha256": "3cbd47ee65b5f58228834e0e415920ee383387d9aa56c27ef97ada5d3c31d61d",
-              "file": "preuves/3cbd47ee65b5f58228834e0e415920ee383387d9aa56c27ef97ada5d3c31d61d.gz"
+              "sha256": "aae273d86807057e468bfa230a870b9e27b84d40a4052cd601dee3138db6e288",
+              "file": "preuves/aae273d86807057e468bfa230a870b9e27b84d40a4052cd601dee3138db6e288.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
-              "sha256": "fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4",
-              "file": "preuves/fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4.gz"
+              "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+              "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
             },
-            "captured_at": "2026-12-12T12:46:28.468610+01:00",
+            "captured_at": "2026-12-12T13:58:48.194500+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.7,
+              "rapport": 5.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.0,
-              "dateRapport": 1797075912000,
+              "nombreIndicateurTendance": 1.96,
+              "dateRapport": 1797079512000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -5826,24 +6579,24 @@
             "source_title": "Le pronostic du PRIX NARQUOIS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
-              "sha256": "6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e",
-              "file": "preuves/6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e.gz"
+              "sha256": "bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca",
+              "file": "preuves/bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
-              "sha256": "fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4",
-              "file": "preuves/fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4.gz"
+              "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+              "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
             },
-            "captured_at": "2026-12-12T12:46:29.197108+01:00",
+            "captured_at": "2026-12-12T13:58:48.892486+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.7,
+              "rapport": 5.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.0,
-              "dateRapport": 1797075912000,
+              "nombreIndicateurTendance": 1.96,
+              "dateRapport": 1797079512000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -5859,15 +6612,15 @@
             "source_title": "Le pronostic du PRIX NARQUOIS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
-              "sha256": "6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e",
-              "file": "preuves/6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e.gz"
+              "sha256": "bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca",
+              "file": "preuves/bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
-              "sha256": "fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4",
-              "file": "preuves/fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4.gz"
+              "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+              "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
             },
-            "captured_at": "2026-12-12T12:46:29.247268+01:00",
+            "captured_at": "2026-12-12T13:58:48.943273+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -5875,8 +6628,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 1.6,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075912000,
+              "nombreIndicateurTendance": -5.88,
+              "dateRapport": 1797079512000,
               "favoris": true,
               "numPmu1": 13,
               "grossePrise": false
@@ -5892,15 +6645,15 @@
             "source_title": "Prix Narquois",
             "evidence": {
               "url": "https://www.geny.com/course/1704263-2026-12-12-vincennes-prix-narquois/partants-pronostics",
-              "sha256": "6ed85e0936e6ca3e40ab3f3ccccabbe01cbaa2ce9c328a7e0a0cb085db0eb9eb",
-              "file": "preuves/6ed85e0936e6ca3e40ab3f3ccccabbe01cbaa2ce9c328a7e0a0cb085db0eb9eb.gz"
+              "sha256": "c30299a08a4fb2601dd5d84c6b7b4e38f7f8cd97e866b5f1d1f0ee746ea28c2f",
+              "file": "preuves/c30299a08a4fb2601dd5d84c6b7b4e38f7f8cd97e866b5f1d1f0ee746ea28c2f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C5/participants",
-              "sha256": "fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4",
-              "file": "preuves/fc374da10779876f555663fabc0c2b26c16620841cf11be9acc47cd4ade2ffd4.gz"
+              "sha256": "fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa",
+              "file": "preuves/fd280435f35eece045607fa6ea0ac4dd052a3712dc8df337677d2b6ef54017aa.gz"
             },
-            "captured_at": "2026-12-12T12:46:46.207242+01:00",
+            "captured_at": "2026-12-12T13:59:06.700508+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -5908,8 +6661,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 1.6,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075912000,
+              "nombreIndicateurTendance": -5.88,
+              "dateRapport": 1797079512000,
               "favoris": true,
               "numPmu1": 13,
               "grossePrise": false
@@ -5921,23 +6674,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-12/r1c5-vincennes-prix-narquois",
-            "sha256": "3cbd47ee65b5f58228834e0e415920ee383387d9aa56c27ef97ada5d3c31d61d",
-            "file": "preuves/3cbd47ee65b5f58228834e0e415920ee383387d9aa56c27ef97ada5d3c31d61d.gz"
+            "sha256": "aae273d86807057e468bfa230a870b9e27b84d40a4052cd601dee3138db6e288",
+            "file": "preuves/aae273d86807057e468bfa230a870b9e27b84d40a4052cd601dee3138db6e288.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
-            "sha256": "6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e",
-            "file": "preuves/6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e.gz"
+            "sha256": "bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca",
+            "file": "preuves/bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426219_prix-narquois.html",
-            "sha256": "6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e",
-            "file": "preuves/6a0ea619168b317e8acff4c76e944b56d272fd6285fba390af52abdccc49a19e.gz"
+            "sha256": "bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca",
+            "file": "preuves/bf765b590edad5d2fc5602fcf94759eb595cf69354f515f4441a37fde9e461ca.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704263-2026-12-12-vincennes-prix-narquois/partants-pronostics",
-            "sha256": "6ed85e0936e6ca3e40ab3f3ccccabbe01cbaa2ce9c328a7e0a0cb085db0eb9eb",
-            "file": "preuves/6ed85e0936e6ca3e40ab3f3ccccabbe01cbaa2ce9c328a7e0a0cb085db0eb9eb.gz"
+            "sha256": "c30299a08a4fb2601dd5d84c6b7b4e38f7f8cd97e866b5f1d1f0ee746ea28c2f",
+            "file": "preuves/c30299a08a4fb2601dd5d84c6b7b4e38f7f8cd97e866b5f1d1f0ee746ea28c2f.gz"
           }
         }
       },
@@ -5959,24 +6712,24 @@
             "source_title": "Prix De Pornichet",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-12/r1c6-vincennes-prix-de-pornichet",
-              "sha256": "3c1209d653eacdf56c8fe24509f27828abc1496e26a91f5fb5e0ddf21be966bb",
-              "file": "preuves/3c1209d653eacdf56c8fe24509f27828abc1496e26a91f5fb5e0ddf21be966bb.gz"
+              "sha256": "b20b5f4c6ec9498e202f2b6bfaafed4e3e91b8951831b2d94e25dced00118eea",
+              "file": "preuves/b20b5f4c6ec9498e202f2b6bfaafed4e3e91b8951831b2d94e25dced00118eea.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
-              "sha256": "70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa",
-              "file": "preuves/70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa.gz"
+              "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+              "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
             },
-            "captured_at": "2026-12-12T12:46:47.728175+01:00",
+            "captured_at": "2026-12-12T13:59:08.399621+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.7,
+              "rapport": 2.6,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075907000,
+              "dateRapport": 1797079507000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -5992,24 +6745,24 @@
             "source_title": "Le pronostic du PRIX DE PORNICHET",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
-              "sha256": "597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc",
-              "file": "preuves/597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc.gz"
+              "sha256": "ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0",
+              "file": "preuves/ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
-              "sha256": "70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa",
-              "file": "preuves/70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa.gz"
+              "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+              "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
             },
-            "captured_at": "2026-12-12T12:46:48.463576+01:00",
+            "captured_at": "2026-12-12T13:59:09.101864+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.7,
+              "rapport": 2.6,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075907000,
+              "dateRapport": 1797079507000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -6025,24 +6778,24 @@
             "source_title": "Le pronostic du PRIX DE PORNICHET",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
-              "sha256": "597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc",
-              "file": "preuves/597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc.gz"
+              "sha256": "ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0",
+              "file": "preuves/ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
-              "sha256": "70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa",
-              "file": "preuves/70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa.gz"
+              "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+              "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
             },
-            "captured_at": "2026-12-12T12:46:48.514930+01:00",
+            "captured_at": "2026-12-12T13:59:09.153046+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.7,
+              "rapport": 2.6,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075907000,
+              "dateRapport": 1797079507000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -6058,24 +6811,24 @@
             "source_title": "Prix de Pornichet",
             "evidence": {
               "url": "https://www.geny.com/course/1704259-2026-12-12-vincennes-prix-de-pornichet/partants-pronostics",
-              "sha256": "3189a5a4b392b9d1a0302895eefdb8079437c3d0ee350625602f17e82060e0ec",
-              "file": "preuves/3189a5a4b392b9d1a0302895eefdb8079437c3d0ee350625602f17e82060e0ec.gz"
+              "sha256": "71d5bc1bd890ad6b11b4f410f8b377e41a9a5559da8241b55366e0e1e1de35e1",
+              "file": "preuves/71d5bc1bd890ad6b11b4f410f8b377e41a9a5559da8241b55366e0e1e1de35e1.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C6/participants",
-              "sha256": "70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa",
-              "file": "preuves/70fe9f00455508115e012e1b4474350c4300032fff9bbca2ed5a0c751d6a66fa.gz"
+              "sha256": "b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357",
+              "file": "preuves/b6698436d5ce169d3501f940532abfd80db1025155748288ecd0dfc35da5c357.gz"
             },
-            "captured_at": "2026-12-12T12:47:05.824043+01:00",
+            "captured_at": "2026-12-12T13:59:26.596216+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.7,
+              "rapport": 2.6,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075907000,
+              "dateRapport": 1797079507000,
               "favoris": true,
               "numPmu1": 12,
               "grossePrise": false
@@ -6087,23 +6840,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-12/r1c6-vincennes-prix-de-pornichet",
-            "sha256": "3c1209d653eacdf56c8fe24509f27828abc1496e26a91f5fb5e0ddf21be966bb",
-            "file": "preuves/3c1209d653eacdf56c8fe24509f27828abc1496e26a91f5fb5e0ddf21be966bb.gz"
+            "sha256": "b20b5f4c6ec9498e202f2b6bfaafed4e3e91b8951831b2d94e25dced00118eea",
+            "file": "preuves/b20b5f4c6ec9498e202f2b6bfaafed4e3e91b8951831b2d94e25dced00118eea.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
-            "sha256": "597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc",
-            "file": "preuves/597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc.gz"
+            "sha256": "ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0",
+            "file": "preuves/ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426220_prix-de-pornichet.html",
-            "sha256": "597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc",
-            "file": "preuves/597fd97135dce25fcf8e104785bf61e0c9a6a54304741bfc272055bc882305dc.gz"
+            "sha256": "ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0",
+            "file": "preuves/ec7eebaace8e150a1f560607e7dddbf9205068b96cb486995ecd04464fc931c0.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704259-2026-12-12-vincennes-prix-de-pornichet/partants-pronostics",
-            "sha256": "3189a5a4b392b9d1a0302895eefdb8079437c3d0ee350625602f17e82060e0ec",
-            "file": "preuves/3189a5a4b392b9d1a0302895eefdb8079437c3d0ee350625602f17e82060e0ec.gz"
+            "sha256": "71d5bc1bd890ad6b11b4f410f8b377e41a9a5559da8241b55366e0e1e1de35e1",
+            "file": "preuves/71d5bc1bd890ad6b11b4f410f8b377e41a9a5559da8241b55366e0e1e1de35e1.gz"
           }
         }
       },
@@ -6125,24 +6878,24 @@
             "source_title": "Prix Jean Frere",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-12/r1c7-vincennes-prix-jean-frere",
-              "sha256": "93b3a271518a2a16445960b631425d5319d587635a516fe5d3d4d5dc48015cb7",
-              "file": "preuves/93b3a271518a2a16445960b631425d5319d587635a516fe5d3d4d5dc48015cb7.gz"
+              "sha256": "c78a7b28b1d92a737e4bb6102b06c4aea24b8bdac0470d3f42f3e643e6bc2135",
+              "file": "preuves/c78a7b28b1d92a737e4bb6102b06c4aea24b8bdac0470d3f42f3e643e6bc2135.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
-              "sha256": "8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e",
-              "file": "preuves/8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e.gz"
+              "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+              "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
             },
-            "captured_at": "2026-12-12T12:47:07.729067+01:00",
+            "captured_at": "2026-12-12T13:59:28.381484+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.8,
+              "rapport": 4.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075959000,
+              "nombreIndicateurTendance": 5.26,
+              "dateRapport": 1797079559000,
               "favoris": true,
               "numPmu1": 15,
               "grossePrise": false
@@ -6158,24 +6911,24 @@
             "source_title": "Le pronostic du PRIX JEAN FRERE (PRIX DE LAON)",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
-              "sha256": "984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e",
-              "file": "preuves/984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e.gz"
+              "sha256": "eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133",
+              "file": "preuves/eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
-              "sha256": "8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e",
-              "file": "preuves/8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e.gz"
+              "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+              "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
             },
-            "captured_at": "2026-12-12T12:47:08.459613+01:00",
+            "captured_at": "2026-12-12T13:59:29.117208+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.8,
+              "rapport": 4.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075959000,
+              "nombreIndicateurTendance": 5.26,
+              "dateRapport": 1797079559000,
               "favoris": true,
               "numPmu1": 15,
               "grossePrise": false
@@ -6191,27 +6944,27 @@
             "source_title": "Le pronostic du PRIX JEAN FRERE (PRIX DE LAON)",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
-              "sha256": "984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e",
-              "file": "preuves/984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e.gz"
+              "sha256": "eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133",
+              "file": "preuves/eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
-              "sha256": "8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e",
-              "file": "preuves/8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e.gz"
+              "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+              "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
             },
-            "captured_at": "2026-12-12T12:47:08.511376+01:00",
+            "captured_at": "2026-12-12T13:59:29.170570+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.3,
+              "rapport": 6.1,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.21,
-              "dateRapport": 1797075959000,
+              "nombreIndicateurTendance": -23.75,
+              "dateRapport": 1797079559000,
               "favoris": false,
               "numPmu1": 12,
-              "grossePrise": false
+              "grossePrise": true
             }
           },
           "geny": {
@@ -6224,27 +6977,27 @@
             "source_title": "Prix Jean Frère - Prix de Laon",
             "evidence": {
               "url": "https://www.geny.com/course/1704264-2026-12-12-vincennes-prix-jean-frere-prix-de-laon/partants-pronostics",
-              "sha256": "3ab27851d950ba52f0743cc71e785ea91065c37cc2479e92466d88b611a86f94",
-              "file": "preuves/3ab27851d950ba52f0743cc71e785ea91065c37cc2479e92466d88b611a86f94.gz"
+              "sha256": "5029540c439222e1ec43df92df6d4b7027c2ab913ccf9ff2262205b377394dec",
+              "file": "preuves/5029540c439222e1ec43df92df6d4b7027c2ab913ccf9ff2262205b377394dec.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C7/participants",
-              "sha256": "8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e",
-              "file": "preuves/8c8af36f179f491380cbc2134186102f673eefac1eb4b76a50b23ce34d10d82e.gz"
+              "sha256": "7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca",
+              "file": "preuves/7ffb49433a982f35c5f0327376473693d4f4b9748c1b6086c3d8951c45eb0bca.gz"
             },
-            "captured_at": "2026-12-12T12:47:25.681119+01:00",
+            "captured_at": "2026-12-12T13:59:46.929231+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.3,
+              "rapport": 6.1,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.21,
-              "dateRapport": 1797075959000,
+              "nombreIndicateurTendance": -23.75,
+              "dateRapport": 1797079559000,
               "favoris": false,
               "numPmu1": 12,
-              "grossePrise": false
+              "grossePrise": true
             }
           }
         },
@@ -6253,23 +7006,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-12/r1c7-vincennes-prix-jean-frere",
-            "sha256": "93b3a271518a2a16445960b631425d5319d587635a516fe5d3d4d5dc48015cb7",
-            "file": "preuves/93b3a271518a2a16445960b631425d5319d587635a516fe5d3d4d5dc48015cb7.gz"
+            "sha256": "c78a7b28b1d92a737e4bb6102b06c4aea24b8bdac0470d3f42f3e643e6bc2135",
+            "file": "preuves/c78a7b28b1d92a737e4bb6102b06c4aea24b8bdac0470d3f42f3e643e6bc2135.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
-            "sha256": "984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e",
-            "file": "preuves/984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e.gz"
+            "sha256": "eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133",
+            "file": "preuves/eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426221_prix-jean-frere-prix-de-laon.html",
-            "sha256": "984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e",
-            "file": "preuves/984db923dbaada66e9d9c58a0d0f1e3691853e11a320c1d152a8a6b29bb7ff9e.gz"
+            "sha256": "eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133",
+            "file": "preuves/eba5f8e350f48e9a7a074d989cb3e2b3581df07702e5649a4eadb1ae49e38133.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704264-2026-12-12-vincennes-prix-jean-frere-prix-de-laon/partants-pronostics",
-            "sha256": "3ab27851d950ba52f0743cc71e785ea91065c37cc2479e92466d88b611a86f94",
-            "file": "preuves/3ab27851d950ba52f0743cc71e785ea91065c37cc2479e92466d88b611a86f94.gz"
+            "sha256": "5029540c439222e1ec43df92df6d4b7027c2ab913ccf9ff2262205b377394dec",
+            "file": "preuves/5029540c439222e1ec43df92df6d4b7027c2ab913ccf9ff2262205b377394dec.gz"
           }
         }
       },
@@ -6291,15 +7044,15 @@
             "source_title": "Prix Ariste Hemard",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-12/r1c8-vincennes-prix-ariste-hemard",
-              "sha256": "3b3a334f0fd77d07e9b756a408cc6bd710e89bcabd1c0a46e88b838de1487d4b",
-              "file": "preuves/3b3a334f0fd77d07e9b756a408cc6bd710e89bcabd1c0a46e88b838de1487d4b.gz"
+              "sha256": "76d58dc224de2f5c3205a40c17e825d68be71b6eadd7084d04f658fa9a5af5a7",
+              "file": "preuves/76d58dc224de2f5c3205a40c17e825d68be71b6eadd7084d04f658fa9a5af5a7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
-              "sha256": "77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09",
-              "file": "preuves/77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09.gz"
+              "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+              "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
             },
-            "captured_at": "2026-12-12T12:47:26.967027+01:00",
+            "captured_at": "2026-12-12T13:59:48.420016+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -6307,8 +7060,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -4.16,
-              "dateRapport": 1797075936000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797079536000,
               "favoris": true,
               "numPmu1": 13,
               "grossePrise": false
@@ -6324,24 +7077,24 @@
             "source_title": "Le pronostic du PRIX ARISTE HEMARD",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
-              "sha256": "6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64",
-              "file": "preuves/6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64.gz"
+              "sha256": "1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503",
+              "file": "preuves/1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
-              "sha256": "77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09",
-              "file": "preuves/77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09.gz"
+              "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+              "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
             },
-            "captured_at": "2026-12-12T12:47:27.678703+01:00",
+            "captured_at": "2026-12-12T13:59:49.125873+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.3,
+              "rapport": 6.9,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.21,
-              "dateRapport": 1797075936000,
+              "nombreIndicateurTendance": -2.81,
+              "dateRapport": 1797079536000,
               "favoris": false,
               "numPmu1": 15,
               "grossePrise": false
@@ -6357,15 +7110,15 @@
             "source_title": "Le pronostic du PRIX ARISTE HEMARD",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
-              "sha256": "6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64",
-              "file": "preuves/6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64.gz"
+              "sha256": "1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503",
+              "file": "preuves/1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
-              "sha256": "77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09",
-              "file": "preuves/77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09.gz"
+              "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+              "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
             },
-            "captured_at": "2026-12-12T12:47:27.729974+01:00",
+            "captured_at": "2026-12-12T13:59:49.177952+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -6373,8 +7126,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -4.16,
-              "dateRapport": 1797075936000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797079536000,
               "favoris": true,
               "numPmu1": 13,
               "grossePrise": false
@@ -6390,15 +7143,15 @@
             "source_title": "Prix Ariste Hemard",
             "evidence": {
               "url": "https://www.geny.com/course/1704267-2026-12-12-vincennes-prix-ariste-hemard/partants-pronostics",
-              "sha256": "30dc52947ba772088b7f4e0657ee1fd3f1ee587a673e024dada7b3dfa7c87851",
-              "file": "preuves/30dc52947ba772088b7f4e0657ee1fd3f1ee587a673e024dada7b3dfa7c87851.gz"
+              "sha256": "b097ca5dc889e0255acc45a8fb46e003a7a57eb7ef656346e918411661899e49",
+              "file": "preuves/b097ca5dc889e0255acc45a8fb46e003a7a57eb7ef656346e918411661899e49.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C8/participants",
-              "sha256": "77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09",
-              "file": "preuves/77305fb61b8e2af255b338df6ce1c3653892099cfc589947decca1967edacc09.gz"
+              "sha256": "69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a",
+              "file": "preuves/69a202fe7504ff84d726c3959005fb1127d0ce3bab6c5b9ec6bd138b47e3861a.gz"
             },
-            "captured_at": "2026-12-12T12:47:45.970726+01:00",
+            "captured_at": "2026-12-12T14:00:06.948577+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -6406,8 +7159,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -4.16,
-              "dateRapport": 1797075936000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797079536000,
               "favoris": true,
               "numPmu1": 13,
               "grossePrise": false
@@ -6419,23 +7172,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-12/r1c8-vincennes-prix-ariste-hemard",
-            "sha256": "3b3a334f0fd77d07e9b756a408cc6bd710e89bcabd1c0a46e88b838de1487d4b",
-            "file": "preuves/3b3a334f0fd77d07e9b756a408cc6bd710e89bcabd1c0a46e88b838de1487d4b.gz"
+            "sha256": "76d58dc224de2f5c3205a40c17e825d68be71b6eadd7084d04f658fa9a5af5a7",
+            "file": "preuves/76d58dc224de2f5c3205a40c17e825d68be71b6eadd7084d04f658fa9a5af5a7.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
-            "sha256": "6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64",
-            "file": "preuves/6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64.gz"
+            "sha256": "1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503",
+            "file": "preuves/1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426222_prix-ariste-hemard.html",
-            "sha256": "6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64",
-            "file": "preuves/6052b4c850ac36e98ae867e55b7e9e6022f0cbc5222c84aa143254ce6dbcbb64.gz"
+            "sha256": "1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503",
+            "file": "preuves/1b610269e7d9975f962f10542ace2fc8cdb7348305da693e3e6a127de6390503.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704267-2026-12-12-vincennes-prix-ariste-hemard/partants-pronostics",
-            "sha256": "30dc52947ba772088b7f4e0657ee1fd3f1ee587a673e024dada7b3dfa7c87851",
-            "file": "preuves/30dc52947ba772088b7f4e0657ee1fd3f1ee587a673e024dada7b3dfa7c87851.gz"
+            "sha256": "b097ca5dc889e0255acc45a8fb46e003a7a57eb7ef656346e918411661899e49",
+            "file": "preuves/b097ca5dc889e0255acc45a8fb46e003a7a57eb7ef656346e918411661899e49.gz"
           }
         }
       },
@@ -6457,24 +7210,24 @@
             "source_title": "Prix De Marans",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-12/r1c9-vincennes-prix-de-marans",
-              "sha256": "42315cab3a1a0dd9044868df2cad1da910b9de90ae1d0fe6bbf8538bb7efce8f",
-              "file": "preuves/42315cab3a1a0dd9044868df2cad1da910b9de90ae1d0fe6bbf8538bb7efce8f.gz"
+              "sha256": "ccbd8c2f43b83c47fd5aea2a6ec3ea466609f93937db893bfb45a93be6f41e17",
+              "file": "preuves/ccbd8c2f43b83c47fd5aea2a6ec3ea466609f93937db893bfb45a93be6f41e17.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
-              "sha256": "d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47",
-              "file": "preuves/d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47.gz"
+              "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+              "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
             },
-            "captured_at": "2026-12-12T12:47:47.448806+01:00",
+            "captured_at": "2026-12-12T14:00:08.828790+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.6,
+              "rapport": 4.4,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075948000,
+              "nombreIndicateurTendance": -4.34,
+              "dateRapport": 1797079548000,
               "favoris": false,
               "numPmu1": 6,
               "grossePrise": false
@@ -6490,24 +7243,24 @@
             "source_title": "Le pronostic du PRIX DE MARANS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
-              "sha256": "b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e",
-              "file": "preuves/b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e.gz"
+              "sha256": "02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a",
+              "file": "preuves/02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
-              "sha256": "d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47",
-              "file": "preuves/d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47.gz"
+              "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+              "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
             },
-            "captured_at": "2026-12-12T12:47:48.166109+01:00",
+            "captured_at": "2026-12-12T14:00:09.554378+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.5,
+              "rapport": 3.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075948000,
+              "nombreIndicateurTendance": -5.71,
+              "dateRapport": 1797079548000,
               "favoris": true,
               "numPmu1": 9,
               "grossePrise": false
@@ -6523,24 +7276,24 @@
             "source_title": "Le pronostic du PRIX DE MARANS",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
-              "sha256": "b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e",
-              "file": "preuves/b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e.gz"
+              "sha256": "02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a",
+              "file": "preuves/02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
-              "sha256": "d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47",
-              "file": "preuves/d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47.gz"
+              "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+              "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
             },
-            "captured_at": "2026-12-12T12:47:48.214041+01:00",
+            "captured_at": "2026-12-12T14:00:09.603714+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.5,
+              "rapport": 3.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075948000,
+              "nombreIndicateurTendance": -5.71,
+              "dateRapport": 1797079548000,
               "favoris": true,
               "numPmu1": 9,
               "grossePrise": false
@@ -6556,24 +7309,24 @@
             "source_title": "Prix de Marans",
             "evidence": {
               "url": "https://www.geny.com/course/1704262-2026-12-12-vincennes-prix-de-marans/partants-pronostics",
-              "sha256": "be1b80dfbf8c30ab73b3892157239016e5c40c739563230187e5505f674057ad",
-              "file": "preuves/be1b80dfbf8c30ab73b3892157239016e5c40c739563230187e5505f674057ad.gz"
+              "sha256": "6e0dde9e6e66dbb544dbca5f71803c4a6e37f98a2bbcbb1959814a1aeb838124",
+              "file": "preuves/6e0dde9e6e66dbb544dbca5f71803c4a6e37f98a2bbcbb1959814a1aeb838124.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/12122026/R1/C9/participants",
-              "sha256": "d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47",
-              "file": "preuves/d424a17bae19b950d717d672f36aa14c93ce1338a48af55114d8a57b80894f47.gz"
+              "sha256": "6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b",
+              "file": "preuves/6c733392c03275d6dd80c18a93e67ca2358d85a48d350261a2fa330be144a41b.gz"
             },
-            "captured_at": "2026-12-12T12:48:05.830237+01:00",
+            "captured_at": "2026-12-12T14:00:26.539927+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.5,
+              "rapport": 3.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797075948000,
+              "nombreIndicateurTendance": -5.71,
+              "dateRapport": 1797079548000,
               "favoris": true,
               "numPmu1": 9,
               "grossePrise": false
@@ -6585,23 +7338,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-12/r1c9-vincennes-prix-de-marans",
-            "sha256": "42315cab3a1a0dd9044868df2cad1da910b9de90ae1d0fe6bbf8538bb7efce8f",
-            "file": "preuves/42315cab3a1a0dd9044868df2cad1da910b9de90ae1d0fe6bbf8538bb7efce8f.gz"
+            "sha256": "ccbd8c2f43b83c47fd5aea2a6ec3ea466609f93937db893bfb45a93be6f41e17",
+            "file": "preuves/ccbd8c2f43b83c47fd5aea2a6ec3ea466609f93937db893bfb45a93be6f41e17.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
-            "sha256": "b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e",
-            "file": "preuves/b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e.gz"
+            "sha256": "02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a",
+            "file": "preuves/02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-12/paris-vincennes/426223_prix-de-marans.html",
-            "sha256": "b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e",
-            "file": "preuves/b923b72d1c437d5e5255ef677d208965ff75203dc0a7c96a2e300ceebf874f6e.gz"
+            "sha256": "02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a",
+            "file": "preuves/02b7b747c16c7cf868667bbee4025553a82644251c66643249d6fce1290aad8a.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704262-2026-12-12-vincennes-prix-de-marans/partants-pronostics",
-            "sha256": "be1b80dfbf8c30ab73b3892157239016e5c40c739563230187e5505f674057ad",
-            "file": "preuves/be1b80dfbf8c30ab73b3892157239016e5c40c739563230187e5505f674057ad.gz"
+            "sha256": "6e0dde9e6e66dbb544dbca5f71803c4a6e37f98a2bbcbb1959814a1aeb838124",
+            "file": "preuves/6e0dde9e6e66dbb544dbca5f71803c4a6e37f98a2bbcbb1959814a1aeb838124.gz"
           }
         }
       }
