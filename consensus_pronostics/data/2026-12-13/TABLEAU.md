@@ -4,7 +4,7 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C4 — PRIX DU BOURBONNAIS - AMERIQUE RACES Q2
 
-Collecte : 2026-12-13T14:20:31.688545+00:00. Avant départ : False. Sources complètes : 4/8.
+Collecte : 2026-12-13T14:30:41.164116+00:00. Avant départ : False. Sources complètes : 4/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
