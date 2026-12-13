@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C4 — PRIX DU BOURBONNAIS - AMERIQUE RACES Q2
 
-Collecte : 2026-12-13T04:29:00.331120+00:00. Avant départ : True. Sources complètes : 4/8.
+Collecte : 2026-12-13T07:00:59.307248+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 18 IDAO DE TILLARD (cote 5.4) | 13 JOSH POWER (cote 30.0) | 14 JUSHUA TREE (cote 7.6) | 15 KOCTEL DU DAIN (cote 12.0) | 8 KEEP GOING (cote 4.2) | 10 LOMBOK JIEL (cote 11.0) — Outsider ; 5 KANTO AVIS (cote 16.0) — Outsider ; 16 HOKKAIDO JIEL (cote 48.0) — Outsider ; 16 HOKKAIDO JIEL (cote 48.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 10 LOMBOK JIEL (cote 11.0) | 18 IDAO DE TILLARD (cote 5.4) | 14 JUSHUA TREE (cote 7.6) | 9 IDEAL LIGNERIES (cote 30.0) | 5 KANTO AVIS (cote 16.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 8 KEEP GOING (cote 4.2) | 10 LOMBOK JIEL (cote 11.0) | 14 JUSHUA TREE (cote 7.6) | 18 IDAO DE TILLARD (cote 5.4) | 13 JOSH POWER (cote 30.0) | 5 KANTO AVIS (cote 16.0) — Coup de folie |
-| Stats-Quinté | — | — | — | — | — | Indisponible |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 18 IDAO DE TILLARD (cote 5.4) | 10 LOMBOK JIEL (cote 11.0) | 14 JUSHUA TREE (cote 7.6) | 15 KOCTEL DU DAIN (cote 12.0) | 5 KANTO AVIS (cote 16.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 18 IDAO DE TILLARD (cote 5.2) | 13 JOSH POWER (cote 19.0) | 14 JUSHUA TREE (cote 7.7) | 15 KOCTEL DU DAIN (cote 13.0) | 8 KEEP GOING (cote 12.0) | 10 LOMBOK JIEL (cote 8.2) — Outsider ; 5 KANTO AVIS (cote 11.0) — Outsider ; 16 HOKKAIDO JIEL (cote 32.0) — Outsider ; 16 HOKKAIDO JIEL (cote 32.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 10 LOMBOK JIEL (cote 8.2) | 18 IDAO DE TILLARD (cote 5.2) | 14 JUSHUA TREE (cote 7.7) | 9 IDEAL LIGNERIES (cote 13.0) | 5 KANTO AVIS (cote 11.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 8 KEEP GOING (cote 12.0) | 10 LOMBOK JIEL (cote 8.2) | 14 JUSHUA TREE (cote 7.7) | 18 IDAO DE TILLARD (cote 5.2) | 13 JOSH POWER (cote 19.0) | 5 KANTO AVIS (cote 11.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 18 IDAO DE TILLARD (cote 5.2) | 14 JUSHUA TREE (cote 7.7) | 8 KEEP GOING (cote 12.0) | 15 KOCTEL DU DAIN (cote 13.0) | 9 IDEAL LIGNERIES (cote 13.0) | 9 IDEAL LIGNERIES (cote 13.0) — Outsider ; 12 IGUSKI SAUTONNE (cote 18.0) — Outsider ; 17 HOOKER BERRY (cote 25.0) — Outsider ; 5 KANTO AVIS (cote 11.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 18 IDAO DE TILLARD (cote 5.2) | 10 LOMBOK JIEL (cote 8.2) | 14 JUSHUA TREE (cote 7.7) | 15 KOCTEL DU DAIN (cote 13.0) | 5 KANTO AVIS (cote 11.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,44 +21,47 @@ Collecte : 2026-12-13T04:29:00.331120+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 18 IDAO DE TILLARD (cote 5.4) | 4 |
-| 14 JUSHUA TREE (cote 7.6) | 4 |
-| 10 LOMBOK JIEL (cote 11.0) | 3 |
-| 8 KEEP GOING (cote 4.2) | 2 |
-| 13 JOSH POWER (cote 30.0) | 2 |
+| 18 IDAO DE TILLARD (cote 5.2) | 5 |
+| 14 JUSHUA TREE (cote 7.7) | 5 |
+| 10 LOMBOK JIEL (cote 8.2) | 3 |
+| 8 KEEP GOING (cote 12.0) | 3 |
+| 15 KOCTEL DU DAIN (cote 13.0) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
-| Statistique | 18 – 14 – 10 – 8 – 13 | INCOMPLET : pas de simulation |
-| Cotes | 8 – 18 – 14 – 12 – 10 | INCOMPLET : pas de simulation |
+| Statistique | 18 – 14 – 10 – 8 – 15 | 2 € |
+| Cotes | 18 – 14 – 10 – 5 – 8 | 2 € |
 | Bases + outsiders | 18 – 14 – 10 – 5 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
 
 | Cheval | Points 3–2–1 | Sources le citant |
 |---|---:|---:|
-| 18 IDAO DE TILLARD | 8 | 3 |
+| 18 IDAO DE TILLARD | 11 | 4 |
 | 10 LOMBOK JIEL | 7 | 3 |
-| 14 JUSHUA TREE | 4 | 4 |
+| 14 JUSHUA TREE | 6 | 5 |
 
 ### Cumul des outsiders explicites
 
 | Cheval | Sources le citant comme outsider |
 |---|---:|
-| 5 KANTO AVIS | 2 |
+| 5 KANTO AVIS | 3 |
+| 9 IDEAL LIGNERIES | 1 |
 | 10 LOMBOK JIEL | 1 |
+| 12 IGUSKI SAUTONNE | 1 |
 | 16 HOKKAIDO JIEL | 1 |
+| 17 HOOKER BERRY | 1 |
 
-Évaluable : non — collecte tardive ou moins de cinq sources complètes.
+Évaluable : oui.
 
 <details><summary>Disponibilité des sources et règles de lecture</summary>
 
 - Canalturf: OK 
 - ZEturf via Canalturf: OK 
 - Zone-Turf: OK 
-- Stats-Quinté: INDISPONIBLE HTTPSConnectionPool(host='stats-quinte.com', port=443): Max retries exceeded with url: /pronostic-quinte-du-jour/ (Caused by NewConnectionError("HTTPSConnection(host='stats-quinte.
+- Stats-Quinté: OK 
 - Turf-Pronostics: OK 
 - Rue des Joueurs: INDISPONIBLE 404 Client Error: Not Found for url: https://www.ruedesjoueurs.com/pronostic-quinte.html
 - Fréquence Turf: INDISPONIBLE 404 Client Error: Not Found for url: https://frequence-turf.fr/pronostic-quinte-pmu-dimanche-13-decembre-2026/
@@ -66,6 +69,7 @@ Collecte : 2026-12-13T04:29:00.331120+00:00. Avant départ : True. Sources compl
 - Canalturf: ordre publié
 - ZEturf via Canalturf: ordre publié
 - Zone-Turf: ordre publié
+- Stats-Quinté: ordre publié
 - Turf-Pronostics: première chance puis seconde chance (ordre affiché)
 
 </details>
