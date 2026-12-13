@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C4 — PRIX DU BOURBONNAIS - AMERIQUE RACES Q2
 
-Collecte : 2026-12-13T07:00:59.307248+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-13T08:02:03.000485+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 18 IDAO DE TILLARD (cote 5.2) | 13 JOSH POWER (cote 19.0) | 14 JUSHUA TREE (cote 7.7) | 15 KOCTEL DU DAIN (cote 13.0) | 8 KEEP GOING (cote 12.0) | 10 LOMBOK JIEL (cote 8.2) — Outsider ; 5 KANTO AVIS (cote 11.0) — Outsider ; 16 HOKKAIDO JIEL (cote 32.0) — Outsider ; 16 HOKKAIDO JIEL (cote 32.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 10 LOMBOK JIEL (cote 8.2) | 18 IDAO DE TILLARD (cote 5.2) | 14 JUSHUA TREE (cote 7.7) | 9 IDEAL LIGNERIES (cote 13.0) | 5 KANTO AVIS (cote 11.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 8 KEEP GOING (cote 12.0) | 10 LOMBOK JIEL (cote 8.2) | 14 JUSHUA TREE (cote 7.7) | 18 IDAO DE TILLARD (cote 5.2) | 13 JOSH POWER (cote 19.0) | 5 KANTO AVIS (cote 11.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 18 IDAO DE TILLARD (cote 5.2) | 14 JUSHUA TREE (cote 7.7) | 8 KEEP GOING (cote 12.0) | 15 KOCTEL DU DAIN (cote 13.0) | 9 IDEAL LIGNERIES (cote 13.0) | 9 IDEAL LIGNERIES (cote 13.0) — Outsider ; 12 IGUSKI SAUTONNE (cote 18.0) — Outsider ; 17 HOOKER BERRY (cote 25.0) — Outsider ; 5 KANTO AVIS (cote 11.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 18 IDAO DE TILLARD (cote 5.2) | 10 LOMBOK JIEL (cote 8.2) | 14 JUSHUA TREE (cote 7.7) | 15 KOCTEL DU DAIN (cote 13.0) | 5 KANTO AVIS (cote 11.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 18 IDAO DE TILLARD (cote 5.1) | 13 JOSH POWER (cote 17.0) | 14 JUSHUA TREE (cote 6.2) | 15 KOCTEL DU DAIN (cote 13.0) | 8 KEEP GOING (cote 14.0) | 10 LOMBOK JIEL (cote 8.1) — Outsider ; 5 KANTO AVIS (cote 13.0) — Outsider ; 16 HOKKAIDO JIEL (cote 26.0) — Outsider ; 16 HOKKAIDO JIEL (cote 26.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426316_prix-du-bourbonnais-amerique-races-q2.html) | 10 LOMBOK JIEL (cote 8.1) | 18 IDAO DE TILLARD (cote 5.1) | 14 JUSHUA TREE (cote 6.2) | 9 IDEAL LIGNERIES (cote 12.0) | 5 KANTO AVIS (cote 13.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 8 KEEP GOING (cote 14.0) | 10 LOMBOK JIEL (cote 8.1) | 14 JUSHUA TREE (cote 6.2) | 18 IDAO DE TILLARD (cote 5.1) | 13 JOSH POWER (cote 17.0) | 5 KANTO AVIS (cote 13.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 18 IDAO DE TILLARD (cote 5.1) | 14 JUSHUA TREE (cote 6.2) | 8 KEEP GOING (cote 14.0) | 15 KOCTEL DU DAIN (cote 13.0) | 9 IDEAL LIGNERIES (cote 12.0) | 9 IDEAL LIGNERIES (cote 12.0) — Outsider ; 12 IGUSKI SAUTONNE (cote 27.0) — Outsider ; 17 HOOKER BERRY (cote 26.0) — Outsider ; 5 KANTO AVIS (cote 13.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 18 IDAO DE TILLARD (cote 5.1) | 10 LOMBOK JIEL (cote 8.1) | 14 JUSHUA TREE (cote 6.2) | 15 KOCTEL DU DAIN (cote 13.0) | 5 KANTO AVIS (cote 13.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,10 +21,10 @@ Collecte : 2026-12-13T07:00:59.307248+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 18 IDAO DE TILLARD (cote 5.2) | 5 |
-| 14 JUSHUA TREE (cote 7.7) | 5 |
-| 10 LOMBOK JIEL (cote 8.2) | 3 |
-| 8 KEEP GOING (cote 12.0) | 3 |
+| 18 IDAO DE TILLARD (cote 5.1) | 5 |
+| 14 JUSHUA TREE (cote 6.2) | 5 |
+| 10 LOMBOK JIEL (cote 8.1) | 3 |
+| 8 KEEP GOING (cote 14.0) | 3 |
 | 15 KOCTEL DU DAIN (cote 13.0) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
@@ -32,7 +32,7 @@ Collecte : 2026-12-13T07:00:59.307248+00:00. Avant départ : True. Sources compl
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 18 – 14 – 10 – 8 – 15 | 2 € |
-| Cotes | 18 – 14 – 10 – 5 – 8 | 2 € |
+| Cotes | 18 – 14 – 10 – 1 – 9 | 2 € |
 | Bases + outsiders | 18 – 14 – 10 – 5 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
