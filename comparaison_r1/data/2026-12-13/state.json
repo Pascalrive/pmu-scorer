@@ -96,6 +96,38 @@
             "sha256": "2bcdf130edc1e869fcb3f1522dd9aa4f46e988cd1e4a9632bde08faf050eaa42",
             "file": "preuves/2bcdf130edc1e869fcb3f1522dd9aa4f46e988cd1e4a9632bde08faf050eaa42.gz"
           }
+        },
+        {
+          "race_id": "R1C9",
+          "departure": "2026-12-13T18:10:00+01:00",
+          "number": 13,
+          "name": "NARCO AS",
+          "stake_cents": 15000,
+          "status": "EN_ATTENTE",
+          "reserved_at": "2026-12-13T17:42:31.408568+01:00",
+          "source_captured_at": "2026-12-13T17:10:26.586428+01:00",
+          "sites": [
+            "turfin",
+            "canalturf",
+            "zeturf"
+          ],
+          "odds": {
+            "typePari": "SIMPLE_GAGNANT",
+            "rapport": 4.3,
+            "typeRapport": "DIRECT",
+            "nombreIndicateurTendance": 0.0,
+            "dateRapport": 1797180133000,
+            "favoris": false,
+            "numPmu1": 13,
+            "grossePrise": false
+          },
+          "telegram_fingerprint": "dbc6bda09704b8221b056831c322d89cb9bedbb3a60b47a4d9e41d949017c0ef",
+          "telegram_receipts": [
+            {
+              "message_id": 8597,
+              "date": 1797180151
+            }
+          ]
         }
       ],
       "budget_cents": 120000,
@@ -8537,7 +8569,8 @@
           "new": "2026-12-13T17:40:00+01:00",
           "checked_at": "2026-12-13T17:26:21.509562+01:00"
         }
-      ]
+      ],
+      "no_bet_reason": "Accord inférieur à 3/4 ou sources incomplètes"
     },
     {
       "date": "2026-12-13",
@@ -9823,9 +9856,172 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-13T17:42:56.721110+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 13,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 13,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf"
+              ]
+            },
+            "groupe_canalturf+turfin+zeturf": {
+              "number": 13,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 13,
+              "name": "NARCO AS",
+              "source_url": "https://turfin.fr/course/2026-12-13/r1c9-vincennes-prix-de-lambersart",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De Lambersart",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-13/r1c9-vincennes-prix-de-lambersart",
+                "sha256": "2a5cb5ff4cec78eabad3deaebb185f2758b0967cc6b0b34e402545dc84c23ca4",
+                "file": "preuves/2a5cb5ff4cec78eabad3deaebb185f2758b0967cc6b0b34e402545dc84c23ca4.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
+                "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+                "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
+              },
+              "captured_at": "2026-12-13T17:42:34.183677+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797180133000,
+                "favoris": false,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 13,
+              "name": "NARCO AS",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE LAMBERSART",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
+                "sha256": "1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f",
+                "file": "preuves/1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
+                "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+                "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
+              },
+              "captured_at": "2026-12-13T17:42:36.206430+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797180133000,
+                "favoris": false,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 13,
+              "name": "NARCO AS",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE LAMBERSART",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
+                "sha256": "1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f",
+                "file": "preuves/1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
+                "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+                "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
+              },
+              "captured_at": "2026-12-13T17:42:36.261245+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797180133000,
+                "favoris": false,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 8,
+              "name": "NIOSCO RED",
+              "source_url": "https://www.geny.com/course/1704531-2026-12-13-vincennes-prix-de-lambersart/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de Lambersart",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704531-2026-12-13-vincennes-prix-de-lambersart/partants-pronostics",
+                "sha256": "3e50ae143ee70e236e542ff8ac250cc13ece05c0b70e8afdce59a96b61f61a4e",
+                "file": "preuves/3e50ae143ee70e236e542ff8ac250cc13ece05c0b70e8afdce59a96b61f61a4e.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
+                "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+                "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
+              },
+              "captured_at": "2026-12-13T17:42:56.721040+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 7.8,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797180133000,
+                "favoris": false,
+                "numPmu1": 8,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ],
-      "final_check_started_at": "2026-12-13T17:37:48.022786+01:00",
+      "final_check_started_at": "2026-12-13T17:42:30.255007+01:00",
       "source_checks": {
         "turfin": {
           "url": "https://turfin.fr/course/2026-12-13/r1c9-vincennes-prix-de-lambersart",
@@ -9849,352 +10045,14 @@
         }
       },
       "groups_frozen_at": "2026-12-13T17:10:48.424120+01:00",
-      "final_check_completed_at": "2026-12-13T17:37:48.382654+01:00"
+      "final_check_completed_at": "2026-12-13T17:42:30.691452+01:00"
     }
   ],
   "notifications": [],
   "morning_preview": {
     "version": 7,
-    "captured_at": "2026-12-13T16:40:10.762660+01:00",
+    "captured_at": "2026-12-13T17:42:56.721176+01:00",
     "races": [
-      {
-        "date": "2026-12-13",
-        "id": "R1C7",
-        "c": 7,
-        "title": "PRIX READY CASH",
-        "departure": "2026-12-13T17:00:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 7,
-            "name": "NAYA D'ERONVILLE",
-            "source_url": "https://turfin.fr/course/2026-12-13/r1c7-vincennes-prix-ready-cash",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Ready Cash",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-13/r1c7-vincennes-prix-ready-cash",
-              "sha256": "8b399b6d2aeed74853b57e188f0a2e0a378c2e3c86a50dbe397b91e13028dd91",
-              "file": "preuves/8b399b6d2aeed74853b57e188f0a2e0a378c2e3c86a50dbe397b91e13028dd91.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C7/participants",
-              "sha256": "03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49",
-              "file": "preuves/03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49.gz"
-            },
-            "captured_at": "2026-12-13T16:39:07.844000+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.8,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 3.7,
-              "dateRapport": 1797176328000,
-              "favoris": true,
-              "numPmu1": 7,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 9,
-            "name": "NOBEL DU RIB",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426319_prix-ready-cash.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX READY CASH",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426319_prix-ready-cash.html",
-              "sha256": "28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337",
-              "file": "preuves/28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C7/participants",
-              "sha256": "03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49",
-              "file": "preuves/03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49.gz"
-            },
-            "captured_at": "2026-12-13T16:39:09.884326+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.4,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797176328000,
-              "favoris": false,
-              "numPmu1": 9,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 4,
-            "name": "NEO DE JOUDES",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426319_prix-ready-cash.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX READY CASH",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426319_prix-ready-cash.html",
-              "sha256": "28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337",
-              "file": "preuves/28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C7/participants",
-              "sha256": "03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49",
-              "file": "preuves/03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49.gz"
-            },
-            "captured_at": "2026-12-13T16:39:09.944242+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.7,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -2.08,
-              "dateRapport": 1797176328000,
-              "favoris": false,
-              "numPmu1": 4,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 4,
-            "name": "NEO DE JOUDES",
-            "source_url": "https://www.geny.com/course/1704529-2026-12-13-vincennes-prix-ready-cash-prix-de-l-etoile/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Ready Cash - Prix de l'Etoile",
-            "evidence": {
-              "url": "https://www.geny.com/course/1704529-2026-12-13-vincennes-prix-ready-cash-prix-de-l-etoile/partants-pronostics",
-              "sha256": "bfee5980045c8080cc26795ead7b461a5b3006bc5e12884a6af3f1c988cbff64",
-              "file": "preuves/bfee5980045c8080cc26795ead7b461a5b3006bc5e12884a6af3f1c988cbff64.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C7/participants",
-              "sha256": "03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49",
-              "file": "preuves/03bf803511df9a68a6db0dd72c0e3ad39859abc66787bffe30f2fdea7a704b49.gz"
-            },
-            "captured_at": "2026-12-13T16:39:31.101737+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.7,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -2.08,
-              "dateRapport": 1797176328000,
-              "favoris": false,
-              "numPmu1": 4,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "final_check_started_at": "2026-12-13T16:39:03.176730+01:00",
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-13/r1c7-vincennes-prix-ready-cash",
-            "sha256": "8b399b6d2aeed74853b57e188f0a2e0a378c2e3c86a50dbe397b91e13028dd91",
-            "file": "preuves/8b399b6d2aeed74853b57e188f0a2e0a378c2e3c86a50dbe397b91e13028dd91.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426319_prix-ready-cash.html",
-            "sha256": "28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337",
-            "file": "preuves/28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426319_prix-ready-cash.html",
-            "sha256": "28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337",
-            "file": "preuves/28753ae8b258139708f595fac5322f72e1234a5db6d60528a3924025b3dce337.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1704529-2026-12-13-vincennes-prix-ready-cash-prix-de-l-etoile/partants-pronostics",
-            "sha256": "bfee5980045c8080cc26795ead7b461a5b3006bc5e12884a6af3f1c988cbff64",
-            "file": "preuves/bfee5980045c8080cc26795ead7b461a5b3006bc5e12884a6af3f1c988cbff64.gz"
-          }
-        },
-        "groups_frozen_at": "2026-12-13T16:01:31.084109+01:00",
-        "final_check_completed_at": "2026-12-13T16:39:03.843095+01:00"
-      },
-      {
-        "date": "2026-12-13",
-        "id": "R1C8",
-        "c": 8,
-        "title": "PRIX DE MARCILLY",
-        "departure": "2026-12-13T17:35:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 11,
-            "name": "MOON NORMANDY",
-            "source_url": "https://turfin.fr/course/2026-12-13/r1c8-vincennes-prix-de-marcilly",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix De Marcilly",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-13/r1c8-vincennes-prix-de-marcilly",
-              "sha256": "c5d72ebad5c68e95ee6b9a1180680cd5fa0aadb023ab937e960482cd4be15d9b",
-              "file": "preuves/c5d72ebad5c68e95ee6b9a1180680cd5fa0aadb023ab937e960482cd4be15d9b.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C8/participants",
-              "sha256": "d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97",
-              "file": "preuves/d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97.gz"
-            },
-            "captured_at": "2026-12-13T16:39:32.106696+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 12.0,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 6.19,
-              "dateRapport": 1797175827000,
-              "favoris": false,
-              "numPmu1": 11,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 14,
-            "name": "MAGIQUE HAUFOR",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426320_prix-de-marcilly.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DE MARCILLY",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426320_prix-de-marcilly.html",
-              "sha256": "beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308",
-              "file": "preuves/beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C8/participants",
-              "sha256": "d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97",
-              "file": "preuves/d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97.gz"
-            },
-            "captured_at": "2026-12-13T16:39:32.798749+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797175827000,
-              "favoris": true,
-              "numPmu1": 14,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 5,
-            "name": "MA AM CHENU",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426320_prix-de-marcilly.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DE MARCILLY",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426320_prix-de-marcilly.html",
-              "sha256": "beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308",
-              "file": "preuves/beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C8/participants",
-              "sha256": "d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97",
-              "file": "preuves/d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97.gz"
-            },
-            "captured_at": "2026-12-13T16:39:32.914912+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.2,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -8.77,
-              "dateRapport": 1797175827000,
-              "favoris": false,
-              "numPmu1": 5,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 14,
-            "name": "MAGIQUE HAUFOR",
-            "source_url": "https://www.geny.com/course/1704533-2026-12-13-vincennes-prix-de-marcilly/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix de Marcilly",
-            "evidence": {
-              "url": "https://www.geny.com/course/1704533-2026-12-13-vincennes-prix-de-marcilly/partants-pronostics",
-              "sha256": "af0357942d88b097fe076eb50329296330b189d4db12ff7c676d146dbc76d6de",
-              "file": "preuves/af0357942d88b097fe076eb50329296330b189d4db12ff7c676d146dbc76d6de.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C8/participants",
-              "sha256": "d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97",
-              "file": "preuves/d277ecac26e2522986ac9f9578be5d5c2653f78f053be541935b545bc09f5b97.gz"
-            },
-            "captured_at": "2026-12-13T16:39:50.780364+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 2.4,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797175827000,
-              "favoris": true,
-              "numPmu1": 14,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "final_check_started_at": "2026-12-13T16:39:03.917257+01:00",
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-13/r1c8-vincennes-prix-de-marcilly",
-            "sha256": "c5d72ebad5c68e95ee6b9a1180680cd5fa0aadb023ab937e960482cd4be15d9b",
-            "file": "preuves/c5d72ebad5c68e95ee6b9a1180680cd5fa0aadb023ab937e960482cd4be15d9b.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426320_prix-de-marcilly.html",
-            "sha256": "beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308",
-            "file": "preuves/beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426320_prix-de-marcilly.html",
-            "sha256": "beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308",
-            "file": "preuves/beadb97d7f410a3186afccd1c36135922471d2dd26feb3a935201bb3dfedc308.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1704533-2026-12-13-vincennes-prix-de-marcilly/partants-pronostics",
-            "sha256": "af0357942d88b097fe076eb50329296330b189d4db12ff7c676d146dbc76d6de",
-            "file": "preuves/af0357942d88b097fe076eb50329296330b189d4db12ff7c676d146dbc76d6de.gz"
-          }
-        },
-        "groups_frozen_at": "2026-12-13T16:36:55.801809+01:00",
-        "final_check_completed_at": "2026-12-13T16:39:04.329587+01:00"
-      },
       {
         "date": "2026-12-13",
         "id": "R1C9",
@@ -10213,24 +10071,24 @@
             "source_title": "Prix De Lambersart",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-13/r1c9-vincennes-prix-de-lambersart",
-              "sha256": "580b7b52e64852281a881b3d66de77cb467d1739fd5a13ccce3db99c6748c99d",
-              "file": "preuves/580b7b52e64852281a881b3d66de77cb467d1739fd5a13ccce3db99c6748c99d.gz"
+              "sha256": "2a5cb5ff4cec78eabad3deaebb185f2758b0967cc6b0b34e402545dc84c23ca4",
+              "file": "preuves/2a5cb5ff4cec78eabad3deaebb185f2758b0967cc6b0b34e402545dc84c23ca4.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
-              "sha256": "7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201",
-              "file": "preuves/7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201.gz"
+              "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+              "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
             },
-            "captured_at": "2026-12-13T16:39:52.266818+01:00",
+            "captured_at": "2026-12-13T17:42:34.183677+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.9,
+              "rapport": 4.3,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797175823000,
+              "dateRapport": 1797180133000,
               "favoris": false,
               "numPmu1": 13,
               "grossePrise": false
@@ -10246,24 +10104,24 @@
             "source_title": "Le pronostic du PRIX DE LAMBERSART",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
-              "sha256": "fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6",
-              "file": "preuves/fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6.gz"
+              "sha256": "1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f",
+              "file": "preuves/1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
-              "sha256": "7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201",
-              "file": "preuves/7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201.gz"
+              "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+              "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
             },
-            "captured_at": "2026-12-13T16:39:53.027791+01:00",
+            "captured_at": "2026-12-13T17:42:36.206430+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.9,
+              "rapport": 4.3,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797175823000,
+              "dateRapport": 1797180133000,
               "favoris": false,
               "numPmu1": 13,
               "grossePrise": false
@@ -10279,24 +10137,24 @@
             "source_title": "Le pronostic du PRIX DE LAMBERSART",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
-              "sha256": "fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6",
-              "file": "preuves/fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6.gz"
+              "sha256": "1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f",
+              "file": "preuves/1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
-              "sha256": "7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201",
-              "file": "preuves/7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201.gz"
+              "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+              "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
             },
-            "captured_at": "2026-12-13T16:39:53.084982+01:00",
+            "captured_at": "2026-12-13T17:42:36.261245+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.9,
+              "rapport": 4.3,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797175823000,
+              "dateRapport": 1797180133000,
               "favoris": false,
               "numPmu1": 13,
               "grossePrise": false
@@ -10312,24 +10170,24 @@
             "source_title": "Prix de Lambersart",
             "evidence": {
               "url": "https://www.geny.com/course/1704531-2026-12-13-vincennes-prix-de-lambersart/partants-pronostics",
-              "sha256": "3694070cb7213700a557c9df28fbbb2dd18ac4e000ccb54c7114e1a2a047351b",
-              "file": "preuves/3694070cb7213700a557c9df28fbbb2dd18ac4e000ccb54c7114e1a2a047351b.gz"
+              "sha256": "3e50ae143ee70e236e542ff8ac250cc13ece05c0b70e8afdce59a96b61f61a4e",
+              "file": "preuves/3e50ae143ee70e236e542ff8ac250cc13ece05c0b70e8afdce59a96b61f61a4e.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/13122026/R1/C9/participants",
-              "sha256": "7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201",
-              "file": "preuves/7c87fb8a849262359aace5e9439d8d48ec8dba23d3f50b74cdbb035bdf6a6201.gz"
+              "sha256": "c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e",
+              "file": "preuves/c80f58c7b9463b81e6eed319f81a2f58cfffbce6653d6849e7d9e9e13a24765e.gz"
             },
-            "captured_at": "2026-12-13T16:40:10.762485+01:00",
+            "captured_at": "2026-12-13T17:42:56.721040+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.7,
+              "rapport": 7.8,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.35,
-              "dateRapport": 1797175823000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797180133000,
               "favoris": false,
               "numPmu1": 8,
               "grossePrise": false
@@ -10338,28 +10196,31 @@
         },
         "groups": {},
         "errors": {},
+        "final_check_started_at": "2026-12-13T17:42:30.255007+01:00",
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-13/r1c9-vincennes-prix-de-lambersart",
-            "sha256": "580b7b52e64852281a881b3d66de77cb467d1739fd5a13ccce3db99c6748c99d",
-            "file": "preuves/580b7b52e64852281a881b3d66de77cb467d1739fd5a13ccce3db99c6748c99d.gz"
+            "sha256": "2a5cb5ff4cec78eabad3deaebb185f2758b0967cc6b0b34e402545dc84c23ca4",
+            "file": "preuves/2a5cb5ff4cec78eabad3deaebb185f2758b0967cc6b0b34e402545dc84c23ca4.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
-            "sha256": "fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6",
-            "file": "preuves/fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6.gz"
+            "sha256": "1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f",
+            "file": "preuves/1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-13/paris-vincennes/426321_prix-de-lambersart.html",
-            "sha256": "fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6",
-            "file": "preuves/fbe484282fe54fed2da97dabe0d4032ede0949f79d86d5d150f32dcb0006eae6.gz"
+            "sha256": "1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f",
+            "file": "preuves/1130cace7fde1b77a768e2475efb633356b9b670633964d94c4ab6c81da33a6f.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704531-2026-12-13-vincennes-prix-de-lambersart/partants-pronostics",
-            "sha256": "3694070cb7213700a557c9df28fbbb2dd18ac4e000ccb54c7114e1a2a047351b",
-            "file": "preuves/3694070cb7213700a557c9df28fbbb2dd18ac4e000ccb54c7114e1a2a047351b.gz"
+            "sha256": "3e50ae143ee70e236e542ff8ac250cc13ece05c0b70e8afdce59a96b61f61a4e",
+            "file": "preuves/3e50ae143ee70e236e542ff8ac250cc13ece05c0b70e8afdce59a96b61f61a4e.gz"
           }
-        }
+        },
+        "groups_frozen_at": "2026-12-13T17:10:48.424120+01:00",
+        "final_check_completed_at": "2026-12-13T17:42:30.691452+01:00"
       }
     ],
     "complete": true
