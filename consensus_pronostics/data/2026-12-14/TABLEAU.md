@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C5 — PRIX DE LA PISTE DES LIONS
 
-Collecte : 2026-12-14T08:01:51.266848+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-14T11:45:54.631102+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote 6.1) | 3 OLYMPIC MESSAGE (cote 5.6) | 6 LIBECCIO WIND (cote 8.7) | 4 TEN HORNS (cote 8.0) | 5 DUBALAA (cote 13.0) | 16 AVENTINO (cote 11.0) — Outsider ; 7 KRASKHOV (cote 17.0) — Outsider ; 14 ROSAPENNA (cote 9.9) — Outsider ; 10 TASHANKA (cote 37.0) — Coup de folie ; 2 TESTIFY (cote indisponible) (NP) — Coup de folie ; 5 DUBALAA (cote 13.0) — Coup de folie ; 3 OLYMPIC MESSAGE (cote 5.6) — Coup de folie ; 1 FERRARI FEVER (cote 6.1) — Coup de folie ; 14 ROSAPENNA (cote 9.9) — Coup de folie ; 6 LIBECCIO WIND (cote 8.7) — Coup de folie ; 4 TEN HORNS (cote 8.0) — Coup de folie ; 16 AVENTINO (cote 11.0) — Coup de folie ; 13 VICTORY FOLIE (cote 28.0) — Coup de folie ; 7 KRASKHOV (cote 17.0) — Coup de folie ; 9 AZIMUTS (cote 17.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote 6.1) | 3 OLYMPIC MESSAGE (cote 5.6) | 4 TEN HORNS (cote 8.0) | 6 LIBECCIO WIND (cote 8.7) | 11 REVE DE VALLARSA (cote 17.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 1 FERRARI FEVER (cote 6.1) | 3 OLYMPIC MESSAGE (cote 5.6) | 4 TEN HORNS (cote 8.0) | 6 LIBECCIO WIND (cote 8.7) | 5 DUBALAA (cote 13.0) | 11 REVE DE VALLARSA (cote 17.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 4 TEN HORNS (cote 8.0) | 3 OLYMPIC MESSAGE (cote 5.6) | 1 FERRARI FEVER (cote 6.1) | 5 DUBALAA (cote 13.0) | 6 LIBECCIO WIND (cote 8.7) | 6 LIBECCIO WIND (cote 8.7) — Outsider ; 14 ROSAPENNA (cote 9.9) — Outsider ; 13 VICTORY FOLIE (cote 28.0) — Outsider ; 16 AVENTINO (cote 11.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 OLYMPIC MESSAGE (cote 5.6) | 4 TEN HORNS (cote 8.0) | 6 LIBECCIO WIND (cote 8.7) | 1 FERRARI FEVER (cote 6.1) | 14 ROSAPENNA (cote 9.9) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote 6.7) | 3 OLYMPIC MESSAGE (cote 4.8) | 6 LIBECCIO WIND (cote 8.5) | 4 TEN HORNS (cote 7.8) | 5 DUBALAA (cote 14.0) | 16 AVENTINO (cote 11.0) — Outsider ; 7 KRASKHOV (cote 15.0) — Outsider ; 14 ROSAPENNA (cote 10.0) — Outsider ; 10 TASHANKA (cote 38.0) — Coup de folie ; 2 TESTIFY (cote indisponible) (NP) — Coup de folie ; 5 DUBALAA (cote 14.0) — Coup de folie ; 3 OLYMPIC MESSAGE (cote 4.8) — Coup de folie ; 1 FERRARI FEVER (cote 6.7) — Coup de folie ; 14 ROSAPENNA (cote 10.0) — Coup de folie ; 6 LIBECCIO WIND (cote 8.5) — Coup de folie ; 4 TEN HORNS (cote 7.8) — Coup de folie ; 16 AVENTINO (cote 11.0) — Coup de folie ; 13 VICTORY FOLIE (cote 26.0) — Coup de folie ; 7 KRASKHOV (cote 15.0) — Coup de folie ; 9 AZIMUTS (cote 19.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote 6.7) | 3 OLYMPIC MESSAGE (cote 4.8) | 4 TEN HORNS (cote 7.8) | 6 LIBECCIO WIND (cote 8.5) | 11 REVE DE VALLARSA (cote 20.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 1 FERRARI FEVER (cote 6.7) | 3 OLYMPIC MESSAGE (cote 4.8) | 4 TEN HORNS (cote 7.8) | 6 LIBECCIO WIND (cote 8.5) | 5 DUBALAA (cote 14.0) | 11 REVE DE VALLARSA (cote 20.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 4 TEN HORNS (cote 7.8) | 3 OLYMPIC MESSAGE (cote 4.8) | 1 FERRARI FEVER (cote 6.7) | 5 DUBALAA (cote 14.0) | 6 LIBECCIO WIND (cote 8.5) | 6 LIBECCIO WIND (cote 8.5) — Outsider ; 14 ROSAPENNA (cote 10.0) — Outsider ; 13 VICTORY FOLIE (cote 26.0) — Outsider ; 16 AVENTINO (cote 11.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 OLYMPIC MESSAGE (cote 4.8) | 4 TEN HORNS (cote 7.8) | 6 LIBECCIO WIND (cote 8.5) | 1 FERRARI FEVER (cote 6.7) | 14 ROSAPENNA (cote 10.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,11 +21,11 @@ Collecte : 2026-12-14T08:01:51.266848+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 3 OLYMPIC MESSAGE (cote 5.6) | 5 |
-| 1 FERRARI FEVER (cote 6.1) | 5 |
-| 4 TEN HORNS (cote 8.0) | 5 |
-| 6 LIBECCIO WIND (cote 8.7) | 5 |
-| 5 DUBALAA (cote 13.0) | 3 |
+| 3 OLYMPIC MESSAGE (cote 4.8) | 5 |
+| 1 FERRARI FEVER (cote 6.7) | 5 |
+| 4 TEN HORNS (cote 7.8) | 5 |
+| 6 LIBECCIO WIND (cote 8.5) | 5 |
+| 5 DUBALAA (cote 14.0) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
