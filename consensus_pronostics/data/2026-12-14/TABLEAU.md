@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C5 — PRIX DE LA PISTE DES LIONS
 
-Collecte : 2026-12-13T23:18:26.388413+00:00. Avant départ : True. Sources complètes : 4/8.
+Collecte : 2026-12-14T03:48:35.355842+00:00. Avant départ : True. Sources complètes : 4/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote indisponible) | 3 OLYMPIC MESSAGE (cote indisponible) | 6 LIBECCIO WIND (cote indisponible) | 4 TEN HORNS (cote indisponible) | 5 DUBALAA (cote indisponible) | 16 AVENTINO (cote indisponible) — Outsider ; 7 KRASKHOV (cote indisponible) — Outsider ; 14 ROSAPENNA (cote indisponible) — Outsider ; 10 TASHANKA (cote indisponible) — Coup de folie ; 2 TESTIFY (cote indisponible) (NP) — Coup de folie ; 5 DUBALAA (cote indisponible) — Coup de folie ; 3 OLYMPIC MESSAGE (cote indisponible) — Coup de folie ; 1 FERRARI FEVER (cote indisponible) — Coup de folie ; 14 ROSAPENNA (cote indisponible) — Coup de folie ; 6 LIBECCIO WIND (cote indisponible) — Coup de folie ; 4 TEN HORNS (cote indisponible) — Coup de folie ; 16 AVENTINO (cote indisponible) — Coup de folie ; 13 VICTORY FOLIE (cote indisponible) — Coup de folie ; 7 KRASKHOV (cote indisponible) — Coup de folie ; 9 AZIMUTS (cote indisponible) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote indisponible) | 3 OLYMPIC MESSAGE (cote indisponible) | 4 TEN HORNS (cote indisponible) | 6 LIBECCIO WIND (cote indisponible) | 11 REVE DE VALLARSA (cote indisponible) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 1 FERRARI FEVER (cote indisponible) | 3 OLYMPIC MESSAGE (cote indisponible) | 4 TEN HORNS (cote indisponible) | 6 LIBECCIO WIND (cote indisponible) | 5 DUBALAA (cote indisponible) | 11 REVE DE VALLARSA (cote indisponible) — Coup de folie |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote 23.0) | 3 OLYMPIC MESSAGE (cote 6.3) | 6 LIBECCIO WIND (cote 14.0) | 4 TEN HORNS (cote 6.8) | 5 DUBALAA (cote 18.0) | 16 AVENTINO (cote 9.1) — Outsider ; 7 KRASKHOV (cote indisponible) — Outsider ; 14 ROSAPENNA (cote 6.5) — Outsider ; 10 TASHANKA (cote 8.1) — Coup de folie ; 2 TESTIFY (cote indisponible) (NP) — Coup de folie ; 5 DUBALAA (cote 18.0) — Coup de folie ; 3 OLYMPIC MESSAGE (cote 6.3) — Coup de folie ; 1 FERRARI FEVER (cote 23.0) — Coup de folie ; 14 ROSAPENNA (cote 6.5) — Coup de folie ; 6 LIBECCIO WIND (cote 14.0) — Coup de folie ; 4 TEN HORNS (cote 6.8) — Coup de folie ; 16 AVENTINO (cote 9.1) — Coup de folie ; 13 VICTORY FOLIE (cote 20.0) — Coup de folie ; 7 KRASKHOV (cote indisponible) — Coup de folie ; 9 AZIMUTS (cote 10.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-14/chantilly/426387_prix-de-la-piste-des-lions.html) | 1 FERRARI FEVER (cote 23.0) | 3 OLYMPIC MESSAGE (cote 6.3) | 4 TEN HORNS (cote 6.8) | 6 LIBECCIO WIND (cote 14.0) | 11 REVE DE VALLARSA (cote 11.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 1 FERRARI FEVER (cote 23.0) | 3 OLYMPIC MESSAGE (cote 6.3) | 4 TEN HORNS (cote 6.8) | 6 LIBECCIO WIND (cote 14.0) | 5 DUBALAA (cote 18.0) | 11 REVE DE VALLARSA (cote 11.0) — Coup de folie |
 | Stats-Quinté | — | — | — | — | — | Indisponible |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 OLYMPIC MESSAGE (cote indisponible) | 4 TEN HORNS (cote indisponible) | 6 LIBECCIO WIND (cote indisponible) | 1 FERRARI FEVER (cote indisponible) | 14 ROSAPENNA (cote indisponible) | Non publié |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 OLYMPIC MESSAGE (cote 6.3) | 4 TEN HORNS (cote 6.8) | 6 LIBECCIO WIND (cote 14.0) | 1 FERRARI FEVER (cote 23.0) | 14 ROSAPENNA (cote 6.5) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,18 +21,18 @@ Collecte : 2026-12-13T23:18:26.388413+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 1 FERRARI FEVER (cote indisponible) | 4 |
-| 3 OLYMPIC MESSAGE (cote indisponible) | 4 |
-| 4 TEN HORNS (cote indisponible) | 4 |
-| 6 LIBECCIO WIND (cote indisponible) | 4 |
-| 5 DUBALAA (cote indisponible) | 2 |
+| 1 FERRARI FEVER (cote 23.0) | 4 |
+| 3 OLYMPIC MESSAGE (cote 6.3) | 4 |
+| 4 TEN HORNS (cote 6.8) | 4 |
+| 6 LIBECCIO WIND (cote 14.0) | 4 |
+| 5 DUBALAA (cote 18.0) | 2 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 1 – 3 – 4 – 6 – 5 | INCOMPLET : pas de simulation |
-| Cotes |  | INCOMPLET : pas de simulation |
+| Cotes | 3 – 14 – 4 – 10 – 16 | INCOMPLET : pas de simulation |
 | Bases + outsiders | 1 – 3 – 4 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
@@ -67,7 +67,7 @@ Collecte : 2026-12-13T23:18:26.388413+00:00. Avant départ : True. Sources compl
 - Canalturf: OK 
 - ZEturf via Canalturf: OK 
 - Zone-Turf: OK 
-- Stats-Quinté: INDISPONIBLE date/course non concordante
+- Stats-Quinté: INDISPONIBLE HTTPSConnectionPool(host='stats-quinte.com', port=443): Max retries exceeded with url: /pronostic-quinte-du-jour/ (Caused by NewConnectionError("HTTPSConnection(host='stats-quinte.
 - Turf-Pronostics: OK 
 - Rue des Joueurs: INDISPONIBLE 404 Client Error: Not Found for url: https://www.ruedesjoueurs.com/pronostic-quinte.html
 - Fréquence Turf: INDISPONIBLE 404 Client Error: Not Found for url: https://frequence-turf.fr/pronostic-quinte-pmu-lundi-14-decembre-2026/
