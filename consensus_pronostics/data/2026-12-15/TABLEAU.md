@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C3 — PRIX AUGUSTE DE CASTELBAJACQ
 
-Collecte : 2026-12-15T07:00:47.566973+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-15T08:01:00.873011+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html) | 8 KUARTZ (cote 4.9) | 9 BELARIA (cote 8.3) | 4 FUNWAY (cote 10.0) | 2 KIDNAPPEUR (cote 21.0) | 15 KING S BOUM (cote 9.2) | 16 HAPPY PEOPLE (cote 37.0) — Outsider ; 3 KOKOCHAGA (cote 15.0) — Outsider ; 2 KIDNAPPEUR (cote 21.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html) | 1 ALWAYS LOVE YOU (cote 9.0) | 8 KUARTZ (cote 4.9) | 4 FUNWAY (cote 10.0) | 3 KOKOCHAGA (cote 15.0) | 9 BELARIA (cote 8.3) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 2 KIDNAPPEUR (cote 21.0) | 1 ALWAYS LOVE YOU (cote 9.0) | 9 BELARIA (cote 8.3) | 3 KOKOCHAGA (cote 15.0) | 14 HEDENN BIHOUE (cote 19.0) | 15 KING S BOUM (cote 9.2) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 9 BELARIA (cote 8.3) | 8 KUARTZ (cote 4.9) | 1 ALWAYS LOVE YOU (cote 9.0) | 3 KOKOCHAGA (cote 15.0) | 6 JUVAL (cote 16.0) | 6 JUVAL (cote 16.0) — Outsider ; 11 I AM A DOCTOR (cote 19.0) — Outsider ; 4 FUNWAY (cote 10.0) — Outsider ; 13 LEWIS DU SEUIL (cote 17.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 8 KUARTZ (cote 4.9) | 4 FUNWAY (cote 10.0) | 15 KING S BOUM (cote 9.2) | 1 ALWAYS LOVE YOU (cote 9.0) | 14 HEDENN BIHOUE (cote 19.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html) | 8 KUARTZ (cote 4.4) | 9 BELARIA (cote 6.4) | 4 FUNWAY (cote 12.0) | 2 KIDNAPPEUR (cote 18.0) | 15 KING S BOUM (cote 9.6) | 16 HAPPY PEOPLE (cote 37.0) — Outsider ; 3 KOKOCHAGA (cote 17.0) — Outsider ; 2 KIDNAPPEUR (cote 18.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html) | 1 ALWAYS LOVE YOU (cote 9.4) | 8 KUARTZ (cote 4.4) | 4 FUNWAY (cote 12.0) | 3 KOKOCHAGA (cote 17.0) | 9 BELARIA (cote 6.4) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 2 KIDNAPPEUR (cote 18.0) | 1 ALWAYS LOVE YOU (cote 9.4) | 9 BELARIA (cote 6.4) | 3 KOKOCHAGA (cote 17.0) | 14 HEDENN BIHOUE (cote 20.0) | 15 KING S BOUM (cote 9.6) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 9 BELARIA (cote 6.4) | 8 KUARTZ (cote 4.4) | 1 ALWAYS LOVE YOU (cote 9.4) | 3 KOKOCHAGA (cote 17.0) | 6 JUVAL (cote 16.0) | 6 JUVAL (cote 16.0) — Outsider ; 11 I AM A DOCTOR (cote 22.0) — Outsider ; 4 FUNWAY (cote 12.0) — Outsider ; 13 LEWIS DU SEUIL (cote 18.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 8 KUARTZ (cote 4.4) | 4 FUNWAY (cote 12.0) | 15 KING S BOUM (cote 9.6) | 1 ALWAYS LOVE YOU (cote 9.4) | 14 HEDENN BIHOUE (cote 20.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,11 +21,11 @@ Collecte : 2026-12-15T07:00:47.566973+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 8 KUARTZ (cote 4.9) | 4 |
-| 1 ALWAYS LOVE YOU (cote 9.0) | 4 |
-| 9 BELARIA (cote 8.3) | 4 |
-| 4 FUNWAY (cote 10.0) | 3 |
-| 3 KOKOCHAGA (cote 15.0) | 3 |
+| 8 KUARTZ (cote 4.4) | 4 |
+| 1 ALWAYS LOVE YOU (cote 9.4) | 4 |
+| 9 BELARIA (cote 6.4) | 4 |
+| 4 FUNWAY (cote 12.0) | 3 |
+| 3 KOKOCHAGA (cote 17.0) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
