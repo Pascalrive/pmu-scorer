@@ -56,7 +56,7 @@
           "number": 10,
           "name": "MERLE",
           "stake_cents": 10000,
-          "status": "EN_ATTENTE",
+          "status": "PERDU",
           "reserved_at": "2026-12-15T16:03:36.524323+01:00",
           "source_captured_at": "2026-12-15T16:02:51.568377+01:00",
           "sites": [
@@ -80,7 +80,21 @@
               "message_id": 8670,
               "date": 1797347017
             }
-          ]
+          ],
+          "return_cents": 0,
+          "profit_cents": -10000,
+          "rank": 8,
+          "settled_at": "2026-12-15T17:16:57.597434+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7",
+            "file": "preuves/62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+            "sha256": "1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91",
+            "file": "preuves/1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91.gz"
+          }
         }
       ],
       "budget_cents": 120000,
@@ -3461,8 +3475,39 @@
           }
         }
       ],
-      "settlement_error": "JSONDecodeError",
-      "no_bet_reason": "Accord observé dans un aperçu ; contrôle final avant départ non enregistré ; course manquée ou contrôle indisponible"
+      "no_bet_reason": "Accord observé dans un aperçu ; contrôle final avant départ non enregistré ; course manquée ou contrôle indisponible",
+      "official_arrival": [
+        {
+          "number": 2,
+          "name": "NOMADE",
+          "rank": 1
+        },
+        {
+          "number": 4,
+          "name": "HOKUSAI VALLIS",
+          "rank": 2
+        },
+        {
+          "number": 7,
+          "name": "NUPSALA NOLIMIT",
+          "rank": 3
+        },
+        {
+          "number": 6,
+          "name": "RAFFLES LIAISON",
+          "rank": 4
+        },
+        {
+          "number": 15,
+          "name": "BUBBLE STOCK",
+          "rank": 5
+        }
+      ],
+      "arrival_evidence": {
+        "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
+        "sha256": "d69db98c636088551bbef2b232adfc37848d0cfab662032555887e61866e5146",
+        "file": "preuves/d69db98c636088551bbef2b232adfc37848d0cfab662032555887e61866e5146.gz"
+      }
     },
     {
       "date": "2026-12-15",
@@ -3503,7 +3548,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 5,
+          "settled_at": "2026-12-15T17:16:57.597068+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7",
+            "file": "preuves/62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+            "sha256": "1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91",
+            "file": "preuves/1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91.gz"
+          }
         },
         "canalturf": {
           "site": "canalturf",
@@ -3536,7 +3595,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 8,
+          "settled_at": "2026-12-15T17:16:57.597269+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7",
+            "file": "preuves/62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+            "sha256": "1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91",
+            "file": "preuves/1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91.gz"
+          }
         },
         "zeturf": {
           "site": "zeturf",
@@ -3569,7 +3642,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 8,
+          "settled_at": "2026-12-15T17:16:57.597333+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7",
+            "file": "preuves/62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+            "sha256": "1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91",
+            "file": "preuves/1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91.gz"
+          }
         },
         "geny": {
           "site": "geny",
@@ -3602,7 +3689,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 8,
+          "settled_at": "2026-12-15T17:16:57.597385+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7",
+            "file": "preuves/62bbd432782c2b3e70f389036602b6fcaee92963a6fbba938268370b749901c7.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+            "sha256": "1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91",
+            "file": "preuves/1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91.gz"
+          }
         }
       },
       "groups": {
@@ -4317,7 +4418,39 @@
         }
       },
       "groups_frozen_at": "2026-12-15T16:03:12.160603+01:00",
-      "final_check_completed_at": "2026-12-15T16:03:12.160652+01:00"
+      "final_check_completed_at": "2026-12-15T16:03:12.160652+01:00",
+      "official_arrival": [
+        {
+          "number": 11,
+          "name": "ESPRONCEDA",
+          "rank": 1
+        },
+        {
+          "number": 2,
+          "name": "NEW RUN",
+          "rank": 2
+        },
+        {
+          "number": 12,
+          "name": "MOONZIKNUIT",
+          "rank": 3
+        },
+        {
+          "number": 1,
+          "name": "NALON RIVER",
+          "rank": 4
+        },
+        {
+          "number": 7,
+          "name": "LIGHTNING GIRL",
+          "rank": 5
+        }
+      ],
+      "arrival_evidence": {
+        "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+        "sha256": "1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91",
+        "file": "preuves/1d99419ff49708ab01aaa1e9dc229460a038e38af33ceacb5c07b3000bda1d91.gz"
+      }
     },
     {
       "date": "2026-12-15",
@@ -4358,7 +4491,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 2,
+          "settled_at": "2026-12-15T17:16:58.116284+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6",
+            "file": "preuves/0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+            "sha256": "be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1",
+            "file": "preuves/be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1.gz"
+          }
         },
         "canalturf": {
           "site": "canalturf",
@@ -4391,7 +4538,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 10,
+          "settled_at": "2026-12-15T17:16:58.116487+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6",
+            "file": "preuves/0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+            "sha256": "be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1",
+            "file": "preuves/be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1.gz"
+          }
         },
         "zeturf": {
           "site": "zeturf",
@@ -4424,7 +4585,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 2,
+          "settled_at": "2026-12-15T17:16:58.116555+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6",
+            "file": "preuves/0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+            "sha256": "be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1",
+            "file": "preuves/be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1.gz"
+          }
         },
         "geny": {
           "site": "geny",
@@ -4457,7 +4632,21 @@
           },
           "stake_cents": 0,
           "playable": true,
-          "status": "EN_ATTENTE"
+          "status": "PERDU",
+          "return_cents": 0,
+          "profit_cents": 0,
+          "rank": 5,
+          "settled_at": "2026-12-15T17:16:58.116619+01:00",
+          "result_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/rapports-definitifs?specialisation=INTERNET",
+            "sha256": "0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6",
+            "file": "preuves/0610dd4279b74e79a107930bf9c4b9b43cd9dfd9554d052394997bd17d14f3d6.gz"
+          },
+          "result_participants_evidence": {
+            "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+            "sha256": "be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1",
+            "file": "preuves/be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1.gz"
+          }
         }
       },
       "groups": {
@@ -5100,360 +5289,47 @@
         }
       },
       "groups_frozen_at": "2026-12-15T16:03:32.550889+01:00",
-      "final_check_completed_at": "2026-12-15T16:03:32.550956+01:00"
+      "final_check_completed_at": "2026-12-15T16:03:32.550956+01:00",
+      "official_arrival": [
+        {
+          "number": 7,
+          "name": "PABLO",
+          "rank": 1
+        },
+        {
+          "number": 3,
+          "name": "ALERIC",
+          "rank": 2
+        },
+        {
+          "number": 5,
+          "name": "DROP",
+          "rank": 3
+        },
+        {
+          "number": 4,
+          "name": "KESIUS DU GRANIT",
+          "rank": 4
+        },
+        {
+          "number": 13,
+          "name": "BARON ZANZI",
+          "rank": 5
+        }
+      ],
+      "arrival_evidence": {
+        "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+        "sha256": "be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1",
+        "file": "preuves/be5a43ee55728620c353b29a8f2063df3a5e70ee423ba5d693617f73419779f1.gz"
+      },
+      "no_bet_reason": "Accord inférieur à 3/4 ou sources incomplètes"
     }
   ],
   "notifications": [],
   "morning_preview": {
     "version": 7,
-    "captured_at": "2026-12-15T16:03:37.927550+01:00",
-    "races": [
-      {
-        "date": "2026-12-15",
-        "id": "R1C7",
-        "c": 7,
-        "title": "PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
-        "departure": "2026-12-15T16:22:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 7,
-            "name": "LIGHTNING GIRL",
-            "source_url": "https://turfin.fr/course/2026-12-15/r1c7-pau-prix-du-musee-des-beaux-arts-de-pau",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Du Musee Des Beaux-Arts De Pau",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-15/r1c7-pau-prix-du-musee-des-beaux-arts-de-pau",
-              "sha256": "a44bb1ef138c771b6d37ac857e418c27af014337a207675b8c3383255b952c97",
-              "file": "preuves/a44bb1ef138c771b6d37ac857e418c27af014337a207675b8c3383255b952c97.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a",
-              "file": "preuves/a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.445503+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.3,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.46,
-              "dateRapport": 1797346993000,
-              "favoris": false,
-              "numPmu1": 7,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 10,
-            "name": "MERLE",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-              "sha256": "d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7",
-              "file": "preuves/d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a",
-              "file": "preuves/a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.490000+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.0,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.23,
-              "dateRapport": 1797346993000,
-              "favoris": false,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 10,
-            "name": "MERLE",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-              "sha256": "d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7",
-              "file": "preuves/d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a",
-              "file": "preuves/a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.532683+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.0,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.23,
-              "dateRapport": 1797346993000,
-              "favoris": false,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 10,
-            "name": "MERLE",
-            "source_url": "https://www.geny.com/course/1704765-2026-12-15-pau-prix-du-musee-des-beaux-arts-de-pau/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix du Musée des Beaux-Arts de Pau",
-            "evidence": {
-              "url": "https://www.geny.com/course/1704765-2026-12-15-pau-prix-du-musee-des-beaux-arts-de-pau/partants-pronostics",
-              "sha256": "0f113f64dc9ff0a8419db105008881fa30b406c77f00bcf855c9908dd8313223",
-              "file": "preuves/0f113f64dc9ff0a8419db105008881fa30b406c77f00bcf855c9908dd8313223.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a",
-              "file": "preuves/a6a17acb916faff56343910e574cc472116a2229a1cce6bdc5cde0799579803a.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.615110+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.0,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -1.23,
-              "dateRapport": 1797346993000,
-              "favoris": false,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "final_check_started_at": "2026-12-15T16:02:46.489488+01:00",
-        "schedule_changes": [
-          {
-            "old": "2026-12-15T16:15:00+01:00",
-            "new": "2026-12-15T16:22:00+01:00",
-            "checked_at": "2026-12-15T16:02:46.489488+01:00"
-          }
-        ],
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-15/r1c7-pau-prix-du-musee-des-beaux-arts-de-pau",
-            "sha256": "a44bb1ef138c771b6d37ac857e418c27af014337a207675b8c3383255b952c97",
-            "file": "preuves/a44bb1ef138c771b6d37ac857e418c27af014337a207675b8c3383255b952c97.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-            "sha256": "d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7",
-            "file": "preuves/d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-            "sha256": "d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7",
-            "file": "preuves/d957dbb90f8ac90c1734ae6d41e5c70f941625a53c93adf42adb048f798e6bb7.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1704765-2026-12-15-pau-prix-du-musee-des-beaux-arts-de-pau/partants-pronostics",
-            "sha256": "0f113f64dc9ff0a8419db105008881fa30b406c77f00bcf855c9908dd8313223",
-            "file": "preuves/0f113f64dc9ff0a8419db105008881fa30b406c77f00bcf855c9908dd8313223.gz"
-          }
-        },
-        "groups_frozen_at": "2026-12-15T16:03:12.160603+01:00",
-        "final_check_completed_at": "2026-12-15T16:03:12.160652+01:00"
-      },
-      {
-        "date": "2026-12-15",
-        "id": "R1C8",
-        "c": 8,
-        "title": "PRIX ABEL RAMON DIAGO",
-        "departure": "2026-12-15T16:50:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 3,
-            "name": "ALERIC",
-            "source_url": "https://turfin.fr/course/2026-12-15/r1c8-pau-prix-abel-ramon-diago",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Abel Ramon Diago",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-15/r1c8-pau-prix-abel-ramon-diago",
-              "sha256": "9c5d745596990670ae2cc03c643f6c8a425be96b05926b092cd1aa9a8f11bc0a",
-              "file": "preuves/9c5d745596990670ae2cc03c643f6c8a425be96b05926b092cd1aa9a8f11bc0a.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f",
-              "file": "preuves/5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.747292+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797346816000,
-              "favoris": true,
-              "numPmu1": 3,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 10,
-            "name": "OAK CREEK",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX ABEL RAMON DIAGO",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-              "sha256": "1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1",
-              "file": "preuves/1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f",
-              "file": "preuves/5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.793924+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 10.0,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -0.97,
-              "dateRapport": 1797346816000,
-              "favoris": false,
-              "numPmu1": 10,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 3,
-            "name": "ALERIC",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX ABEL RAMON DIAGO",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-              "sha256": "1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1",
-              "file": "preuves/1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f",
-              "file": "preuves/5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.840751+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.5,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797346816000,
-              "favoris": true,
-              "numPmu1": 3,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 13,
-            "name": "BARON ZANZI",
-            "source_url": "https://www.geny.com/course/1704766-2026-12-15-pau-prix-abel-ramon-diago/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Abel Ramon Diago",
-            "evidence": {
-              "url": "https://www.geny.com/course/1704766-2026-12-15-pau-prix-abel-ramon-diago/partants-pronostics",
-              "sha256": "ee1da82ca8913f48f79d024c2854a4bc0991debf0f8d842abbbca08d9c66ffd2",
-              "file": "preuves/ee1da82ca8913f48f79d024c2854a4bc0991debf0f8d842abbbca08d9c66ffd2.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f",
-              "file": "preuves/5501a4fb19ddea64dc3df472a88d51a37be637c0dab50257f06622703726ae6f.gz"
-            },
-            "captured_at": "2026-12-15T16:03:37.927383+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 24.0,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -0.4,
-              "dateRapport": 1797346816000,
-              "favoris": false,
-              "numPmu1": 13,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "final_check_started_at": "2026-12-15T16:03:12.935922+01:00",
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-15/r1c8-pau-prix-abel-ramon-diago",
-            "sha256": "9c5d745596990670ae2cc03c643f6c8a425be96b05926b092cd1aa9a8f11bc0a",
-            "file": "preuves/9c5d745596990670ae2cc03c643f6c8a425be96b05926b092cd1aa9a8f11bc0a.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-            "sha256": "1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1",
-            "file": "preuves/1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-            "sha256": "1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1",
-            "file": "preuves/1de84ad681996af3539b3b56194e09d6e307908124bfd0bc8d4a0bd9fdd304f1.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1704766-2026-12-15-pau-prix-abel-ramon-diago/partants-pronostics",
-            "sha256": "ee1da82ca8913f48f79d024c2854a4bc0991debf0f8d842abbbca08d9c66ffd2",
-            "file": "preuves/ee1da82ca8913f48f79d024c2854a4bc0991debf0f8d842abbbca08d9c66ffd2.gz"
-          }
-        },
-        "groups_frozen_at": "2026-12-15T16:03:32.550889+01:00",
-        "final_check_completed_at": "2026-12-15T16:03:32.550956+01:00"
-      }
-    ],
-    "complete": true
+    "captured_at": "2026-12-15T17:16:58.595174+01:00",
+    "races": [],
+    "complete": false
   }
 }
