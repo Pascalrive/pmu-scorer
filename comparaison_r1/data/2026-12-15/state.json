@@ -454,7 +454,9 @@
           "file": "preuves/25b6a532460de11f1b714d717ae8849d2e23dcc5847bfc1fd4414d883a4e29ec.gz"
         }
       },
-      "final_check_completed_at": "2026-12-15T12:32:43.178441+01:00"
+      "final_check_completed_at": "2026-12-15T12:32:43.178441+01:00",
+      "settlement_error": "JSONDecodeError",
+      "no_bet_reason": "Accord inférieur à 3/4 ou sources incomplètes"
     },
     {
       "date": "2026-12-15",
@@ -950,9 +952,172 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-15T12:35:51.627984+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 5,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 5,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+zeturf": {
+              "number": 5,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 2,
+              "name": "LISETTE D'ESTRUVAL",
+              "source_url": "https://turfin.fr/course/2026-12-15/r1c2-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Cagnotteautisme.com (Prix Mortimer De Lassence)",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-15/r1c2-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence",
+                "sha256": "71d8ec693500e5394257155509b94124c4049beef044e285a70814599e1a7dc6",
+                "file": "preuves/71d8ec693500e5394257155509b94124c4049beef044e285a70814599e1a7dc6.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
+                "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+                "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
+              },
+              "captured_at": "2026-12-15T12:35:29.122724+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 6.5,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -5.79,
+                "dateRapport": 1797334242000,
+                "favoris": false,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 5,
+              "name": "HIP HOP CONTI",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX CAGNOTTEAUTISME.COM (PRIX MORTIMER DE LASSENCE)",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
+                "sha256": "fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac",
+                "file": "preuves/fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
+                "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+                "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
+              },
+              "captured_at": "2026-12-15T12:35:31.034495+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.0,
+                "dateRapport": 1797334242000,
+                "favoris": true,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 5,
+              "name": "HIP HOP CONTI",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX CAGNOTTEAUTISME.COM (PRIX MORTIMER DE LASSENCE)",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
+                "sha256": "fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac",
+                "file": "preuves/fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
+                "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+                "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
+              },
+              "captured_at": "2026-12-15T12:35:31.073520+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.0,
+                "dateRapport": 1797334242000,
+                "favoris": true,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 5,
+              "name": "HIP HOP CONTI",
+              "source_url": "https://www.geny.com/course/1704760-2026-12-15-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix cagnotteautisme.com (Prix Mortimer de Lassence)",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704760-2026-12-15-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence/partants-pronostics",
+                "sha256": "ce1ccb8655f113107be088816431348488577dc3d3e65d0ccf5a72e63f91e659",
+                "file": "preuves/ce1ccb8655f113107be088816431348488577dc3d3e65d0ccf5a72e63f91e659.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
+                "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+                "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
+              },
+              "captured_at": "2026-12-15T12:35:51.627925+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 2.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.0,
+                "dateRapport": 1797334242000,
+                "favoris": true,
+                "numPmu1": 5,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ],
-      "final_check_started_at": "2026-12-15T12:30:18.177665+01:00",
+      "final_check_started_at": "2026-12-15T12:35:26.431561+01:00",
       "source_checks": {
         "turfin": {
           "url": "https://turfin.fr/course/2026-12-15/r1c2-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence",
@@ -976,7 +1141,7 @@
         }
       },
       "groups_frozen_at": "2026-12-15T12:10:11.465388+01:00",
-      "final_check_completed_at": "2026-12-15T12:30:18.458703+01:00"
+      "final_check_completed_at": "2026-12-15T12:35:26.832435+01:00"
     },
     {
       "date": "2026-12-15",
@@ -1288,6 +1453,159 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 2.12,
                 "dateRapport": 1797329706000,
+                "favoris": true,
+                "numPmu1": 8,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-15T12:36:12.115171+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 8,
+              "sites": [
+                "canalturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny": {
+              "number": 8,
+              "sites": [
+                "canalturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 9,
+              "name": "BELARIA",
+              "source_url": "https://turfin.fr/course/2026-12-15/r1c3-pau-prix-auguste-de-castelbajacq",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Auguste De Castelbajacq",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-15/r1c3-pau-prix-auguste-de-castelbajacq",
+                "sha256": "6f630ecf47133e563c561ad457608534bd8ce1fb7524f6798c0d732dd321201d",
+                "file": "preuves/6f630ecf47133e563c561ad457608534bd8ce1fb7524f6798c0d732dd321201d.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
+                "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+                "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
+              },
+              "captured_at": "2026-12-15T12:35:52.958359+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 7.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334206000,
+                "favoris": false,
+                "numPmu1": 9,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 8,
+              "name": "KUARTZ",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du Quinté PRIX AUGUSTE DE CASTELBAJACQ",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
+                "sha256": "51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b",
+                "file": "preuves/51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
+                "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+                "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
+              },
+              "captured_at": "2026-12-15T12:35:53.751680+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334206000,
+                "favoris": true,
+                "numPmu1": 8,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 1,
+              "name": "ALWAYS LOVE YOU",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du Quinté PRIX AUGUSTE DE CASTELBAJACQ",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
+                "sha256": "51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b",
+                "file": "preuves/51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
+                "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+                "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
+              },
+              "captured_at": "2026-12-15T12:35:53.796467+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 8.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334206000,
+                "favoris": false,
+                "numPmu1": 1,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 8,
+              "name": "KUARTZ",
+              "source_url": "https://www.geny.com/course/1704761-2026-12-15-pau-prix-auguste-de-castelbajacq/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Auguste de Castelbajacq",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704761-2026-12-15-pau-prix-auguste-de-castelbajacq/partants-pronostics",
+                "sha256": "e6b481f4f8ee1debebceefb9a611a3e99b278a0d9075c197750300e66c75f595",
+                "file": "preuves/e6b481f4f8ee1debebceefb9a611a3e99b278a0d9075c197750300e66c75f595.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
+                "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+                "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
+              },
+              "captured_at": "2026-12-15T12:36:12.115102+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334206000,
                 "favoris": true,
                 "numPmu1": 8,
                 "grossePrise": false
@@ -1639,6 +1957,172 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-15T12:36:31.710264+01:00",
+          "groups": {
+            "accord_4_sur_4": {
+              "number": 2,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 2,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+turfin+zeturf": {
+              "number": 2,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 2,
+              "name": "MELCHIOR D ATHON",
+              "source_url": "https://turfin.fr/course/2026-12-15/r1c4-pau-prix-de-san-sebastian-donostia",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De San Sebastian - Donostia",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-15/r1c4-pau-prix-de-san-sebastian-donostia",
+                "sha256": "39e1eb662ad75d17b1dad380b8d39f4e854bb75e62481180fd3fb1342f63d1de",
+                "file": "preuves/39e1eb662ad75d17b1dad380b8d39f4e854bb75e62481180fd3fb1342f63d1de.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
+                "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+                "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
+              },
+              "captured_at": "2026-12-15T12:36:13.893054+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.8,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334254000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 2,
+              "name": "MELCHIOR D ATHON",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE SAN SEBASTIAN - DONOSTIA",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
+                "sha256": "4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834",
+                "file": "preuves/4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
+                "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+                "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
+              },
+              "captured_at": "2026-12-15T12:36:14.595972+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.8,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334254000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 2,
+              "name": "MELCHIOR D ATHON",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE SAN SEBASTIAN - DONOSTIA",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
+                "sha256": "4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834",
+                "file": "preuves/4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
+                "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+                "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
+              },
+              "captured_at": "2026-12-15T12:36:14.636935+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.8,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334254000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 2,
+              "name": "MELCHIOR D ATHON",
+              "source_url": "https://www.geny.com/course/1704762-2026-12-15-pau-prix-de-san-sebastian-donostia/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de San Sebastian - Donostia",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704762-2026-12-15-pau-prix-de-san-sebastian-donostia/partants-pronostics",
+                "sha256": "479ad9e0e840650533f2475d6198543c12f8abd37448e22a3e57e80b7fd0845f",
+                "file": "preuves/479ad9e0e840650533f2475d6198543c12f8abd37448e22a3e57e80b7fd0845f.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
+                "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+                "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
+              },
+              "captured_at": "2026-12-15T12:36:31.710190+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 1.8,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334254000,
+                "favoris": true,
+                "numPmu1": 2,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -1952,6 +2436,159 @@
                 "typeRapport": "DIRECT",
                 "nombreIndicateurTendance": 4.87,
                 "dateRapport": 1797329716000,
+                "favoris": true,
+                "numPmu1": 4,
+                "grossePrise": false
+              }
+            }
+          }
+        },
+        {
+          "at": "2026-12-15T12:36:51.421612+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 4,
+              "sites": [
+                "canalturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny": {
+              "number": 4,
+              "sites": [
+                "canalturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 11,
+              "name": "OLIIMP IICK",
+              "source_url": "https://turfin.fr/course/2026-12-15/r1c5-pau-prix-de-l-association-des-proprietaires-du-sud-ouest",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix De L'association Des Proprietaires Du Sud-Ouest",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-15/r1c5-pau-prix-de-l-association-des-proprietaires-du-sud-ouest",
+                "sha256": "d9d7d51a837d88446f3e2555e2b804b48b074949a8ade0f74b31ee594ad0c659",
+                "file": "preuves/d9d7d51a837d88446f3e2555e2b804b48b074949a8ade0f74b31ee594ad0c659.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
+                "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+                "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
+              },
+              "captured_at": "2026-12-15T12:36:33.332972+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 10.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -12.9,
+                "dateRapport": 1797334216000,
+                "favoris": false,
+                "numPmu1": 11,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 4,
+              "name": "WOLF",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE L'ASSOCIATION DES PROPRIETAIRES DU SUD-OUEST",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
+                "sha256": "c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651",
+                "file": "preuves/c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
+                "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+                "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
+              },
+              "captured_at": "2026-12-15T12:36:34.081608+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 4.54,
+                "dateRapport": 1797334216000,
+                "favoris": true,
+                "numPmu1": 4,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 7,
+              "name": "MYRINA DE BORN",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DE L'ASSOCIATION DES PROPRIETAIRES DU SUD-OUEST",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
+                "sha256": "c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651",
+                "file": "preuves/c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
+                "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+                "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
+              },
+              "captured_at": "2026-12-15T12:36:34.124093+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 9.3,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -9.7,
+                "dateRapport": 1797334216000,
+                "favoris": false,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 4,
+              "name": "WOLF",
+              "source_url": "https://www.geny.com/course/1704763-2026-12-15-pau-prix-de-l-association-des-proprietaires-du-sud-ouest/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix de l'Association des Propriétaires du Sud-Ouest",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704763-2026-12-15-pau-prix-de-l-association-des-proprietaires-du-sud-ouest/partants-pronostics",
+                "sha256": "50a2511e50f8a0393f90c1d519c7bd60994fdfa91a735241ba0d6c625b886292",
+                "file": "preuves/50a2511e50f8a0393f90c1d519c7bd60994fdfa91a735241ba0d6c625b886292.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
+                "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+                "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
+              },
+              "captured_at": "2026-12-15T12:36:51.421532+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.6,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 4.54,
+                "dateRapport": 1797334216000,
                 "favoris": true,
                 "numPmu1": 4,
                 "grossePrise": false
@@ -2303,6 +2940,172 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-15T12:37:11.639812+01:00",
+          "groups": {
+            "accord_4_sur_4": {
+              "number": 7,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 7,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+turfin+zeturf": {
+              "number": 7,
+              "sites": [
+                "turfin",
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 7,
+              "name": "NUPSALA NOLIMIT",
+              "source_url": "https://turfin.fr/course/2026-12-15/r1c6-pau-prix-emile-lalanne",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Emile Lalanne",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-15/r1c6-pau-prix-emile-lalanne",
+                "sha256": "7774a0cdd13b15b548401ebb1bb08655f8de0ef828d5dbe63cf0b8ee3e0796a3",
+                "file": "preuves/7774a0cdd13b15b548401ebb1bb08655f8de0ef828d5dbe63cf0b8ee3e0796a3.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
+                "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+                "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
+              },
+              "captured_at": "2026-12-15T12:36:52.820549+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -2.43,
+                "dateRapport": 1797334228000,
+                "favoris": true,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 7,
+              "name": "NUPSALA NOLIMIT",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX EMILE LALANNE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
+                "sha256": "bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564",
+                "file": "preuves/bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
+                "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+                "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
+              },
+              "captured_at": "2026-12-15T12:36:53.513612+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -2.43,
+                "dateRapport": 1797334228000,
+                "favoris": true,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 7,
+              "name": "NUPSALA NOLIMIT",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX EMILE LALANNE",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
+                "sha256": "bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564",
+                "file": "preuves/bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
+                "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+                "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
+              },
+              "captured_at": "2026-12-15T12:36:53.593235+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -2.43,
+                "dateRapport": 1797334228000,
+                "favoris": true,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 7,
+              "name": "NUPSALA NOLIMIT",
+              "source_url": "https://www.geny.com/course/1704764-2026-12-15-pau-prix-emile-lalanne/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Emile Lalanne",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704764-2026-12-15-pau-prix-emile-lalanne/partants-pronostics",
+                "sha256": "c4110a853cf0bf13edb3cb077abf59abbebc09dff029ec3dbb9aa9ff056e3eb9",
+                "file": "preuves/c4110a853cf0bf13edb3cb077abf59abbebc09dff029ec3dbb9aa9ff056e3eb9.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
+                "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+                "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
+              },
+              "captured_at": "2026-12-15T12:37:11.639718+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 4.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -2.43,
+                "dateRapport": 1797334228000,
+                "favoris": true,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -2642,6 +3445,169 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-15T12:37:31.502559+01:00",
+          "groups": {
+            "accord_3_sur_4": {
+              "number": 10,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "majorite_3_ou_4": {
+              "number": 10,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            },
+            "groupe_canalturf+geny+zeturf": {
+              "number": 10,
+              "sites": [
+                "canalturf",
+                "zeturf",
+                "geny"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 7,
+              "name": "LIGHTNING GIRL",
+              "source_url": "https://turfin.fr/course/2026-12-15/r1c7-pau-prix-du-musee-des-beaux-arts-de-pau",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Du Musee Des Beaux-Arts De Pau",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-15/r1c7-pau-prix-du-musee-des-beaux-arts-de-pau",
+                "sha256": "25ef5b8522eea5c542468736d41332115373856886a73de01f2a6391f34e1f0c",
+                "file": "preuves/25ef5b8522eea5c542468736d41332115373856886a73de01f2a6391f34e1f0c.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+                "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+                "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
+              },
+              "captured_at": "2026-12-15T12:37:13.135121+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 12.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 5.98,
+                "dateRapport": 1797334222000,
+                "favoris": false,
+                "numPmu1": 7,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 10,
+              "name": "MERLE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
+                "sha256": "8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834",
+                "file": "preuves/8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+                "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+                "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
+              },
+              "captured_at": "2026-12-15T12:37:13.824253+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 7.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.33,
+                "dateRapport": 1797334222000,
+                "favoris": false,
+                "numPmu1": 10,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 10,
+              "name": "MERLE",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
+                "sha256": "8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834",
+                "file": "preuves/8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+                "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+                "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
+              },
+              "captured_at": "2026-12-15T12:37:13.864732+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 7.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.33,
+                "dateRapport": 1797334222000,
+                "favoris": false,
+                "numPmu1": 10,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 10,
+              "name": "MERLE",
+              "source_url": "https://www.geny.com/course/1704765-2026-12-15-pau-prix-du-musee-des-beaux-arts-de-pau/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix du Musée des Beaux-Arts de Pau",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704765-2026-12-15-pau-prix-du-musee-des-beaux-arts-de-pau/partants-pronostics",
+                "sha256": "184387c36509bd5c34fc35026a4f16b2fe3b2e54136af7b4aba575b3681747d7",
+                "file": "preuves/184387c36509bd5c34fc35026a4f16b2fe3b2e54136af7b4aba575b3681747d7.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
+                "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+                "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
+              },
+              "captured_at": "2026-12-15T12:37:31.502495+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 7.7,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -8.33,
+                "dateRapport": 1797334222000,
+                "favoris": false,
+                "numPmu1": 10,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     },
@@ -2946,6 +3912,159 @@
               }
             }
           }
+        },
+        {
+          "at": "2026-12-15T12:37:51.660927+01:00",
+          "groups": {
+            "accord_2_sur_4": {
+              "number": 3,
+              "sites": [
+                "turfin",
+                "zeturf"
+              ]
+            },
+            "groupe_turfin+zeturf": {
+              "number": 3,
+              "sites": [
+                "turfin",
+                "zeturf"
+              ]
+            }
+          },
+          "tips": {
+            "turfin": {
+              "site": "turfin",
+              "number": 3,
+              "name": "ALERIC",
+              "source_url": "https://turfin.fr/course/2026-12-15/r1c8-pau-prix-abel-ramon-diago",
+              "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Abel Ramon Diago",
+              "evidence": {
+                "url": "https://turfin.fr/course/2026-12-15/r1c8-pau-prix-abel-ramon-diago",
+                "sha256": "b570e20f935fa0b19693c7ae80dfdb15042214ac51766766b4f30bc643b9c814",
+                "file": "preuves/b570e20f935fa0b19693c7ae80dfdb15042214ac51766766b4f30bc643b9c814.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+                "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+                "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
+              },
+              "captured_at": "2026-12-15T12:37:33.292886+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334216000,
+                "favoris": true,
+                "numPmu1": 3,
+                "grossePrise": false
+              }
+            },
+            "canalturf": {
+              "site": "canalturf",
+              "number": 10,
+              "name": "OAK CREEK",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
+              "definition": "Premier cheval de la sélection Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX ABEL RAMON DIAGO",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
+                "sha256": "b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620",
+                "file": "preuves/b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+                "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+                "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
+              },
+              "captured_at": "2026-12-15T12:37:33.980975+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 11.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": -1.76,
+                "dateRapport": 1797334216000,
+                "favoris": false,
+                "numPmu1": 10,
+                "grossePrise": false
+              }
+            },
+            "zeturf": {
+              "site": "zeturf",
+              "number": 3,
+              "name": "ALERIC",
+              "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
+              "definition": "Sélection ZEturf publiée sur Canalturf",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Le pronostic du PRIX ABEL RAMON DIAGO",
+              "evidence": {
+                "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
+                "sha256": "b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620",
+                "file": "preuves/b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+                "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+                "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
+              },
+              "captured_at": "2026-12-15T12:37:34.024679+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 5.2,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 0.0,
+                "dateRapport": 1797334216000,
+                "favoris": true,
+                "numPmu1": 3,
+                "grossePrise": false
+              }
+            },
+            "geny": {
+              "site": "geny",
+              "number": 13,
+              "name": "BARON ZANZI",
+              "source_url": "https://www.geny.com/course/1704766-2026-12-15-pau-prix-abel-ramon-diago/partants-pronostics",
+              "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
+              "identity_check": "date_rc_title_number_name",
+              "source_title": "Prix Abel Ramon Diago",
+              "evidence": {
+                "url": "https://www.geny.com/course/1704766-2026-12-15-pau-prix-abel-ramon-diago/partants-pronostics",
+                "sha256": "785fad828f20b0e50d2a7f23bc4b6d24db75b1370088fcb0ce261629977308d0",
+                "file": "preuves/785fad828f20b0e50d2a7f23bc4b6d24db75b1370088fcb0ce261629977308d0.gz"
+              },
+              "official_evidence": {
+                "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
+                "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+                "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
+              },
+              "captured_at": "2026-12-15T12:37:51.660821+01:00",
+              "stake_cents": 0,
+              "status": "APERÇU",
+              "playable": true,
+              "odds": {
+                "typePari": "SIMPLE_GAGNANT",
+                "rapport": 24.0,
+                "typeRapport": "DIRECT",
+                "nombreIndicateurTendance": 2.89,
+                "dateRapport": 1797334216000,
+                "favoris": false,
+                "numPmu1": 13,
+                "grossePrise": false
+              }
+            }
+          }
         }
       ]
     }
@@ -2953,174 +4072,8 @@
   "notifications": [],
   "morning_preview": {
     "version": 7,
-    "captured_at": "2026-12-15T11:28:05.763179+01:00",
+    "captured_at": "2026-12-15T12:37:51.661000+01:00",
     "races": [
-      {
-        "date": "2026-12-15",
-        "id": "R1C1",
-        "c": 1,
-        "title": "PRIX PAUL MIRAT",
-        "departure": "2026-12-15T12:34:00+01:00",
-        "market": true,
-        "tips": {
-          "turfin": {
-            "site": "turfin",
-            "number": 1,
-            "name": "NOAH TAHOE",
-            "source_url": "https://turfin.fr/course/2026-12-15/r1c1-pau-prix-paul-mirat",
-            "definition": "Cheval principal Turfin ; classement systématique, même si le site conseille l’abstention",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Paul Mirat",
-            "evidence": {
-              "url": "https://turfin.fr/course/2026-12-15/r1c1-pau-prix-paul-mirat",
-              "sha256": "3615257d6002ee36bb8d3a7269fc9441318c3c0a0bd3441fe0c4238cd0d646db",
-              "file": "preuves/3615257d6002ee36bb8d3a7269fc9441318c3c0a0bd3441fe0c4238cd0d646db.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C1/participants",
-              "sha256": "e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c",
-              "file": "preuves/e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c.gz"
-            },
-            "captured_at": "2026-12-15T11:25:23.552667+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.6,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797329727000,
-              "favoris": true,
-              "numPmu1": 1,
-              "grossePrise": false
-            }
-          },
-          "canalturf": {
-            "site": "canalturf",
-            "number": 1,
-            "name": "NOAH TAHOE",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426468_prix-paul-mirat.html",
-            "definition": "Premier cheval de la sélection Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX PAUL MIRAT",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426468_prix-paul-mirat.html",
-              "sha256": "875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab",
-              "file": "preuves/875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C1/participants",
-              "sha256": "e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c",
-              "file": "preuves/e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c.gz"
-            },
-            "captured_at": "2026-12-15T11:25:25.280392+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.6,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797329727000,
-              "favoris": true,
-              "numPmu1": 1,
-              "grossePrise": false
-            }
-          },
-          "zeturf": {
-            "site": "zeturf",
-            "number": 2,
-            "name": "EDGE OF PARADISE",
-            "source_url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426468_prix-paul-mirat.html",
-            "definition": "Sélection ZEturf publiée sur Canalturf",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Le pronostic du PRIX PAUL MIRAT",
-            "evidence": {
-              "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426468_prix-paul-mirat.html",
-              "sha256": "875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab",
-              "file": "preuves/875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C1/participants",
-              "sha256": "e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c",
-              "file": "preuves/e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c.gz"
-            },
-            "captured_at": "2026-12-15T11:25:25.314940+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.6,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -4.44,
-              "dateRapport": 1797329727000,
-              "favoris": false,
-              "numPmu1": 2,
-              "grossePrise": false
-            }
-          },
-          "geny": {
-            "site": "geny",
-            "number": 2,
-            "name": "EDGE OF PARADISE",
-            "source_url": "https://www.geny.com/course/1704759-2026-12-15-pau-prix-paul-mirat/partants-pronostics",
-            "definition": "Premier cheval de listeBase du pronostic éditorial Geny",
-            "identity_check": "date_rc_title_number_name",
-            "source_title": "Prix Paul Mirat",
-            "evidence": {
-              "url": "https://www.geny.com/course/1704759-2026-12-15-pau-prix-paul-mirat/partants-pronostics",
-              "sha256": "89085b75c6b3a4ff243432d2414665dfafd1e855aaceec5748846a79fb67af1e",
-              "file": "preuves/89085b75c6b3a4ff243432d2414665dfafd1e855aaceec5748846a79fb67af1e.gz"
-            },
-            "official_evidence": {
-              "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C1/participants",
-              "sha256": "e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c",
-              "file": "preuves/e89a8a44916eee16c010110c8724ccfc9a7b391ac4f2e8d42cd3ad4c2b47d31c.gz"
-            },
-            "captured_at": "2026-12-15T11:25:46.157679+01:00",
-            "stake_cents": 0,
-            "status": "APERÇU",
-            "playable": true,
-            "odds": {
-              "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.6,
-              "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -4.44,
-              "dateRapport": 1797329727000,
-              "favoris": false,
-              "numPmu1": 2,
-              "grossePrise": false
-            }
-          }
-        },
-        "groups": {},
-        "errors": {},
-        "source_checks": {
-          "turfin": {
-            "url": "https://turfin.fr/course/2026-12-15/r1c1-pau-prix-paul-mirat",
-            "sha256": "3615257d6002ee36bb8d3a7269fc9441318c3c0a0bd3441fe0c4238cd0d646db",
-            "file": "preuves/3615257d6002ee36bb8d3a7269fc9441318c3c0a0bd3441fe0c4238cd0d646db.gz"
-          },
-          "canalturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426468_prix-paul-mirat.html",
-            "sha256": "875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab",
-            "file": "preuves/875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab.gz"
-          },
-          "zeturf": {
-            "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426468_prix-paul-mirat.html",
-            "sha256": "875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab",
-            "file": "preuves/875409630502408253df6b58cb3d6fae55460c61f379027b069adff2b02f3cab.gz"
-          },
-          "geny": {
-            "url": "https://www.geny.com/course/1704759-2026-12-15-pau-prix-paul-mirat/partants-pronostics",
-            "sha256": "89085b75c6b3a4ff243432d2414665dfafd1e855aaceec5748846a79fb67af1e",
-            "file": "preuves/89085b75c6b3a4ff243432d2414665dfafd1e855aaceec5748846a79fb67af1e.gz"
-          }
-        }
-      },
       {
         "date": "2026-12-15",
         "id": "R1C2",
@@ -3139,24 +4092,24 @@
             "source_title": "Prix Cagnotteautisme.com (Prix Mortimer De Lassence)",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-15/r1c2-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence",
-              "sha256": "46de523e318ddd697173e62fccee30e998e61a153bec68804ceea0a208034af5",
-              "file": "preuves/46de523e318ddd697173e62fccee30e998e61a153bec68804ceea0a208034af5.gz"
+              "sha256": "71d8ec693500e5394257155509b94124c4049beef044e285a70814599e1a7dc6",
+              "file": "preuves/71d8ec693500e5394257155509b94124c4049beef044e285a70814599e1a7dc6.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
-              "sha256": "e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8",
-              "file": "preuves/e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8.gz"
+              "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+              "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
             },
-            "captured_at": "2026-12-15T11:25:47.524685+01:00",
+            "captured_at": "2026-12-15T12:35:29.122724+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 6.3,
+              "rapport": 6.5,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797329742000,
+              "nombreIndicateurTendance": -5.79,
+              "dateRapport": 1797334242000,
               "favoris": false,
               "numPmu1": 2,
               "grossePrise": false
@@ -3172,24 +4125,24 @@
             "source_title": "Le pronostic du PRIX CAGNOTTEAUTISME.COM (PRIX MORTIMER DE LASSENCE)",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
-              "sha256": "ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944",
-              "file": "preuves/ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944.gz"
+              "sha256": "fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac",
+              "file": "preuves/fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
-              "sha256": "e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8",
-              "file": "preuves/e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8.gz"
+              "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+              "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
             },
-            "captured_at": "2026-12-15T11:25:48.109527+01:00",
+            "captured_at": "2026-12-15T12:35:31.034495+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.3,
+              "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 6.45,
-              "dateRapport": 1797329742000,
+              "nombreIndicateurTendance": -8.0,
+              "dateRapport": 1797334242000,
               "favoris": true,
               "numPmu1": 5,
               "grossePrise": false
@@ -3205,24 +4158,24 @@
             "source_title": "Le pronostic du PRIX CAGNOTTEAUTISME.COM (PRIX MORTIMER DE LASSENCE)",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
-              "sha256": "ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944",
-              "file": "preuves/ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944.gz"
+              "sha256": "fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac",
+              "file": "preuves/fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
-              "sha256": "e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8",
-              "file": "preuves/e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8.gz"
+              "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+              "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
             },
-            "captured_at": "2026-12-15T11:25:48.140774+01:00",
+            "captured_at": "2026-12-15T12:35:31.073520+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.3,
+              "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 6.45,
-              "dateRapport": 1797329742000,
+              "nombreIndicateurTendance": -8.0,
+              "dateRapport": 1797334242000,
               "favoris": true,
               "numPmu1": 5,
               "grossePrise": false
@@ -3238,24 +4191,24 @@
             "source_title": "Prix cagnotteautisme.com (Prix Mortimer de Lassence)",
             "evidence": {
               "url": "https://www.geny.com/course/1704760-2026-12-15-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence/partants-pronostics",
-              "sha256": "3af336e365ac8ece294de6f5c39340fbced99ad7e0ab68061b34cdca37c40ada",
-              "file": "preuves/3af336e365ac8ece294de6f5c39340fbced99ad7e0ab68061b34cdca37c40ada.gz"
+              "sha256": "ce1ccb8655f113107be088816431348488577dc3d3e65d0ccf5a72e63f91e659",
+              "file": "preuves/ce1ccb8655f113107be088816431348488577dc3d3e65d0ccf5a72e63f91e659.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C2/participants",
-              "sha256": "e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8",
-              "file": "preuves/e2b4b4c3f506e84bcfd44b406a334df51698dae17bb8d3e0f663852cbe0fbfe8.gz"
+              "sha256": "8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6",
+              "file": "preuves/8915b0a281aa5c0209b900a91c2e6001d1d936f3b0413fcb348457b4e2e9c9e6.gz"
             },
-            "captured_at": "2026-12-15T11:26:05.786418+01:00",
+            "captured_at": "2026-12-15T12:35:51.627925+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.3,
+              "rapport": 2.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 6.45,
-              "dateRapport": 1797329742000,
+              "nombreIndicateurTendance": -8.0,
+              "dateRapport": 1797334242000,
               "favoris": true,
               "numPmu1": 5,
               "grossePrise": false
@@ -3264,28 +4217,31 @@
         },
         "groups": {},
         "errors": {},
+        "final_check_started_at": "2026-12-15T12:35:26.431561+01:00",
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-15/r1c2-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence",
-            "sha256": "46de523e318ddd697173e62fccee30e998e61a153bec68804ceea0a208034af5",
-            "file": "preuves/46de523e318ddd697173e62fccee30e998e61a153bec68804ceea0a208034af5.gz"
+            "sha256": "71d8ec693500e5394257155509b94124c4049beef044e285a70814599e1a7dc6",
+            "file": "preuves/71d8ec693500e5394257155509b94124c4049beef044e285a70814599e1a7dc6.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
-            "sha256": "ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944",
-            "file": "preuves/ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944.gz"
+            "sha256": "fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac",
+            "file": "preuves/fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426469_prix-cagnotteautisme-com-prix-mortimer-de-lassence.html",
-            "sha256": "ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944",
-            "file": "preuves/ac3d29dc785ff1a4cfba256753f1ab43ff29e8878a4e3f5f8cd385945b5d0944.gz"
+            "sha256": "fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac",
+            "file": "preuves/fba672c3d6f7bdfc1737553efc1cfb1c89d1687458d05096b0fa7990903721ac.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704760-2026-12-15-pau-prix-cagnotteautisme-com-prix-mortimer-de-lassence/partants-pronostics",
-            "sha256": "3af336e365ac8ece294de6f5c39340fbced99ad7e0ab68061b34cdca37c40ada",
-            "file": "preuves/3af336e365ac8ece294de6f5c39340fbced99ad7e0ab68061b34cdca37c40ada.gz"
+            "sha256": "ce1ccb8655f113107be088816431348488577dc3d3e65d0ccf5a72e63f91e659",
+            "file": "preuves/ce1ccb8655f113107be088816431348488577dc3d3e65d0ccf5a72e63f91e659.gz"
           }
-        }
+        },
+        "groups_frozen_at": "2026-12-15T12:10:11.465388+01:00",
+        "final_check_completed_at": "2026-12-15T12:35:26.832435+01:00"
       },
       {
         "date": "2026-12-15",
@@ -3305,15 +4261,15 @@
             "source_title": "Prix Auguste De Castelbajacq",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-15/r1c3-pau-prix-auguste-de-castelbajacq",
-              "sha256": "276b7d01e94ceccba3ca1cd89235ed99ccf46ed692343671950690d841aa3e44",
-              "file": "preuves/276b7d01e94ceccba3ca1cd89235ed99ccf46ed692343671950690d841aa3e44.gz"
+              "sha256": "6f630ecf47133e563c561ad457608534bd8ce1fb7524f6798c0d732dd321201d",
+              "file": "preuves/6f630ecf47133e563c561ad457608534bd8ce1fb7524f6798c0d732dd321201d.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
-              "sha256": "90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76",
-              "file": "preuves/90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76.gz"
+              "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+              "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
             },
-            "captured_at": "2026-12-15T11:26:07.267250+01:00",
+            "captured_at": "2026-12-15T12:35:52.958359+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3321,8 +4277,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 7.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.85,
-              "dateRapport": 1797329706000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797334206000,
               "favoris": false,
               "numPmu1": 9,
               "grossePrise": false
@@ -3338,24 +4294,24 @@
             "source_title": "Le pronostic du Quinté PRIX AUGUSTE DE CASTELBAJACQ",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
-              "sha256": "04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591",
-              "file": "preuves/04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591.gz"
+              "sha256": "51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b",
+              "file": "preuves/51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
-              "sha256": "90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76",
-              "file": "preuves/90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76.gz"
+              "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+              "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
             },
-            "captured_at": "2026-12-15T11:26:07.831944+01:00",
+            "captured_at": "2026-12-15T12:35:53.751680+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.8,
+              "rapport": 4.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.12,
-              "dateRapport": 1797329706000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797334206000,
               "favoris": true,
               "numPmu1": 8,
               "grossePrise": false
@@ -3371,24 +4327,24 @@
             "source_title": "Le pronostic du Quinté PRIX AUGUSTE DE CASTELBAJACQ",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
-              "sha256": "04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591",
-              "file": "preuves/04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591.gz"
+              "sha256": "51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b",
+              "file": "preuves/51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
-              "sha256": "90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76",
-              "file": "preuves/90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76.gz"
+              "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+              "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
             },
-            "captured_at": "2026-12-15T11:26:07.866857+01:00",
+            "captured_at": "2026-12-15T12:35:53.796467+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 8.8,
+              "rapport": 8.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 1.14,
-              "dateRapport": 1797329706000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797334206000,
               "favoris": false,
               "numPmu1": 1,
               "grossePrise": false
@@ -3404,24 +4360,24 @@
             "source_title": "Prix Auguste de Castelbajacq",
             "evidence": {
               "url": "https://www.geny.com/course/1704761-2026-12-15-pau-prix-auguste-de-castelbajacq/partants-pronostics",
-              "sha256": "0713505b70e118541c9f437a462a4da7ee8270a78052aeac657d435d8e6048d2",
-              "file": "preuves/0713505b70e118541c9f437a462a4da7ee8270a78052aeac657d435d8e6048d2.gz"
+              "sha256": "e6b481f4f8ee1debebceefb9a611a3e99b278a0d9075c197750300e66c75f595",
+              "file": "preuves/e6b481f4f8ee1debebceefb9a611a3e99b278a0d9075c197750300e66c75f595.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C3/participants",
-              "sha256": "90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76",
-              "file": "preuves/90bdccbecdf05068f2e66e1cf24c9fad5744ab4aa860a10bbca56bd66768aa76.gz"
+              "sha256": "404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259",
+              "file": "preuves/404003c010269653fd90baf037608637a3b8c0165253eff08eeee47c5476c259.gz"
             },
-            "captured_at": "2026-12-15T11:26:26.074158+01:00",
+            "captured_at": "2026-12-15T12:36:12.115102+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.8,
+              "rapport": 4.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 2.12,
-              "dateRapport": 1797329706000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797334206000,
               "favoris": true,
               "numPmu1": 8,
               "grossePrise": false
@@ -3433,23 +4389,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-15/r1c3-pau-prix-auguste-de-castelbajacq",
-            "sha256": "276b7d01e94ceccba3ca1cd89235ed99ccf46ed692343671950690d841aa3e44",
-            "file": "preuves/276b7d01e94ceccba3ca1cd89235ed99ccf46ed692343671950690d841aa3e44.gz"
+            "sha256": "6f630ecf47133e563c561ad457608534bd8ce1fb7524f6798c0d732dd321201d",
+            "file": "preuves/6f630ecf47133e563c561ad457608534bd8ce1fb7524f6798c0d732dd321201d.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
-            "sha256": "04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591",
-            "file": "preuves/04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591.gz"
+            "sha256": "51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b",
+            "file": "preuves/51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426470_prix-auguste-de-castelbajacq.html",
-            "sha256": "04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591",
-            "file": "preuves/04a9f05934f73af4bcc7a8e8e82317c585dc6fb003f024ba71ec5125cd67f591.gz"
+            "sha256": "51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b",
+            "file": "preuves/51377d441fffcedd306a89054b81eddd90c97f4cb233ad8115386e3956d33d8b.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704761-2026-12-15-pau-prix-auguste-de-castelbajacq/partants-pronostics",
-            "sha256": "0713505b70e118541c9f437a462a4da7ee8270a78052aeac657d435d8e6048d2",
-            "file": "preuves/0713505b70e118541c9f437a462a4da7ee8270a78052aeac657d435d8e6048d2.gz"
+            "sha256": "e6b481f4f8ee1debebceefb9a611a3e99b278a0d9075c197750300e66c75f595",
+            "file": "preuves/e6b481f4f8ee1debebceefb9a611a3e99b278a0d9075c197750300e66c75f595.gz"
           }
         }
       },
@@ -3471,15 +4427,15 @@
             "source_title": "Prix De San Sebastian - Donostia",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-15/r1c4-pau-prix-de-san-sebastian-donostia",
-              "sha256": "702b767c08dddeaa12eeb978f90fc97f9c4a642925150a14c2c7cdacd8e11f99",
-              "file": "preuves/702b767c08dddeaa12eeb978f90fc97f9c4a642925150a14c2c7cdacd8e11f99.gz"
+              "sha256": "39e1eb662ad75d17b1dad380b8d39f4e854bb75e62481180fd3fb1342f63d1de",
+              "file": "preuves/39e1eb662ad75d17b1dad380b8d39f4e854bb75e62481180fd3fb1342f63d1de.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
-              "sha256": "57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f",
-              "file": "preuves/57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f.gz"
+              "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+              "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
             },
-            "captured_at": "2026-12-15T11:26:27.693161+01:00",
+            "captured_at": "2026-12-15T12:36:13.893054+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3488,7 +4444,7 @@
               "rapport": 1.8,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797329754000,
+              "dateRapport": 1797334254000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -3504,15 +4460,15 @@
             "source_title": "Le pronostic du PRIX DE SAN SEBASTIAN - DONOSTIA",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
-              "sha256": "00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed",
-              "file": "preuves/00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed.gz"
+              "sha256": "4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834",
+              "file": "preuves/4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
-              "sha256": "57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f",
-              "file": "preuves/57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f.gz"
+              "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+              "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
             },
-            "captured_at": "2026-12-15T11:26:28.298740+01:00",
+            "captured_at": "2026-12-15T12:36:14.595972+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3521,7 +4477,7 @@
               "rapport": 1.8,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797329754000,
+              "dateRapport": 1797334254000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -3537,15 +4493,15 @@
             "source_title": "Le pronostic du PRIX DE SAN SEBASTIAN - DONOSTIA",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
-              "sha256": "00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed",
-              "file": "preuves/00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed.gz"
+              "sha256": "4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834",
+              "file": "preuves/4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
-              "sha256": "57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f",
-              "file": "preuves/57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f.gz"
+              "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+              "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
             },
-            "captured_at": "2026-12-15T11:26:28.330720+01:00",
+            "captured_at": "2026-12-15T12:36:14.636935+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3554,7 +4510,7 @@
               "rapport": 1.8,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797329754000,
+              "dateRapport": 1797334254000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -3570,15 +4526,15 @@
             "source_title": "Prix de San Sebastian - Donostia",
             "evidence": {
               "url": "https://www.geny.com/course/1704762-2026-12-15-pau-prix-de-san-sebastian-donostia/partants-pronostics",
-              "sha256": "3d5b5464de9fd603ca29bde53da2b89fe723a9c4665cdbb389968ee401d2e8a1",
-              "file": "preuves/3d5b5464de9fd603ca29bde53da2b89fe723a9c4665cdbb389968ee401d2e8a1.gz"
+              "sha256": "479ad9e0e840650533f2475d6198543c12f8abd37448e22a3e57e80b7fd0845f",
+              "file": "preuves/479ad9e0e840650533f2475d6198543c12f8abd37448e22a3e57e80b7fd0845f.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C4/participants",
-              "sha256": "57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f",
-              "file": "preuves/57de64780129de0619b94711912bf6682d2f2979e3a0f9e93fda8896cc5faf2f.gz"
+              "sha256": "9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843",
+              "file": "preuves/9827228f7623c7ad8666f311c09f066fe04ebcee996aa788dbb65a7151da2843.gz"
             },
-            "captured_at": "2026-12-15T11:26:45.697426+01:00",
+            "captured_at": "2026-12-15T12:36:31.710190+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -3587,7 +4543,7 @@
               "rapport": 1.8,
               "typeRapport": "DIRECT",
               "nombreIndicateurTendance": 0.0,
-              "dateRapport": 1797329754000,
+              "dateRapport": 1797334254000,
               "favoris": true,
               "numPmu1": 2,
               "grossePrise": false
@@ -3599,23 +4555,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-15/r1c4-pau-prix-de-san-sebastian-donostia",
-            "sha256": "702b767c08dddeaa12eeb978f90fc97f9c4a642925150a14c2c7cdacd8e11f99",
-            "file": "preuves/702b767c08dddeaa12eeb978f90fc97f9c4a642925150a14c2c7cdacd8e11f99.gz"
+            "sha256": "39e1eb662ad75d17b1dad380b8d39f4e854bb75e62481180fd3fb1342f63d1de",
+            "file": "preuves/39e1eb662ad75d17b1dad380b8d39f4e854bb75e62481180fd3fb1342f63d1de.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
-            "sha256": "00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed",
-            "file": "preuves/00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed.gz"
+            "sha256": "4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834",
+            "file": "preuves/4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426471_prix-de-san-sebastian-donostia.html",
-            "sha256": "00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed",
-            "file": "preuves/00d8a5185ca4c146beed091a643e2935b37d9df85f0204019c2fee87f3299bed.gz"
+            "sha256": "4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834",
+            "file": "preuves/4282d715eef4dddf93d4c0a747241472e11d572d67911f9b552e15c65932f834.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704762-2026-12-15-pau-prix-de-san-sebastian-donostia/partants-pronostics",
-            "sha256": "3d5b5464de9fd603ca29bde53da2b89fe723a9c4665cdbb389968ee401d2e8a1",
-            "file": "preuves/3d5b5464de9fd603ca29bde53da2b89fe723a9c4665cdbb389968ee401d2e8a1.gz"
+            "sha256": "479ad9e0e840650533f2475d6198543c12f8abd37448e22a3e57e80b7fd0845f",
+            "file": "preuves/479ad9e0e840650533f2475d6198543c12f8abd37448e22a3e57e80b7fd0845f.gz"
           }
         }
       },
@@ -3637,24 +4593,24 @@
             "source_title": "Prix De L'association Des Proprietaires Du Sud-Ouest",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-15/r1c5-pau-prix-de-l-association-des-proprietaires-du-sud-ouest",
-              "sha256": "4cb9cfcfc713afb5e3cd8a7f82af975b7f0cb71c97e70221c9cdf030ef1ea30b",
-              "file": "preuves/4cb9cfcfc713afb5e3cd8a7f82af975b7f0cb71c97e70221c9cdf030ef1ea30b.gz"
+              "sha256": "d9d7d51a837d88446f3e2555e2b804b48b074949a8ade0f74b31ee594ad0c659",
+              "file": "preuves/d9d7d51a837d88446f3e2555e2b804b48b074949a8ade0f74b31ee594ad0c659.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
-              "sha256": "2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6",
-              "file": "preuves/2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6.gz"
+              "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+              "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
             },
-            "captured_at": "2026-12-15T11:26:47.004085+01:00",
+            "captured_at": "2026-12-15T12:36:33.332972+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 14.0,
+              "rapport": 10.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 3.54,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": -12.9,
+              "dateRapport": 1797334216000,
               "favoris": false,
               "numPmu1": 11,
               "grossePrise": false
@@ -3670,24 +4626,24 @@
             "source_title": "Le pronostic du PRIX DE L'ASSOCIATION DES PROPRIETAIRES DU SUD-OUEST",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
-              "sha256": "5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994",
-              "file": "preuves/5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994.gz"
+              "sha256": "c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651",
+              "file": "preuves/c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
-              "sha256": "2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6",
-              "file": "preuves/2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6.gz"
+              "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+              "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
             },
-            "captured_at": "2026-12-15T11:26:47.562380+01:00",
+            "captured_at": "2026-12-15T12:36:34.081608+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.3,
+              "rapport": 4.6,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.87,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": 4.54,
+              "dateRapport": 1797334216000,
               "favoris": true,
               "numPmu1": 4,
               "grossePrise": false
@@ -3703,24 +4659,24 @@
             "source_title": "Le pronostic du PRIX DE L'ASSOCIATION DES PROPRIETAIRES DU SUD-OUEST",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
-              "sha256": "5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994",
-              "file": "preuves/5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994.gz"
+              "sha256": "c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651",
+              "file": "preuves/c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
-              "sha256": "2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6",
-              "file": "preuves/2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6.gz"
+              "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+              "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
             },
-            "captured_at": "2026-12-15T11:26:47.599009+01:00",
+            "captured_at": "2026-12-15T12:36:34.124093+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 13.0,
+              "rapport": 9.3,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.72,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": -9.7,
+              "dateRapport": 1797334216000,
               "favoris": false,
               "numPmu1": 7,
               "grossePrise": false
@@ -3736,24 +4692,24 @@
             "source_title": "Prix de l'Association des Propriétaires du Sud-Ouest",
             "evidence": {
               "url": "https://www.geny.com/course/1704763-2026-12-15-pau-prix-de-l-association-des-proprietaires-du-sud-ouest/partants-pronostics",
-              "sha256": "62b5a80d324bd3d0bc8a24552d42fd93cc95695a7665e69af9818ca290dd4c25",
-              "file": "preuves/62b5a80d324bd3d0bc8a24552d42fd93cc95695a7665e69af9818ca290dd4c25.gz"
+              "sha256": "50a2511e50f8a0393f90c1d519c7bd60994fdfa91a735241ba0d6c625b886292",
+              "file": "preuves/50a2511e50f8a0393f90c1d519c7bd60994fdfa91a735241ba0d6c625b886292.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C5/participants",
-              "sha256": "2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6",
-              "file": "preuves/2afef0fa05c56502474210d89fd8a6d6bcc2332c9842664e72429c773a458ed6.gz"
+              "sha256": "660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619",
+              "file": "preuves/660051f6aec2281760031a03b69c4485d8957fb389c154a8570221297fe18619.gz"
             },
-            "captured_at": "2026-12-15T11:27:05.763084+01:00",
+            "captured_at": "2026-12-15T12:36:51.421532+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 4.3,
+              "rapport": 4.6,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.87,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": 4.54,
+              "dateRapport": 1797334216000,
               "favoris": true,
               "numPmu1": 4,
               "grossePrise": false
@@ -3765,23 +4721,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-15/r1c5-pau-prix-de-l-association-des-proprietaires-du-sud-ouest",
-            "sha256": "4cb9cfcfc713afb5e3cd8a7f82af975b7f0cb71c97e70221c9cdf030ef1ea30b",
-            "file": "preuves/4cb9cfcfc713afb5e3cd8a7f82af975b7f0cb71c97e70221c9cdf030ef1ea30b.gz"
+            "sha256": "d9d7d51a837d88446f3e2555e2b804b48b074949a8ade0f74b31ee594ad0c659",
+            "file": "preuves/d9d7d51a837d88446f3e2555e2b804b48b074949a8ade0f74b31ee594ad0c659.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
-            "sha256": "5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994",
-            "file": "preuves/5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994.gz"
+            "sha256": "c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651",
+            "file": "preuves/c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426472_prix-de-l-association-des-proprietaires-du-sud-ouest.html",
-            "sha256": "5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994",
-            "file": "preuves/5f521332fa496a157ec150f2378e84b6430f5919d26252a4bc5045ab17597994.gz"
+            "sha256": "c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651",
+            "file": "preuves/c7c39ab838e37707f60d5a75ac967e29d7d4d6fa06a5e4c801a123200a877651.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704763-2026-12-15-pau-prix-de-l-association-des-proprietaires-du-sud-ouest/partants-pronostics",
-            "sha256": "62b5a80d324bd3d0bc8a24552d42fd93cc95695a7665e69af9818ca290dd4c25",
-            "file": "preuves/62b5a80d324bd3d0bc8a24552d42fd93cc95695a7665e69af9818ca290dd4c25.gz"
+            "sha256": "50a2511e50f8a0393f90c1d519c7bd60994fdfa91a735241ba0d6c625b886292",
+            "file": "preuves/50a2511e50f8a0393f90c1d519c7bd60994fdfa91a735241ba0d6c625b886292.gz"
           }
         }
       },
@@ -3803,24 +4759,24 @@
             "source_title": "Prix Emile Lalanne",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-15/r1c6-pau-prix-emile-lalanne",
-              "sha256": "f3f023c26674335ebb7691c60868a75591ca482d994f5ed67386fdc99437867a",
-              "file": "preuves/f3f023c26674335ebb7691c60868a75591ca482d994f5ed67386fdc99437867a.gz"
+              "sha256": "7774a0cdd13b15b548401ebb1bb08655f8de0ef828d5dbe63cf0b8ee3e0796a3",
+              "file": "preuves/7774a0cdd13b15b548401ebb1bb08655f8de0ef828d5dbe63cf0b8ee3e0796a3.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
-              "sha256": "a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8",
-              "file": "preuves/a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8.gz"
+              "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+              "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
             },
-            "captured_at": "2026-12-15T11:27:07.158048+01:00",
+            "captured_at": "2026-12-15T12:36:52.820549+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.8,
+              "rapport": 4.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.0,
-              "dateRapport": 1797329728000,
+              "nombreIndicateurTendance": -2.43,
+              "dateRapport": 1797334228000,
               "favoris": true,
               "numPmu1": 7,
               "grossePrise": false
@@ -3836,24 +4792,24 @@
             "source_title": "Le pronostic du PRIX EMILE LALANNE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
-              "sha256": "afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f",
-              "file": "preuves/afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f.gz"
+              "sha256": "bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564",
+              "file": "preuves/bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
-              "sha256": "a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8",
-              "file": "preuves/a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8.gz"
+              "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+              "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
             },
-            "captured_at": "2026-12-15T11:27:07.718232+01:00",
+            "captured_at": "2026-12-15T12:36:53.513612+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.8,
+              "rapport": 4.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.0,
-              "dateRapport": 1797329728000,
+              "nombreIndicateurTendance": -2.43,
+              "dateRapport": 1797334228000,
               "favoris": true,
               "numPmu1": 7,
               "grossePrise": false
@@ -3869,24 +4825,24 @@
             "source_title": "Le pronostic du PRIX EMILE LALANNE",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
-              "sha256": "afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f",
-              "file": "preuves/afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f.gz"
+              "sha256": "bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564",
+              "file": "preuves/bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
-              "sha256": "a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8",
-              "file": "preuves/a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8.gz"
+              "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+              "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
             },
-            "captured_at": "2026-12-15T11:27:07.751907+01:00",
+            "captured_at": "2026-12-15T12:36:53.593235+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.8,
+              "rapport": 4.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.0,
-              "dateRapport": 1797329728000,
+              "nombreIndicateurTendance": -2.43,
+              "dateRapport": 1797334228000,
               "favoris": true,
               "numPmu1": 7,
               "grossePrise": false
@@ -3902,24 +4858,24 @@
             "source_title": "Prix Emile Lalanne",
             "evidence": {
               "url": "https://www.geny.com/course/1704764-2026-12-15-pau-prix-emile-lalanne/partants-pronostics",
-              "sha256": "190d3a407f020db5b9879656dedf6c2ffe00b917dbed369b48e256c234ac5b6a",
-              "file": "preuves/190d3a407f020db5b9879656dedf6c2ffe00b917dbed369b48e256c234ac5b6a.gz"
+              "sha256": "c4110a853cf0bf13edb3cb077abf59abbebc09dff029ec3dbb9aa9ff056e3eb9",
+              "file": "preuves/c4110a853cf0bf13edb3cb077abf59abbebc09dff029ec3dbb9aa9ff056e3eb9.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C6/participants",
-              "sha256": "a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8",
-              "file": "preuves/a58d0cc5fdf58af0ca8bec1743a5d69be8b51eea289d870179bd9d4a092bf5a8.gz"
+              "sha256": "b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776",
+              "file": "preuves/b9f30f9efc956e9fd7dbbbb718332e979ed5bf63707aa947d37e123aca02c776.gz"
             },
-            "captured_at": "2026-12-15T11:27:25.913667+01:00",
+            "captured_at": "2026-12-15T12:37:11.639718+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 3.8,
+              "rapport": 4.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.0,
-              "dateRapport": 1797329728000,
+              "nombreIndicateurTendance": -2.43,
+              "dateRapport": 1797334228000,
               "favoris": true,
               "numPmu1": 7,
               "grossePrise": false
@@ -3931,23 +4887,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-15/r1c6-pau-prix-emile-lalanne",
-            "sha256": "f3f023c26674335ebb7691c60868a75591ca482d994f5ed67386fdc99437867a",
-            "file": "preuves/f3f023c26674335ebb7691c60868a75591ca482d994f5ed67386fdc99437867a.gz"
+            "sha256": "7774a0cdd13b15b548401ebb1bb08655f8de0ef828d5dbe63cf0b8ee3e0796a3",
+            "file": "preuves/7774a0cdd13b15b548401ebb1bb08655f8de0ef828d5dbe63cf0b8ee3e0796a3.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
-            "sha256": "afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f",
-            "file": "preuves/afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f.gz"
+            "sha256": "bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564",
+            "file": "preuves/bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426473_prix-emile-lalanne.html",
-            "sha256": "afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f",
-            "file": "preuves/afc6153f47c1b770509fb3abf57dec49c33dc46a88beddaf4cd78d2341ba3c1f.gz"
+            "sha256": "bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564",
+            "file": "preuves/bb8f695c458d4e8c15b2c53b47acc062826a19aa87c9562f2c2bb78e1bbc5564.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704764-2026-12-15-pau-prix-emile-lalanne/partants-pronostics",
-            "sha256": "190d3a407f020db5b9879656dedf6c2ffe00b917dbed369b48e256c234ac5b6a",
-            "file": "preuves/190d3a407f020db5b9879656dedf6c2ffe00b917dbed369b48e256c234ac5b6a.gz"
+            "sha256": "c4110a853cf0bf13edb3cb077abf59abbebc09dff029ec3dbb9aa9ff056e3eb9",
+            "file": "preuves/c4110a853cf0bf13edb3cb077abf59abbebc09dff029ec3dbb9aa9ff056e3eb9.gz"
           }
         }
       },
@@ -3969,24 +4925,24 @@
             "source_title": "Prix Du Musee Des Beaux-Arts De Pau",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-15/r1c7-pau-prix-du-musee-des-beaux-arts-de-pau",
-              "sha256": "c8dd87fa5f615be28de38aa7a1e7a614f80ae247db681b5d5a22bff3bc22e8c4",
-              "file": "preuves/c8dd87fa5f615be28de38aa7a1e7a614f80ae247db681b5d5a22bff3bc22e8c4.gz"
+              "sha256": "25ef5b8522eea5c542468736d41332115373856886a73de01f2a6391f34e1f0c",
+              "file": "preuves/25ef5b8522eea5c542468736d41332115373856886a73de01f2a6391f34e1f0c.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4",
-              "file": "preuves/b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4.gz"
+              "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+              "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
             },
-            "captured_at": "2026-12-15T11:27:28.559921+01:00",
+            "captured_at": "2026-12-15T12:37:13.135121+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 11.0,
+              "rapport": 12.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -8.66,
-              "dateRapport": 1797329722000,
+              "nombreIndicateurTendance": 5.98,
+              "dateRapport": 1797334222000,
               "favoris": false,
               "numPmu1": 7,
               "grossePrise": false
@@ -4002,15 +4958,15 @@
             "source_title": "Le pronostic du PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-              "sha256": "593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547",
-              "file": "preuves/593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547.gz"
+              "sha256": "8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834",
+              "file": "preuves/8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4",
-              "file": "preuves/b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4.gz"
+              "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+              "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
             },
-            "captured_at": "2026-12-15T11:27:29.105173+01:00",
+            "captured_at": "2026-12-15T12:37:13.824253+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4018,8 +4974,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 7.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.05,
-              "dateRapport": 1797329722000,
+              "nombreIndicateurTendance": -8.33,
+              "dateRapport": 1797334222000,
               "favoris": false,
               "numPmu1": 10,
               "grossePrise": false
@@ -4035,15 +4991,15 @@
             "source_title": "Le pronostic du PRIX DU MUSEE DES BEAUX-ARTS DE PAU",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-              "sha256": "593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547",
-              "file": "preuves/593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547.gz"
+              "sha256": "8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834",
+              "file": "preuves/8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4",
-              "file": "preuves/b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4.gz"
+              "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+              "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
             },
-            "captured_at": "2026-12-15T11:27:29.139372+01:00",
+            "captured_at": "2026-12-15T12:37:13.864732+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4051,8 +5007,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 7.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.05,
-              "dateRapport": 1797329722000,
+              "nombreIndicateurTendance": -8.33,
+              "dateRapport": 1797334222000,
               "favoris": false,
               "numPmu1": 10,
               "grossePrise": false
@@ -4068,15 +5024,15 @@
             "source_title": "Prix du Musée des Beaux-Arts de Pau",
             "evidence": {
               "url": "https://www.geny.com/course/1704765-2026-12-15-pau-prix-du-musee-des-beaux-arts-de-pau/partants-pronostics",
-              "sha256": "009b3701078be976422b6d0b20f4d77b46a00186eb7cc7771a701d1bf7999f0e",
-              "file": "preuves/009b3701078be976422b6d0b20f4d77b46a00186eb7cc7771a701d1bf7999f0e.gz"
+              "sha256": "184387c36509bd5c34fc35026a4f16b2fe3b2e54136af7b4aba575b3681747d7",
+              "file": "preuves/184387c36509bd5c34fc35026a4f16b2fe3b2e54136af7b4aba575b3681747d7.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C7/participants",
-              "sha256": "b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4",
-              "file": "preuves/b050c31c3f3014dcda73c4cb3f5276755a7737fb53e9ccffa35b2d2797ef33b4.gz"
+              "sha256": "44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b",
+              "file": "preuves/44ebe72f09d0bd5806dec417d82d3fcfa8b0b629af6c28c7a75e4925745d340b.gz"
             },
-            "captured_at": "2026-12-15T11:27:45.959034+01:00",
+            "captured_at": "2026-12-15T12:37:31.502495+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4084,8 +5040,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 7.7,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 4.05,
-              "dateRapport": 1797329722000,
+              "nombreIndicateurTendance": -8.33,
+              "dateRapport": 1797334222000,
               "favoris": false,
               "numPmu1": 10,
               "grossePrise": false
@@ -4097,23 +5053,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-15/r1c7-pau-prix-du-musee-des-beaux-arts-de-pau",
-            "sha256": "c8dd87fa5f615be28de38aa7a1e7a614f80ae247db681b5d5a22bff3bc22e8c4",
-            "file": "preuves/c8dd87fa5f615be28de38aa7a1e7a614f80ae247db681b5d5a22bff3bc22e8c4.gz"
+            "sha256": "25ef5b8522eea5c542468736d41332115373856886a73de01f2a6391f34e1f0c",
+            "file": "preuves/25ef5b8522eea5c542468736d41332115373856886a73de01f2a6391f34e1f0c.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-            "sha256": "593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547",
-            "file": "preuves/593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547.gz"
+            "sha256": "8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834",
+            "file": "preuves/8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426474_prix-du-musee-des-beaux-arts-de-pau.html",
-            "sha256": "593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547",
-            "file": "preuves/593969107e551ffc96affa1a62f36fe0bd6238c52837816dc16bca953ea84547.gz"
+            "sha256": "8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834",
+            "file": "preuves/8a0998a9387d9bf465b7ee1ea55ff3a72f35cdd8067b36edc6739f9fbe6cb834.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704765-2026-12-15-pau-prix-du-musee-des-beaux-arts-de-pau/partants-pronostics",
-            "sha256": "009b3701078be976422b6d0b20f4d77b46a00186eb7cc7771a701d1bf7999f0e",
-            "file": "preuves/009b3701078be976422b6d0b20f4d77b46a00186eb7cc7771a701d1bf7999f0e.gz"
+            "sha256": "184387c36509bd5c34fc35026a4f16b2fe3b2e54136af7b4aba575b3681747d7",
+            "file": "preuves/184387c36509bd5c34fc35026a4f16b2fe3b2e54136af7b4aba575b3681747d7.gz"
           }
         }
       },
@@ -4135,24 +5091,24 @@
             "source_title": "Prix Abel Ramon Diago",
             "evidence": {
               "url": "https://turfin.fr/course/2026-12-15/r1c8-pau-prix-abel-ramon-diago",
-              "sha256": "ae222086a8fee83e3f359c603a04f1488240f617c25a9b82a760705106f4064f",
-              "file": "preuves/ae222086a8fee83e3f359c603a04f1488240f617c25a9b82a760705106f4064f.gz"
+              "sha256": "b570e20f935fa0b19693c7ae80dfdb15042214ac51766766b4f30bc643b9c814",
+              "file": "preuves/b570e20f935fa0b19693c7ae80dfdb15042214ac51766766b4f30bc643b9c814.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4",
-              "file": "preuves/ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4.gz"
+              "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+              "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
             },
-            "captured_at": "2026-12-15T11:27:47.404726+01:00",
+            "captured_at": "2026-12-15T12:37:33.292886+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.5,
+              "rapport": 5.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.17,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797334216000,
               "favoris": true,
               "numPmu1": 3,
               "grossePrise": false
@@ -4168,15 +5124,15 @@
             "source_title": "Le pronostic du PRIX ABEL RAMON DIAGO",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-              "sha256": "a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8",
-              "file": "preuves/a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8.gz"
+              "sha256": "b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620",
+              "file": "preuves/b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4",
-              "file": "preuves/ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4.gz"
+              "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+              "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
             },
-            "captured_at": "2026-12-15T11:27:49.216616+01:00",
+            "captured_at": "2026-12-15T12:37:33.980975+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
@@ -4184,8 +5140,8 @@
               "typePari": "SIMPLE_GAGNANT",
               "rapport": 11.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -4.95,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": -1.76,
+              "dateRapport": 1797334216000,
               "favoris": false,
               "numPmu1": 10,
               "grossePrise": false
@@ -4201,24 +5157,24 @@
             "source_title": "Le pronostic du PRIX ABEL RAMON DIAGO",
             "evidence": {
               "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-              "sha256": "a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8",
-              "file": "preuves/a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8.gz"
+              "sha256": "b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620",
+              "file": "preuves/b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4",
-              "file": "preuves/ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4.gz"
+              "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+              "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
             },
-            "captured_at": "2026-12-15T11:27:49.250857+01:00",
+            "captured_at": "2026-12-15T12:37:34.024679+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 5.5,
+              "rapport": 5.2,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": -5.17,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": 0.0,
+              "dateRapport": 1797334216000,
               "favoris": true,
               "numPmu1": 3,
               "grossePrise": false
@@ -4234,24 +5190,24 @@
             "source_title": "Prix Abel Ramon Diago",
             "evidence": {
               "url": "https://www.geny.com/course/1704766-2026-12-15-pau-prix-abel-ramon-diago/partants-pronostics",
-              "sha256": "3f2ec7c225dedb9d6e7abb5872fd5ed2f8c534c4660474afed34b02ec36824fb",
-              "file": "preuves/3f2ec7c225dedb9d6e7abb5872fd5ed2f8c534c4660474afed34b02ec36824fb.gz"
+              "sha256": "785fad828f20b0e50d2a7f23bc4b6d24db75b1370088fcb0ce261629977308d0",
+              "file": "preuves/785fad828f20b0e50d2a7f23bc4b6d24db75b1370088fcb0ce261629977308d0.gz"
             },
             "official_evidence": {
               "url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/15122026/R1/C8/participants",
-              "sha256": "ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4",
-              "file": "preuves/ae02f8935c7251c7f33813d534a2aa85d65b9cf6260ef36a21fed84ea2ad64e4.gz"
+              "sha256": "154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7",
+              "file": "preuves/154576aefacb827bf988bc3041285836a7ba561c402f1bb014770825594952e7.gz"
             },
-            "captured_at": "2026-12-15T11:28:05.763036+01:00",
+            "captured_at": "2026-12-15T12:37:51.660821+01:00",
             "stake_cents": 0,
             "status": "APERÇU",
             "playable": true,
             "odds": {
               "typePari": "SIMPLE_GAGNANT",
-              "rapport": 22.0,
+              "rapport": 24.0,
               "typeRapport": "DIRECT",
-              "nombreIndicateurTendance": 0.44,
-              "dateRapport": 1797329716000,
+              "nombreIndicateurTendance": 2.89,
+              "dateRapport": 1797334216000,
               "favoris": false,
               "numPmu1": 13,
               "grossePrise": false
@@ -4263,23 +5219,23 @@
         "source_checks": {
           "turfin": {
             "url": "https://turfin.fr/course/2026-12-15/r1c8-pau-prix-abel-ramon-diago",
-            "sha256": "ae222086a8fee83e3f359c603a04f1488240f617c25a9b82a760705106f4064f",
-            "file": "preuves/ae222086a8fee83e3f359c603a04f1488240f617c25a9b82a760705106f4064f.gz"
+            "sha256": "b570e20f935fa0b19693c7ae80dfdb15042214ac51766766b4f30bc643b9c814",
+            "file": "preuves/b570e20f935fa0b19693c7ae80dfdb15042214ac51766766b4f30bc643b9c814.gz"
           },
           "canalturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-            "sha256": "a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8",
-            "file": "preuves/a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8.gz"
+            "sha256": "b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620",
+            "file": "preuves/b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620.gz"
           },
           "zeturf": {
             "url": "https://www.canalturf.com/pronostics-PMU/2026-12-15/pau/426475_prix-abel-ramon-diago.html",
-            "sha256": "a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8",
-            "file": "preuves/a17072ebc218f2536f981c62c0f314b46993881904764bc9f4b9bdd075422eb8.gz"
+            "sha256": "b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620",
+            "file": "preuves/b12cbe0b8b2a6b904afbe9c5df821ac7eff9bae6e65ba047b356547843953620.gz"
           },
           "geny": {
             "url": "https://www.geny.com/course/1704766-2026-12-15-pau-prix-abel-ramon-diago/partants-pronostics",
-            "sha256": "3f2ec7c225dedb9d6e7abb5872fd5ed2f8c534c4660474afed34b02ec36824fb",
-            "file": "preuves/3f2ec7c225dedb9d6e7abb5872fd5ed2f8c534c4660474afed34b02ec36824fb.gz"
+            "sha256": "785fad828f20b0e50d2a7f23bc4b6d24db75b1370088fcb0ce261629977308d0",
+            "file": "preuves/785fad828f20b0e50d2a7f23bc4b6d24db75b1370088fcb0ce261629977308d0.gz"
           }
         }
       }
