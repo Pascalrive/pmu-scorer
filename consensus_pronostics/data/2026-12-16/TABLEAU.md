@@ -4,7 +4,7 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX POITOU-CHARENTES
 
-Collecte : 2026-12-16T13:34:05.277670+00:00. Avant départ : False. Sources complètes : 5/8.
+Collecte : 2026-12-16T18:30:43.378604+00:00. Avant départ : False. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
