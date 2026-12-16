@@ -91,6 +91,7 @@ Simulation à mise fixe : 2 € par variante complète confirmée sur Telegram a
 | 2026-12-13 | cotes | 18 – 14 – 10 – 1 – 15 | 2 | 2 € | 0.00 € | REGLE |
 | 2026-12-14 | cotes | 3 – 1 – 4 – 6 – 5 | 3 | 2 € | 0.00 € | REGLE |
 | 2026-12-15 | cotes | 8 – 9 – 1 – 15 – 4 | 3 | 2 € | 0.00 € | REGLE |
+| 2026-12-16 | cotes | 9 – 4 – 3 – 14 – 12 | — | 2 € | — | AVANT_COURSE |
 
 ## Cumul indépendant par variante
 
@@ -99,7 +100,7 @@ Les variantes peuvent couvrir des courses différentes ; utiliser le tableau com
 | Variante | Courses | En attente | Mises réglées | Retours réglés | ROI complet |
 |---|---:|---:|---:|---:|---|
 | statistique | 19 | 0 | 38.00 € | 8.60 € | -77.37 % |
-| cotes | 53 | 2 | 102.00 € | 61.40 € | INCOMPLET |
+| cotes | 54 | 3 | 102.00 € | 61.40 € | INCOMPLET |
 | mixte | 14 | 0 | 28.00 € | 5.80 € | -79.29 % |
 
 ## Comparaison sur les mêmes courses réglées
