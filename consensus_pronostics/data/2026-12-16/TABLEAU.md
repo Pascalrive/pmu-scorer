@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX POITOU-CHARENTES
 
-Collecte : 2026-12-16T11:57:33.266416+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-16T12:07:45.465733+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 9 JIZOU D'ETANG (cote 3.9) | 12 HOMARD LAND (cote 9.0) | 3 JANKO HAUFOR (cote 6.1) | 4 JUST DU CHATELET (cote 7.6) | 5 INTREPIDE DES BOIS (cote 9.8) | 14 IDYLLE EXPRESS (cote 7.9) — Outsider ; 7 IRISH NICE ELGE (cote 16.0) — Outsider ; 1 HELIOS D'ELA (cote 49.0) — Outsider ; 5 INTREPIDE DES BOIS (cote 9.8) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 3 JANKO HAUFOR (cote 6.1) | 4 JUST DU CHATELET (cote 7.6) | 9 JIZOU D'ETANG (cote 3.9) | 5 INTREPIDE DES BOIS (cote 9.8) | 12 HOMARD LAND (cote 9.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 3 JANKO HAUFOR (cote 6.1) | 9 JIZOU D'ETANG (cote 3.9) | 12 HOMARD LAND (cote 9.0) | 4 JUST DU CHATELET (cote 7.6) | 5 INTREPIDE DES BOIS (cote 9.8) | 13 IBIZA BELLA (cote 19.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 9 JIZOU D'ETANG (cote 3.9) | 4 JUST DU CHATELET (cote 7.6) | 3 JANKO HAUFOR (cote 6.1) | 5 INTREPIDE DES BOIS (cote 9.8) | 12 HOMARD LAND (cote 9.0) | 12 HOMARD LAND (cote 9.0) — Outsider ; 14 IDYLLE EXPRESS (cote 7.9) — Outsider ; 6 IVRIG VIKING (cote 20.0) — Outsider ; 7 IRISH NICE ELGE (cote 16.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 JANKO HAUFOR (cote 6.1) | 9 JIZOU D'ETANG (cote 3.9) | 4 JUST DU CHATELET (cote 7.6) | 5 INTREPIDE DES BOIS (cote 9.8) | 14 IDYLLE EXPRESS (cote 7.9) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 9 JIZOU D'ETANG (cote 4.0) | 12 HOMARD LAND (cote 9.0) | 3 JANKO HAUFOR (cote 5.9) | 4 JUST DU CHATELET (cote 7.6) | 5 INTREPIDE DES BOIS (cote 9.6) | 14 IDYLLE EXPRESS (cote 7.8) — Outsider ; 7 IRISH NICE ELGE (cote 15.0) — Outsider ; 1 HELIOS D'ELA (cote 50.0) — Outsider ; 5 INTREPIDE DES BOIS (cote 9.6) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 3 JANKO HAUFOR (cote 5.9) | 4 JUST DU CHATELET (cote 7.6) | 9 JIZOU D'ETANG (cote 4.0) | 5 INTREPIDE DES BOIS (cote 9.6) | 12 HOMARD LAND (cote 9.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 3 JANKO HAUFOR (cote 5.9) | 9 JIZOU D'ETANG (cote 4.0) | 12 HOMARD LAND (cote 9.0) | 4 JUST DU CHATELET (cote 7.6) | 5 INTREPIDE DES BOIS (cote 9.6) | 13 IBIZA BELLA (cote 20.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 9 JIZOU D'ETANG (cote 4.0) | 4 JUST DU CHATELET (cote 7.6) | 3 JANKO HAUFOR (cote 5.9) | 5 INTREPIDE DES BOIS (cote 9.6) | 12 HOMARD LAND (cote 9.0) | 12 HOMARD LAND (cote 9.0) — Outsider ; 14 IDYLLE EXPRESS (cote 7.8) — Outsider ; 6 IVRIG VIKING (cote 20.0) — Outsider ; 7 IRISH NICE ELGE (cote 15.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 JANKO HAUFOR (cote 5.9) | 9 JIZOU D'ETANG (cote 4.0) | 4 JUST DU CHATELET (cote 7.6) | 5 INTREPIDE DES BOIS (cote 9.6) | 14 IDYLLE EXPRESS (cote 7.8) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,10 +21,10 @@ Collecte : 2026-12-16T11:57:33.266416+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 3 JANKO HAUFOR (cote 6.1) | 5 |
-| 9 JIZOU D'ETANG (cote 3.9) | 5 |
+| 3 JANKO HAUFOR (cote 5.9) | 5 |
+| 9 JIZOU D'ETANG (cote 4.0) | 5 |
 | 4 JUST DU CHATELET (cote 7.6) | 5 |
-| 5 INTREPIDE DES BOIS (cote 9.8) | 5 |
+| 5 INTREPIDE DES BOIS (cote 9.6) | 5 |
 | 12 HOMARD LAND (cote 9.0) | 4 |
 
 ### Notre analyse — trois sélections de cinq chevaux
