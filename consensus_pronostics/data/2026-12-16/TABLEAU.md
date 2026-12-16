@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX POITOU-CHARENTES
 
-Collecte : 2026-12-16T03:18:15.578105+00:00. Avant départ : True. Sources complètes : 4/8.
+Collecte : 2026-12-16T05:57:56.632371+00:00. Avant départ : True. Sources complètes : 4/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 9 JIZOU D'ETANG (cote 2.1) | 12 HOMARD LAND (cote 11.0) | 3 JANKO HAUFOR (cote 9.2) | 4 JUST DU CHATELET (cote 55.0) | 5 INTREPIDE DES BOIS (cote 11.0) | 14 IDYLLE EXPRESS (cote 8.4) — Outsider ; 7 IRISH NICE ELGE (cote indisponible) — Outsider ; 1 HELIOS D'ELA (cote 21.0) — Outsider ; 5 INTREPIDE DES BOIS (cote 11.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 3 JANKO HAUFOR (cote 9.2) | 4 JUST DU CHATELET (cote 55.0) | 9 JIZOU D'ETANG (cote 2.1) | 5 INTREPIDE DES BOIS (cote 11.0) | 12 HOMARD LAND (cote 11.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 3 JANKO HAUFOR (cote 9.2) | 9 JIZOU D'ETANG (cote 2.1) | 12 HOMARD LAND (cote 11.0) | 4 JUST DU CHATELET (cote 55.0) | 5 INTREPIDE DES BOIS (cote 11.0) | 13 IBIZA BELLA (cote 27.0) — Coup de folie |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 9 JIZOU D'ETANG (cote 3.1) | 12 HOMARD LAND (cote 8.9) | 3 JANKO HAUFOR (cote 6.8) | 4 JUST DU CHATELET (cote 7.4) | 5 INTREPIDE DES BOIS (cote 15.0) | 14 IDYLLE EXPRESS (cote 13.0) — Outsider ; 7 IRISH NICE ELGE (cote 22.0) — Outsider ; 1 HELIOS D'ELA (cote 18.0) — Outsider ; 5 INTREPIDE DES BOIS (cote 15.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-16/paris-vincennes/426594_prix-poitou-charentes.html) | 3 JANKO HAUFOR (cote 6.8) | 4 JUST DU CHATELET (cote 7.4) | 9 JIZOU D'ETANG (cote 3.1) | 5 INTREPIDE DES BOIS (cote 15.0) | 12 HOMARD LAND (cote 8.9) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 3 JANKO HAUFOR (cote 6.8) | 9 JIZOU D'ETANG (cote 3.1) | 12 HOMARD LAND (cote 8.9) | 4 JUST DU CHATELET (cote 7.4) | 5 INTREPIDE DES BOIS (cote 15.0) | 13 IBIZA BELLA (cote 26.0) — Coup de folie |
 | Stats-Quinté | — | — | — | — | — | Indisponible |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 JANKO HAUFOR (cote 9.2) | 9 JIZOU D'ETANG (cote 2.1) | 4 JUST DU CHATELET (cote 55.0) | 5 INTREPIDE DES BOIS (cote 11.0) | 14 IDYLLE EXPRESS (cote 8.4) | Non publié |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 3 JANKO HAUFOR (cote 6.8) | 9 JIZOU D'ETANG (cote 3.1) | 4 JUST DU CHATELET (cote 7.4) | 5 INTREPIDE DES BOIS (cote 15.0) | 14 IDYLLE EXPRESS (cote 13.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,18 +21,18 @@ Collecte : 2026-12-16T03:18:15.578105+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 3 JANKO HAUFOR (cote 9.2) | 4 |
-| 9 JIZOU D'ETANG (cote 2.1) | 4 |
-| 4 JUST DU CHATELET (cote 55.0) | 4 |
-| 5 INTREPIDE DES BOIS (cote 11.0) | 4 |
-| 12 HOMARD LAND (cote 11.0) | 3 |
+| 3 JANKO HAUFOR (cote 6.8) | 4 |
+| 9 JIZOU D'ETANG (cote 3.1) | 4 |
+| 4 JUST DU CHATELET (cote 7.4) | 4 |
+| 5 INTREPIDE DES BOIS (cote 15.0) | 4 |
+| 12 HOMARD LAND (cote 8.9) | 3 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 3 – 9 – 4 – 5 – 12 | INCOMPLET : pas de simulation |
-| Cotes | 9 – 14 – 3 – 5 – 10 | INCOMPLET : pas de simulation |
+| Cotes | 9 – 3 – 4 – 12 – 14 | INCOMPLET : pas de simulation |
 | Bases + outsiders | 3 – 9 – 4 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
