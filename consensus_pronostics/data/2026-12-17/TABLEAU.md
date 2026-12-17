@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX DE ROANNE
 
-Collecte : 2026-12-17T12:07:22.133773+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-17T12:17:55.898933+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.1) | 4 LARABIEN (cote 7.8) | 5 LE PORTO (cote 5.6) | 7 LINDIR (cote 4.3) | 3 LITTLE CASH (cote 14.0) | 8 LEO PERRINE (cote 20.0) — Outsider ; 9 LANNISTER (cote 19.0) — Outsider ; 6 LOVER DE CHENU (cote 19.0) — Outsider ; 3 LITTLE CASH (cote 14.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.1) | 3 LITTLE CASH (cote 14.0) | 7 LINDIR (cote 4.3) | 4 LARABIEN (cote 7.8) | 10 L'ESPOIR BELRI (cote 12.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LINDIR (cote 4.3) | 1 LUCIDE CASTELETS (cote 6.1) | 5 LE PORTO (cote 5.6) | 4 LARABIEN (cote 7.8) | 3 LITTLE CASH (cote 14.0) | 14 LAZZARO THE BEST (cote 34.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LINDIR (cote 4.3) | 4 LARABIEN (cote 7.8) | 5 LE PORTO (cote 5.6) | 1 LUCIDE CASTELETS (cote 6.1) | 3 LITTLE CASH (cote 14.0) | 3 LITTLE CASH (cote 14.0) — Outsider ; 9 LANNISTER (cote 19.0) — Outsider ; 8 LEO PERRINE (cote 20.0) — Outsider ; 10 L'ESPOIR BELRI (cote 12.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LINDIR (cote 4.3) | 1 LUCIDE CASTELETS (cote 6.1) | 5 LE PORTO (cote 5.6) | 4 LARABIEN (cote 7.8) | 8 LEO PERRINE (cote 20.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.0) | 4 LARABIEN (cote 7.9) | 5 LE PORTO (cote 5.7) | 7 LINDIR (cote 4.3) | 3 LITTLE CASH (cote 14.0) | 8 LEO PERRINE (cote 20.0) — Outsider ; 9 LANNISTER (cote 19.0) — Outsider ; 6 LOVER DE CHENU (cote 19.0) — Outsider ; 3 LITTLE CASH (cote 14.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.0) | 3 LITTLE CASH (cote 14.0) | 7 LINDIR (cote 4.3) | 4 LARABIEN (cote 7.9) | 10 L'ESPOIR BELRI (cote 12.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LINDIR (cote 4.3) | 1 LUCIDE CASTELETS (cote 6.0) | 5 LE PORTO (cote 5.7) | 4 LARABIEN (cote 7.9) | 3 LITTLE CASH (cote 14.0) | 14 LAZZARO THE BEST (cote 34.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LINDIR (cote 4.3) | 4 LARABIEN (cote 7.9) | 5 LE PORTO (cote 5.7) | 1 LUCIDE CASTELETS (cote 6.0) | 3 LITTLE CASH (cote 14.0) | 3 LITTLE CASH (cote 14.0) — Outsider ; 9 LANNISTER (cote 19.0) — Outsider ; 8 LEO PERRINE (cote 20.0) — Outsider ; 10 L'ESPOIR BELRI (cote 12.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LINDIR (cote 4.3) | 1 LUCIDE CASTELETS (cote 6.0) | 5 LE PORTO (cote 5.7) | 4 LARABIEN (cote 7.9) | 8 LEO PERRINE (cote 20.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,10 +21,10 @@ Collecte : 2026-12-17T12:07:22.133773+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 1 LUCIDE CASTELETS (cote 6.1) | 5 |
+| 1 LUCIDE CASTELETS (cote 6.0) | 5 |
 | 7 LINDIR (cote 4.3) | 5 |
-| 4 LARABIEN (cote 7.8) | 5 |
-| 5 LE PORTO (cote 5.6) | 4 |
+| 4 LARABIEN (cote 7.9) | 5 |
+| 5 LE PORTO (cote 5.7) | 4 |
 | 3 LITTLE CASH (cote 14.0) | 4 |
 
 ### Notre analyse — trois sélections de cinq chevaux
