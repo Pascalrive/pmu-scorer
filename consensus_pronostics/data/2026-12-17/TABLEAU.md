@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX DE ROANNE
 
-Collecte : 2026-12-17T12:39:41.881800+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-17T12:50:43.350745+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.0) | 4 LARABIEN (cote 8.2) | 5 LE PORTO (cote 5.0) | 7 LINDIR (cote 4.3) | 3 LITTLE CASH (cote 14.0) | 8 LEO PERRINE (cote 20.0) — Outsider ; 9 LANNISTER (cote 20.0) — Outsider ; 6 LOVER DE CHENU (cote 21.0) — Outsider ; 3 LITTLE CASH (cote 14.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.0) | 3 LITTLE CASH (cote 14.0) | 7 LINDIR (cote 4.3) | 4 LARABIEN (cote 8.2) | 10 L'ESPOIR BELRI (cote 13.0) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LINDIR (cote 4.3) | 1 LUCIDE CASTELETS (cote 6.0) | 5 LE PORTO (cote 5.0) | 4 LARABIEN (cote 8.2) | 3 LITTLE CASH (cote 14.0) | 14 LAZZARO THE BEST (cote 37.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LINDIR (cote 4.3) | 4 LARABIEN (cote 8.2) | 5 LE PORTO (cote 5.0) | 1 LUCIDE CASTELETS (cote 6.0) | 3 LITTLE CASH (cote 14.0) | 3 LITTLE CASH (cote 14.0) — Outsider ; 9 LANNISTER (cote 20.0) — Outsider ; 8 LEO PERRINE (cote 20.0) — Outsider ; 10 L'ESPOIR BELRI (cote 13.0) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LINDIR (cote 4.3) | 1 LUCIDE CASTELETS (cote 6.0) | 5 LE PORTO (cote 5.0) | 4 LARABIEN (cote 8.2) | 8 LEO PERRINE (cote 20.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.5) | 4 LARABIEN (cote 8.6) | 5 LE PORTO (cote 3.8) | 7 LINDIR (cote 4.8) | 3 LITTLE CASH (cote 14.0) | 8 LEO PERRINE (cote 21.0) — Outsider ; 9 LANNISTER (cote 22.0) — Outsider ; 6 LOVER DE CHENU (cote 23.0) — Outsider ; 3 LITTLE CASH (cote 14.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.5) | 3 LITTLE CASH (cote 14.0) | 7 LINDIR (cote 4.8) | 4 LARABIEN (cote 8.6) | 10 L'ESPOIR BELRI (cote 13.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LINDIR (cote 4.8) | 1 LUCIDE CASTELETS (cote 6.5) | 5 LE PORTO (cote 3.8) | 4 LARABIEN (cote 8.6) | 3 LITTLE CASH (cote 14.0) | 14 LAZZARO THE BEST (cote 40.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LINDIR (cote 4.8) | 4 LARABIEN (cote 8.6) | 5 LE PORTO (cote 3.8) | 1 LUCIDE CASTELETS (cote 6.5) | 3 LITTLE CASH (cote 14.0) | 3 LITTLE CASH (cote 14.0) — Outsider ; 9 LANNISTER (cote 22.0) — Outsider ; 8 LEO PERRINE (cote 21.0) — Outsider ; 10 L'ESPOIR BELRI (cote 13.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LINDIR (cote 4.8) | 1 LUCIDE CASTELETS (cote 6.5) | 5 LE PORTO (cote 3.8) | 4 LARABIEN (cote 8.6) | 8 LEO PERRINE (cote 21.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,10 +21,10 @@ Collecte : 2026-12-17T12:39:41.881800+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 1 LUCIDE CASTELETS (cote 6.0) | 5 |
-| 7 LINDIR (cote 4.3) | 5 |
-| 4 LARABIEN (cote 8.2) | 5 |
-| 5 LE PORTO (cote 5.0) | 4 |
+| 1 LUCIDE CASTELETS (cote 6.5) | 5 |
+| 7 LINDIR (cote 4.8) | 5 |
+| 4 LARABIEN (cote 8.6) | 5 |
+| 5 LE PORTO (cote 3.8) | 4 |
 | 3 LITTLE CASH (cote 14.0) | 4 |
 
 ### Notre analyse — trois sélections de cinq chevaux
@@ -32,7 +32,7 @@ Collecte : 2026-12-17T12:39:41.881800+00:00. Avant départ : True. Sources compl
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 1 – 7 – 4 – 5 – 3 | 2 € |
-| Cotes | 7 – 5 – 1 – 4 – 10 | 2 € |
+| Cotes | 5 – 7 – 1 – 4 – 10 | 2 € |
 | Bases + outsiders | 1 – 7 – 4 – 3 – 8 | 2 € |
 
 ### Cumul des trois premiers choix
