@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C1 — PRIX DE ROANNE
 
-Collecte : 2026-12-17T07:00:52.189599+00:00. Avant départ : True. Sources complètes : 5/8.
+Collecte : 2026-12-17T08:01:18.438075+00:00. Avant départ : True. Sources complètes : 5/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 7.0) | 4 LARABIEN (cote 10.0) | 5 LE PORTO (cote 5.1) | 7 LINDIR (cote 3.4) | 3 LITTLE CASH (cote 17.0) | 8 LEO PERRINE (cote 27.0) — Outsider ; 9 LANNISTER (cote 22.0) — Outsider ; 6 LOVER DE CHENU (cote 25.0) — Outsider ; 3 LITTLE CASH (cote 17.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 7.0) | 3 LITTLE CASH (cote 17.0) | 7 LINDIR (cote 3.4) | 4 LARABIEN (cote 10.0) | 10 L'ESPOIR BELRI (cote 9.2) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LINDIR (cote 3.4) | 1 LUCIDE CASTELETS (cote 7.0) | 5 LE PORTO (cote 5.1) | 4 LARABIEN (cote 10.0) | 3 LITTLE CASH (cote 17.0) | 14 LAZZARO THE BEST (cote 35.0) — Coup de folie |
-| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LINDIR (cote 3.4) | 4 LARABIEN (cote 10.0) | 5 LE PORTO (cote 5.1) | 1 LUCIDE CASTELETS (cote 7.0) | 3 LITTLE CASH (cote 17.0) | 3 LITTLE CASH (cote 17.0) — Outsider ; 9 LANNISTER (cote 22.0) — Outsider ; 8 LEO PERRINE (cote 27.0) — Outsider ; 10 L'ESPOIR BELRI (cote 9.2) — Outsider |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LINDIR (cote 3.4) | 1 LUCIDE CASTELETS (cote 7.0) | 5 LE PORTO (cote 5.1) | 4 LARABIEN (cote 10.0) | 8 LEO PERRINE (cote 27.0) | Non publié |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.7) | 4 LARABIEN (cote 7.0) | 5 LE PORTO (cote 5.3) | 7 LINDIR (cote 4.0) | 3 LITTLE CASH (cote 16.0) | 8 LEO PERRINE (cote 22.0) — Outsider ; 9 LANNISTER (cote 22.0) — Outsider ; 6 LOVER DE CHENU (cote 21.0) — Outsider ; 3 LITTLE CASH (cote 16.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-17/paris-vincennes/426656_prix-de-roanne.html) | 1 LUCIDE CASTELETS (cote 6.7) | 3 LITTLE CASH (cote 16.0) | 7 LINDIR (cote 4.0) | 4 LARABIEN (cote 7.0) | 10 L'ESPOIR BELRI (cote 10.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 7 LINDIR (cote 4.0) | 1 LUCIDE CASTELETS (cote 6.7) | 5 LE PORTO (cote 5.3) | 4 LARABIEN (cote 7.0) | 3 LITTLE CASH (cote 16.0) | 14 LAZZARO THE BEST (cote 34.0) — Coup de folie |
+| [Stats-Quinté](https://stats-quinte.com/pronostic-quinte-du-jour/) | 7 LINDIR (cote 4.0) | 4 LARABIEN (cote 7.0) | 5 LE PORTO (cote 5.3) | 1 LUCIDE CASTELETS (cote 6.7) | 3 LITTLE CASH (cote 16.0) | 3 LITTLE CASH (cote 16.0) — Outsider ; 9 LANNISTER (cote 22.0) — Outsider ; 8 LEO PERRINE (cote 22.0) — Outsider ; 10 L'ESPOIR BELRI (cote 10.0) — Outsider |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 7 LINDIR (cote 4.0) | 1 LUCIDE CASTELETS (cote 6.7) | 5 LE PORTO (cote 5.3) | 4 LARABIEN (cote 7.0) | 8 LEO PERRINE (cote 22.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -21,19 +21,19 @@ Collecte : 2026-12-17T07:00:52.189599+00:00. Avant départ : True. Sources compl
 
 | Cheval | Sources le citant |
 |---|---:|
-| 1 LUCIDE CASTELETS (cote 7.0) | 5 |
-| 7 LINDIR (cote 3.4) | 5 |
-| 4 LARABIEN (cote 10.0) | 5 |
-| 5 LE PORTO (cote 5.1) | 4 |
-| 3 LITTLE CASH (cote 17.0) | 4 |
+| 1 LUCIDE CASTELETS (cote 6.7) | 5 |
+| 7 LINDIR (cote 4.0) | 5 |
+| 4 LARABIEN (cote 7.0) | 5 |
+| 5 LE PORTO (cote 5.3) | 4 |
+| 3 LITTLE CASH (cote 16.0) | 4 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 1 – 7 – 4 – 5 – 3 | 2 € |
-| Cotes | 7 – 5 – 1 – 10 – 4 | 2 € |
-| Bases + outsiders | 1 – 7 – 4 – 3 – 9 | 2 € |
+| Cotes | 7 – 5 – 1 – 4 – 10 | 2 € |
+| Bases + outsiders | 1 – 7 – 4 – 3 – 8 | 2 € |
 
 ### Cumul des trois premiers choix
 
