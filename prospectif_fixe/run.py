@@ -218,10 +218,16 @@ def github(path,method='GET',body=None):
         print('::warning::GITHUB_HTTP',error.code,method,path,flush=True)
         raise
 
+def stale_empty_run(detail,jobs,http_status):
+    # GitHub's queue timeout is 24h. Keep anomalous historical metadata, never delete evidence.
+    return (http_status==409 and detail.get('status')=='queued'
+            and jobs.get('total_count')==0 and jobs.get('jobs')==[]
+            and (now()-instant(detail['created_at'])).total_seconds()>86400)
+
 def transition():
     """Disable only enumerated legacy betting workflows and their active runs."""
     if github('')['private'] is not False:raise RuntimeError('DEPOT_PUBLIC_REQUIS')
-    done=[]
+    done=[];stale=[]
     for name in LEGACY:
         workflow=github('actions/workflows/'+name)
         if workflow['state']!='disabled_manually':github(f"actions/workflows/{workflow['id']}/disable",'PUT')
@@ -233,10 +239,17 @@ def transition():
                     except Exception:
                         if github(f"actions/runs/{run['id']}")['status']=='completed':continue
                         try:github(f"actions/runs/{run['id']}/force-cancel",'POST',{})
-                        except Exception:raise RuntimeError('ARRET_ANCIEN_RUN_NON_CONFIRME') from None
+                        except HTTPError as error:
+                            detail=github(f"actions/runs/{run['id']}")
+                            jobs=github(f"actions/runs/{run['id']}/jobs?per_page=100")
+                            if stale_empty_run(detail,jobs,error.code):
+                                stale.append({'id':run['id'],'workflow':name,'created_at':detail['created_at'],
+                                              'reason':'GITHUB_409_STALE_QUEUE_WITHOUT_JOBS','workflow_disabled':True})
+                                print('::warning::STALE_EMPTY_QUEUE',run['id'],flush=True)
+                            else:raise RuntimeError('ARRET_ANCIEN_RUN_NON_CONFIRME') from None
         if github(f"actions/workflows/{workflow['id']}")['state']!='disabled_manually':raise RuntimeError('ANCIEN_WORKFLOW_ENCORE_ACTIF')
         done.append(name)
-    write(ROOT/'transition.json',{'completed_at':now().isoformat(),'disabled_workflows':done,'historical_data_preserved':True})
+    write(ROOT/'transition.json',{'completed_at':now().isoformat(),'disabled_workflows':done,'historical_data_preserved':True,'stale_empty_queues':stale})
 
 def handoff():
     if not 8<=now().astimezone(TZ).hour<23:return
