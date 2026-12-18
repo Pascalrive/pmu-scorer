@@ -116,6 +116,15 @@ class SettlementTests(unittest.TestCase):
         other['coverage_complete']=True;self.assertTrue(readiness([one,other],policy)['ready'])
 
 class QualityAndIntegration(unittest.TestCase):
+    def test_only_old_empty_409_queue_is_nonexecuting(self):
+        d={'status':'queued','created_at':(T-timedelta(days=2)).isoformat()};jobs={'total_count':0,'jobs':[]}
+        with patch.object(run,'now',lambda:T):
+            self.assertTrue(run.stale_empty_run(d,jobs,409))
+            self.assertFalse(run.stale_empty_run(d,jobs,403))
+            self.assertFalse(run.stale_empty_run({**d,'status':'in_progress'},jobs,409))
+            self.assertFalse(run.stale_empty_run(d,{'total_count':1,'jobs':[{}]},409))
+            self.assertFalse(run.stale_empty_run({**d,'created_at':T.isoformat()},jobs,409))
+
     def test_github_repository_url_has_no_trailing_slash(self):
         response=io.BytesIO(b'{"private":false}');response.status=200
         with patch.dict(os.environ,{'GITHUB_REPOSITORY':'Pascalrive/pmu-scorer','GH_TOKEN':'test'}),patch.object(run,'urlopen',return_value=response) as call:
