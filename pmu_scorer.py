@@ -410,6 +410,9 @@ def get_pronostics_externes(date_str_iso, nr, nc, libelle, partants_actifs,
         citations_pond[nom_up] = round(score / 20, 2)
         sources_par_ch[nom_up] = src
 
+    from pmu_data_quality import citation_counts
+    sources_par_ch, nb_sources, citations = citation_counts(sources_par_ch, nb_sources)
+
     outsiders: list = []
     for p in partants_actifs:
         nom_up = (p.get("nom") or "").upper().strip()
@@ -774,16 +777,8 @@ def calculer_score_total(s: dict, discipline: str, type_course: str) -> float:
 
 
 def normaliser_scores(resultats) -> list:
-    if not resultats:
-        return resultats
-    total = sum(r["score_total"] for r in resultats)
-    if total <= 0:
-        for r in resultats:
-            r["probabilite"] = round(100.0 / len(resultats), 1)
-    else:
-        for r in resultats:
-            r["probabilite"] = round((r["score_total"] / total) * 100, 1)
-    return resultats
+    from pmu_data_quality import label_scores
+    return label_scores(resultats)
 
 
 def est_outsider_suspect(r, nb_sources, type_course) -> bool:
@@ -976,6 +971,8 @@ def analyser_course(date_str, date_str_iso, date_veille, date_aff, nr, nc,
                         sources_par_ch[nom_up] = []
                     sources_par_ch[nom_up].append("PMU officiel")
 
+    from pmu_data_quality import citation_counts
+    sources_par_ch, nb_sources, citations = citation_counts(sources_par_ch, nb_sources)
     poids_max = max(citations_pond.values()) if citations_pond else 1.0
 
     resultats = []
@@ -1101,6 +1098,8 @@ def analyser_course(date_str, date_str_iso, date_veille, date_aff, nr, nc,
             "presse_resume": "", "presse_sentiment": 50.0,
             "presse_sources": "", "presse_signaux": "",
         })
+        from pmu_data_quality import mask_unknown_aptitudes
+        mask_unknown_aptitudes(resultats[-1], perfs)
         time.sleep(0.3)
 
     resultats.sort(key=lambda x: x["score_total"], reverse=True)
@@ -1248,7 +1247,7 @@ def main():
             "score_pronostics","score_outsider","score_forme","score_forme_fraiche",
             "score_rk","score_fautes","score_distance","score_terrain","score_mouvement",
             "score_trio_pje","score_jockey_hippo","score_progression",
-            "score_hippodrome","score_corde","score_total",
+            "score_hippodrome","score_corde","score_total","part_score_pct","probabilite_statut","aptitudes_statut",
             "niveau_selection",
             "presse_resume","presse_sentiment","presse_sources","presse_signaux",
         ]

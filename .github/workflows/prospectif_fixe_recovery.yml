@@ -1,0 +1,31 @@
+name: Reprise du test prospectif R1
+on:
+  workflow_run:
+    workflows: ['Test prospectif R1 - mises fixes']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: prospectif-fixe-recovery
+  cancel-in-progress: false
+jobs:
+  recovery:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Exiger un depot public
+        env:
+          PRIVATE: ${{ github.event.repository.private }}
+        run: test "$PRIVATE" = false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: prospectif_fixe
+      - name: Reprendre seulement si aucune session n est active
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -c "from prospectif_fixe.run import handoff; handoff()"

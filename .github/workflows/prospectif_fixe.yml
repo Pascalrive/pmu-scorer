@@ -1,0 +1,60 @@
+name: Test prospectif R1 - mises fixes
+on:
+  schedule:
+    - cron: '4,14,24,34,44,54 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'prospectif_fixe/**'
+      - '!prospectif_fixe/data/**'
+      - 'pmu_data_quality.py'
+      - '.github/workflows/prospectif_fixe.yml'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: prospectif-fixe-r1-v1
+  cancel-in-progress: false
+jobs:
+  prospective:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Exiger un depot public et un runner standard
+        env:
+          PRIVATE: ${{ github.event.repository.private }}
+        run: test "$PRIVATE" = false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            prospectif_fixe
+            .github/workflows
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verifier le protocole sans envoi
+        run: python -m unittest discover -s prospectif_fixe/tests -v
+      - name: Configurer les archives
+        run: |
+          git config user.name 'Prospective virtual collector'
+          git config user.email 'prospective-collector@users.noreply.github.com'
+      - name: Arreter les anciens programmes puis observer et regler
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m prospectif_fixe.run --transition --send --persist
+      - name: Sauvegarder les recus meme en cas d interruption
+        if: always()
+        run: |
+          if [ -d prospectif_fixe/data ]; then
+            git add prospectif_fixe/data
+            if ! git diff --cached --quiet; then
+              git commit -m 'Save remaining prospective receipts and observations'
+            fi
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
