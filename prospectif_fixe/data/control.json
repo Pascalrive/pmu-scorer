@@ -1,0 +1,34 @@
+{
+  "activated_at": "2026-12-18T10:48:01.684945+00:00",
+  "policy_sha256": "95ef2e84ef9269038baef9eee4b3da758c7d7e7fbe604494c451ad0074b507d7",
+  "policy": {
+    "version": "2026-12-18-v1",
+    "label": "TEST PROSPECTIF R1 — MISES FIXES",
+    "enabled": true,
+    "scope": "R1_FRANCE",
+    "selector": "PMU_SG_LOWEST_DIRECT_ODDS",
+    "target_seconds": 600,
+    "tolerance_seconds": 30,
+    "max_odds_age_seconds": 120,
+    "unit_cents": 10000,
+    "daily_budget_per_arm_cents": 120000,
+    "minimum_settled_races": 300,
+    "minimum_complete_active_days": 60,
+    "arms": {
+      "SG": {
+        "SG": 10000
+      },
+      "SP": {
+        "SP": 10000
+      },
+      "MIXTE": {
+        "SG": 5000,
+        "SP": 5000
+      }
+    },
+    "profit_stop": null,
+    "loss_progression": false,
+    "simulation_only": true
+  },
+  "notifications": {}
+}
