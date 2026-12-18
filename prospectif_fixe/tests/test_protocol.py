@@ -116,6 +116,12 @@ class SettlementTests(unittest.TestCase):
         other['coverage_complete']=True;self.assertTrue(readiness([one,other],policy)['ready'])
 
 class QualityAndIntegration(unittest.TestCase):
+    def test_actual_pmu_internet_odds_market_code(self):
+        c,p=fixture()
+        for h in p['participants']:h['dernierRapportDirect']['typePari']='E_SIMPLE_GAGNANT'
+        selection,reason=select(c,p,T,T+timedelta(seconds=5))
+        self.assertIsNone(reason);self.assertEqual(selection['number'],1)
+
     def test_only_old_empty_409_queue_is_nonexecuting(self):
         d={'status':'queued','created_at':(T-timedelta(days=2)).isoformat()};jobs={'total_count':0,'jobs':[]}
         with patch.object(run,'now',lambda:T):
