@@ -1,4 +1,6 @@
 import copy
+import os
+import io
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -114,6 +116,12 @@ class SettlementTests(unittest.TestCase):
         other['coverage_complete']=True;self.assertTrue(readiness([one,other],policy)['ready'])
 
 class QualityAndIntegration(unittest.TestCase):
+    def test_github_repository_url_has_no_trailing_slash(self):
+        response=io.BytesIO(b'{"private":false}');response.status=200
+        with patch.dict(os.environ,{'GITHUB_REPOSITORY':'Pascalrive/pmu-scorer','GH_TOKEN':'test'}),patch.object(run,'urlopen',return_value=response) as call:
+            self.assertFalse(run.github('')['private'])
+            self.assertEqual(call.call_args.args[0].full_url,'https://api.github.com/repos/Pascalrive/pmu-scorer')
+
     def test_citations_deduplicate_and_cannot_exceed_denominator(self):
         mapping,count,cites=citation_counts({'A':['Geny','genybet',' GENY ','Canalturf'],'B':['ZEturf']},1)
         self.assertEqual(cites['A'],2);self.assertEqual(count,3);self.assertTrue(all(n<=count for n in cites.values()))
