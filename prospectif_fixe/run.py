@@ -208,7 +208,7 @@ def process_day(day,programme,send,persist):
 
 def github(path,method='GET',body=None):
     repo=os.environ['GITHUB_REPOSITORY'];token=os.environ['GH_TOKEN']
-    req=Request(f'https://api.github.com/repos/{repo}/'+path,
+    req=Request(f'https://api.github.com/repos/{repo}'+('/'+path if path else ''),
                 data=json.dumps(body).encode() if body is not None else None,method=method,
                 headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','Content-Type':'application/json'})
     try:
