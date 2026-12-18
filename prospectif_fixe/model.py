@@ -66,7 +66,7 @@ def select(course, payload, started, finished, policy=POLICY):
         odds = horse.get('dernierRapportDirect', {})
         value = odds.get('rapport')
         if (not isinstance(value, (int,float)) or not math.isfinite(value) or value < 1
-                or odds.get('typeRapport') != 'DIRECT' or odds.get('typePari') != 'SIMPLE_GAGNANT'
+                or odds.get('typeRapport') != 'DIRECT' or odds.get('typePari') not in ('SIMPLE_GAGNANT','E_SIMPLE_GAGNANT')
                 or odds.get('numPmu1') != horse['numPmu']):
             return None, 'COTES_DIRECTES_INCOMPLETES'
         age = finished.timestamp() - odds.get('dateRapport', 0)/1000
