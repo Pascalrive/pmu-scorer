@@ -4,15 +4,15 @@ Expérience indépendante • aucun pari exécuté • choix manquants non inven
 
 ## R1C8 — PRIX DE SAINTE-MERE-EGLISE
 
-Collecte : 2026-12-18T07:02:11.442837+00:00. Avant départ : True. Sources complètes : 4/8.
+Collecte : 2026-12-18T08:02:36.412463+00:00. Avant départ : True. Sources complètes : 4/8.
 
 | Source | Choix 1 | Choix 2 | Choix 3 | Choix 4 | Choix 5 | Outsider / trouble-fête |
 |---|---|---|---|---|---|---|
-| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-18/deauville/426777_prix-de-sainte-mere-eglise.html) | 11 MISTER BLACK (cote 3.0) | 3 CITY SOLACE (cote 14.0) | 1 WINE PALACE (cote 8.4) | 4 BOCCA AL LUPO (cote 13.0) | 2 ZARAMIX (cote 8.2) | 16 SODA ZABEEL (cote 13.0) — Outsider ; 6 VERNON (cote 21.0) — Outsider ; 8 GIUDICELLA (cote 13.0) — Outsider ; 4 BOCCA AL LUPO (cote 13.0) — Coup de folie |
-| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-18/deauville/426777_prix-de-sainte-mere-eglise.html) | 8 GIUDICELLA (cote 13.0) | 11 MISTER BLACK (cote 3.0) | 16 SODA ZABEEL (cote 13.0) | 6 VERNON (cote 21.0) | 2 ZARAMIX (cote 8.2) | Non publié |
-| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 11 MISTER BLACK (cote 3.0) | 1 WINE PALACE (cote 8.4) | 8 GIUDICELLA (cote 13.0) | 3 CITY SOLACE (cote 14.0) | 4 BOCCA AL LUPO (cote 13.0) | 14 IL MAGISTERO (cote 14.0) — Coup de folie |
+| [Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-18/deauville/426777_prix-de-sainte-mere-eglise.html) | 11 MISTER BLACK (cote 3.0) | 3 CITY SOLACE (cote 18.0) | 1 WINE PALACE (cote 6.6) | 4 BOCCA AL LUPO (cote 12.0) | 2 ZARAMIX (cote 10.0) | 16 SODA ZABEEL (cote 11.0) — Outsider ; 6 VERNON (cote 16.0) — Outsider ; 8 GIUDICELLA (cote 11.0) — Outsider ; 4 BOCCA AL LUPO (cote 12.0) — Coup de folie |
+| [ZEturf via Canalturf](https://www.canalturf.com/pronostics-PMU/2026-12-18/deauville/426777_prix-de-sainte-mere-eglise.html) | 8 GIUDICELLA (cote 11.0) | 11 MISTER BLACK (cote 3.0) | 16 SODA ZABEEL (cote 11.0) | 6 VERNON (cote 16.0) | 2 ZARAMIX (cote 10.0) | Non publié |
+| [Zone-Turf](https://www.zone-turf.fr/quinte/) | 11 MISTER BLACK (cote 3.0) | 1 WINE PALACE (cote 6.6) | 8 GIUDICELLA (cote 11.0) | 3 CITY SOLACE (cote 18.0) | 4 BOCCA AL LUPO (cote 12.0) | 14 IL MAGISTERO (cote 19.0) — Coup de folie |
 | Stats-Quinté | — | — | — | — | — | Indisponible |
-| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 11 MISTER BLACK (cote 3.0) | 2 ZARAMIX (cote 8.2) | 4 BOCCA AL LUPO (cote 13.0) | 3 CITY SOLACE (cote 14.0) | 6 VERNON (cote 21.0) | Non publié |
+| [Turf-Pronostics](https://www.turf-pronostics.com/pronostics-quinte-du-jour-pmu/) | 11 MISTER BLACK (cote 3.0) | 2 ZARAMIX (cote 10.0) | 4 BOCCA AL LUPO (cote 12.0) | 3 CITY SOLACE (cote 18.0) | 6 VERNON (cote 16.0) | Non publié |
 | Rue des Joueurs | — | — | — | — | — | Indisponible |
 | Fréquence Turf | — | — | — | — | — | Indisponible |
 | Prono Turf Gratuit | — | — | — | — | — | Indisponible |
@@ -22,17 +22,17 @@ Collecte : 2026-12-18T07:02:11.442837+00:00. Avant départ : True. Sources compl
 | Cheval | Sources le citant |
 |---|---:|
 | 11 MISTER BLACK (cote 3.0) | 4 |
-| 3 CITY SOLACE (cote 14.0) | 3 |
-| 2 ZARAMIX (cote 8.2) | 3 |
-| 4 BOCCA AL LUPO (cote 13.0) | 3 |
-| 8 GIUDICELLA (cote 13.0) | 2 |
+| 3 CITY SOLACE (cote 18.0) | 3 |
+| 2 ZARAMIX (cote 10.0) | 3 |
+| 4 BOCCA AL LUPO (cote 12.0) | 3 |
+| 8 GIUDICELLA (cote 11.0) | 2 |
 
 ### Notre analyse — trois sélections de cinq chevaux
 
 | Variante | Sélection | Simulation |
 |---|---|---|
 | Statistique | 11 – 3 – 2 – 4 – 8 | INCOMPLET : pas de simulation |
-| Cotes | 11 – 2 – 1 – 4 – 8 | INCOMPLET : pas de simulation |
+| Cotes | 11 – 1 – 2 – 8 – 16 | INCOMPLET : pas de simulation |
 | Bases + outsiders | 11 – 3 – 2 | INCOMPLET : pas de simulation |
 
 ### Cumul des trois premiers choix
