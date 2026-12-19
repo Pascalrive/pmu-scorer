@@ -212,8 +212,79 @@
         "message_id": 8727,
         "date": 1797684730
       },
-      "last_settlement_attempt": 1797686334.096689,
-      "settlement_error_type": "JSONDecodeError"
+      "last_settlement_attempt": 1797686457.030671,
+      "settlement_error_type": "JSONDecodeError",
+      "result": {
+        "arms": {
+          "SG": {
+            "stake_cents": 10000,
+            "return_cents": 0,
+            "net_cents": -10000,
+            "components": [
+              {
+                "type": "SG",
+                "stake_cents": 10000,
+                "return_cents": 0,
+                "status": "PERDU",
+                "dividend_cents_per_euro": 0
+              }
+            ]
+          },
+          "SP": {
+            "stake_cents": 10000,
+            "return_cents": 14000,
+            "net_cents": 4000,
+            "components": [
+              {
+                "type": "SP",
+                "stake_cents": 10000,
+                "return_cents": 14000,
+                "status": "GAGNE",
+                "dividend_cents_per_euro": 140
+              }
+            ]
+          },
+          "MIXTE": {
+            "stake_cents": 10000,
+            "return_cents": 7000,
+            "net_cents": -3000,
+            "components": [
+              {
+                "type": "SG",
+                "stake_cents": 5000,
+                "return_cents": 0,
+                "status": "PERDU",
+                "dividend_cents_per_euro": 0
+              },
+              {
+                "type": "SP",
+                "stake_cents": 5000,
+                "return_cents": 7000,
+                "status": "GAGNE",
+                "dividend_cents_per_euro": 140
+              }
+            ]
+          }
+        },
+        "rank": 2,
+        "incident": null,
+        "arrival": [
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "settled_at": "2026-12-19T13:20:57.468962+00:00",
+      "result_evidence": "2026-12-19/preuves/R1C2_result_f6e80ff442fb61f2029a814ba2c1859cddd208a994dbd9a97d1d1968fa6d158e.json"
     },
     "R1C3": {
       "id": "R1C3",
