@@ -92,7 +92,7 @@ def confirmed(record):
         return False
 
 def settle(record, course, participants, reports):
-    """Returns a complete three-arm result or None. One missing report blocks all arms."""
+    """Settle the accounts frozen in this record; one missing report blocks them all."""
     required = ('E_SIMPLE_GAGNANT','E_SIMPLE_PLACE')
     cancelled = isinstance(reports,list) and all(any(m.get('typePari')==code and m.get('rembourse') for m in reports) for code in required)
     if not confirmed(record) or (not cancelled and (not course.get('arriveeDefinitive') or not course.get('ordreArrivee'))):
@@ -137,8 +137,8 @@ def settle(record, course, participants, reports):
             'arrival':course.get('ordreArrivee',[])}
 
 def totals(records, arm):
-    committed = [r for r in records if confirmed(r)]
-    settled = [r for r in committed if r.get('result')]
+    committed = [r for r in records if confirmed(r) and arm in r.get('arms', {})]
+    settled = [r for r in committed if arm in (r.get('result') or {}).get('arms', {})]
     stake = sum(r['result']['arms'][arm]['stake_cents'] for r in settled)
     ret = sum(r['result']['arms'][arm]['return_cents'] for r in settled)
     daily = {}; path = peak = drawdown = 0; pos = neg = neutral = 0; won = lost = refund = 0
@@ -158,7 +158,7 @@ def totals(records, arm):
             'winning_components':won, 'losing_components':lost, 'refunded_components':refund,
             'max_drawdown_cents':drawdown, 'net_without_best3_days_cents':ret-stake-sum(best),
             'active_days':len(daily), 'daily_net_cents':daily,
-            'unconfirmed':sum(bool(r.get('selection')) and not confirmed(r) for r in records)}
+            'unconfirmed':sum(bool(r.get('selection')) and arm in r.get('arms', {}) and not confirmed(r) for r in records)}
 
 def readiness(ledgers, policy=POLICY):
     records = [r for d in ledgers for r in d.get('races',{}).values()]

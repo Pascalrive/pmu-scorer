@@ -86,17 +86,36 @@ def deliver(record,text,save,sender=telegram,clock=now,is_bet=False):
 
 def money(c):return f'{c/100:.2f} €'
 
+def account_lines(arms=None):
+    """Describe active accounts, while keeping the placed component of MIXTE."""
+    arms=POLICY['arms'] if arms is None else arms
+    labels={'SG':'simple gagnant','SP':'simple placé'}
+    return [arm+' FIXE : '+' + '.join(f"{money(stake)} {labels[code]}" for code,stake in components.items())
+            for arm,components in arms.items() if arm in POLICY['arms']]
+
 def prediction(record):
     s=record['selection'];d=instant(record['departure']).astimezone(TZ)
     return '\n'.join([POLICY['label'],f"{record['date']} · {record['id']} · {record['title']}",
         f"Départ {d:%Hh%M} · choix figé à {instant(record['frozen_at']).astimezone(TZ):%Hh%M:%S}",
         f"Favori PMU : N°{s['number']} {s['name']} · cote SG {s['odds']['rapport']:g}",
-        'Trois comptes indépendants, même cheval :','SG FIXE : 100 € simple gagnant',
-        'SP FIXE : 100 € simple placé','MIXTE FIXE : 50 € gagnant + 50 € placé',
+        'Comptes actifs indépendants, même cheval :',*account_lines(record['arms']),
         'Pas de progression ni d’arrêt sur gain. Plafond 1 200 €/jour/compte.',
         'Probabilité de victoire : non estimée. Aptitudes non documentées : inconnues.',
         'Comparaison après au moins 300 courses réglées ET 60 journées actives complètes.',
         'Rapports définitifs PMU INTERNET. Simulation uniquement — aucun pari réel.'])
+
+def result_message(record):
+    """Keep archived settlements intact; display only the retained accounts."""
+    result=record['result']
+    arrival='-'.join('/'.join(map(str,x)) for x in result['arrival'])
+    lines=[POLICY['label'],f"{record['date']} · {record['id']} · arrivée {arrival}"]
+    for arm in POLICY['arms']:
+        a=result['arms'].get(arm)
+        if a is None:continue
+        lines.append(f"{arm} : mise {money(a['stake_cents'])}, retour {money(a['return_cents'])}, net {money(a['net_cents'])}")
+        for c in a['components']:
+            lines.append(f"  {c['type']} {money(c['stake_cents'])} : {c['status']} · retour {money(c['return_cents'])}")
+    return '\n'.join(lines+['Simulation uniquement.'])
 
 def summary(records,label):
     lines=[label]
@@ -107,6 +126,27 @@ def summary(records,label):
                   f"Courses +/−/= {t['positive_courses']}/{t['negative_courses']}/{t['neutral_courses']} ; composantes G/P/R {t['winning_components']}/{t['losing_components']}/{t['refunded_components']}",
                   f"Attente {t['pending']} · non confirmés {t['unconfirmed']}"]
     return '\n'.join(lines)
+
+def cumulative_report(ledgers):
+    """Preserve historical balances and isolate observations after arm selection."""
+    every=[r for d in ledgers for r in d.get('races',{}).values()]
+    start=POLICY.get('cohort_start_date')
+    current=[d for d in ledgers if not start or d.get('date','')>=start]
+    current_records=[r for d in current for r in d.get('races',{}).values()]
+    gate=readiness(current)
+    historical={a:totals(every,a) for a in POLICY['arms']}
+    current_totals={a:totals(current_records,a) for a in POLICY['arms']}
+    text=summary(every,POLICY['label']+' — CUMUL HISTORIQUE DES FORMULES RETENUES')
+    for arm,t in historical.items():
+        text+=f"\n{arm} : recul maximal {money(t['max_drawdown_cents'])} · net sans les trois meilleures journées {money(t['net_without_best3_days_cents'])}"
+    if start:
+        text+=f"\n\nFormules retenues le {start} à partir de résultats antérieurs ; ces résultats restent historiques."
+        text+='\n'+summary(current_records,f"PHASE COURANTE DEPUIS LE {start}")
+    text+=f"\nContrôle de la phase courante : {gate['settled_races']}/{POLICY['minimum_settled_races']} courses réglées et {gate['complete_active_days']}/{POLICY['minimum_complete_active_days']} journées actives complètes."
+    text+='\nCOMPARAISON PRÊTE — aucune règle modifiée automatiquement.' if gate['ready'] else '\nÉchantillon encore insuffisant. Les comptes indépendants ne sont pas additionnés.'
+    data={'version':POLICY['version'],'readiness':gate,'historical_readiness':readiness(ledgers),
+          'arms':historical,'current_cohort':{'start_date':start,'readiness':gate,'arms':current_totals}}
+    return text,data
 
 def all_ledgers():return [read(p,{}) for p in sorted(ROOT.glob('20??-??-??/journal.json'))]
 
@@ -157,7 +197,7 @@ def process_day(day,programme,send,persist):
             else:record.update(status='ABSTENTION',reason=reason,observed_at=now().isoformat())
         if record.get('reason') and send and remaining>120:
             note=record.setdefault('abstention_notification',{})
-            deliver(note,f"{POLICY['label']}\n{day} · {ident} — ABSTENTION\n{record['reason']}\nAucun engagement dans les trois comptes. Aucun rattrapage après H−10.",save)
+            deliver(note,f"{POLICY['label']}\n{day} · {ident} — ABSTENTION\n{record['reason']}\nAucun engagement dans les comptes actifs. Aucun rattrapage après H−10.",save)
         if confirmed(record) and not record.get('result') and remaining<0:
             if (now().timestamp()-record.get('last_settlement_attempt',0))>=120:
                 record['last_settlement_attempt']=now().timestamp()
@@ -172,12 +212,7 @@ def process_day(day,programme,send,persist):
                         save()
                         if send:
                             note=record.setdefault('result_notification',{})
-                            arrival='-'.join('/'.join(map(str,x)) for x in result['arrival'])
-                            text=f"{POLICY['label']}\n{day} · {ident} · arrivée {arrival}\n"
-                            for arm,a in result['arms'].items():
-                                text+=f"{arm} : mise {money(a['stake_cents'])}, retour {money(a['return_cents'])}, net {money(a['net_cents'])}\n"
-                                for c in a['components']:text+=f"  {c['type']} {money(c['stake_cents'])} : {c['status']} · retour {money(c['return_cents'])}\n"
-                            deliver(note,text+'Simulation uniquement.',save)
+                            deliver(note,result_message(record),save)
                 except Exception as error:
                     record['settlement_error_type']=type(error).__name__ # pending, never lost by default
     last=max(c['heureDepart']/1000 for c in courses)
@@ -194,15 +229,9 @@ def process_day(day,programme,send,persist):
         report=summary(records,label)+'\n\n'+detail
         (ROOT/day/'bilan_du_jour.txt').write_text(report+'\n')
         if send:deliver(ledger['notifications'].setdefault('daily_'+totals_key,{}),report,save)
-        ledgers=all_ledgers();every=[r for d in ledgers for r in d.get('races',{}).values()];gate=readiness(ledgers)
-        cumulative=summary(every,POLICY['label']+' — CUMUL')
-        for arm in POLICY['arms']:
-            t=totals(every,arm)
-            cumulative+=f"\n{arm} : recul maximal {money(t['max_drawdown_cents'])} · net sans les trois meilleures journées {money(t['net_without_best3_days_cents'])}"
-        cumulative+=f"\nContrôle : {gate['settled_races']}/300 courses réglées et {gate['complete_active_days']}/60 journées actives complètes."
-        cumulative+='\nCOMPARAISON PRÊTE — aucune règle modifiée automatiquement.' if gate['ready'] else '\nÉchantillon encore insuffisant. Les trois comptes ne sont pas additionnés.'
+        cumulative,cumulative_data=cumulative_report(all_ledgers())
         (ROOT/'bilan_cumule.txt').write_text(cumulative+'\n')
-        write(ROOT/'bilan_cumule.json',{'version':POLICY['version'],'readiness':gate,'arms':{a:totals(every,a) for a in POLICY['arms']}})
+        write(ROOT/'bilan_cumule.json',cumulative_data)
         if send:deliver(ledger['notifications'].setdefault('cumulative_'+totals_key,{}),cumulative,save)
     checkpoint(persist)
 
@@ -261,6 +290,7 @@ def handoff():
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--send',action='store_true');ap.add_argument('--persist',action='store_true');ap.add_argument('--once',action='store_true');ap.add_argument('--transition',action='store_true');args=ap.parse_args()
     if not POLICY['enabled']:return
+    if not 1<=len(POLICY['arms'])<=2:raise RuntimeError('NOMBRE_FORMULES_ACTIVES_INVALIDE')
     if args.transition and not (ROOT/'transition.json').exists():transition();checkpoint(args.persist)
     control=read(ROOT/'control.json',{})
     policy_hash=hashlib.sha256(json.dumps(POLICY,sort_keys=True).encode()).hexdigest()
@@ -271,7 +301,7 @@ def main():
     save_control()
     if args.send:
         deliver(control['notifications'].setdefault('activation',{}),
-            POLICY['label']+'\nLes anciennes formules sont arrêtées ; historiques conservés.\nFavori PMU à H−10 (tolérance 30 s). Trois comptes : SG 100 €, SP 100 €, MIXTE 50 € + 50 €.\nAucune progression ni arrêt sur gain. Plafond 1 200 €/jour/compte. Données incomplètes ou fenêtre manquée = abstention, sans rattrapage.\nContrôle après 300 courses réglées ET 60 journées actives complètes.\nSIMULATION UNIQUEMENT — aucun pari réel.',save_control)
+            POLICY['label']+'\nLes anciennes formules sont arrêtées ; historiques conservés.\nFavori PMU à H−10 (tolérance 30 s).\n'+'\n'.join(account_lines())+'\nAucune progression ni arrêt sur gain. Plafond 1 200 €/jour/compte. Données incomplètes ou fenêtre manquée = abstention, sans rattrapage.\nContrôle après 300 courses réglées ET 60 journées actives complètes de la phase courante.\nSIMULATION UNIQUEMENT — aucun pari réel.',save_control)
     duration=90 if os.environ.get('GITHUB_EVENT_NAME')=='push' else 420
     began=time.monotonic();last_programme=0;programme=None;previous_checked=False;last_heartbeat=0
     while True:

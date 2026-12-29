@@ -2,6 +2,7 @@ import copy
 import os
 import io
 import json
+import hashlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -78,13 +79,16 @@ class ReceiptTests(unittest.TestCase):
     def test_late_receipt_excluded(self):
         r=record();r['receipt']['date']=int((T+timedelta(minutes=10)).timestamp());self.assertFalse(confirmed(r));self.assertEqual(totals([r],'SG')['engaged_cents'],0)
     def test_no_receipt_means_no_commitment(self):
-        r=record();r.pop('receipt');self.assertEqual(totals([r],'SP')['engaged_cents'],0)
+        r=record();r.pop('receipt');self.assertEqual(totals([r],'SG')['engaged_cents'],0)
 
 class SettlementTests(unittest.TestCase):
     def test_same_total_stake_all_arms_and_correct_mixed(self):
         c,p,reports=result_fixture();result=settle(record(),c,p,reports)
-        self.assertEqual({a:v['stake_cents'] for a,v in result['arms'].items()},{'SG':10000,'SP':10000,'MIXTE':10000})
-        self.assertEqual(result['arms']['SG']['return_cents'],25000);self.assertEqual(result['arms']['SP']['return_cents'],15000);self.assertEqual(result['arms']['MIXTE']['return_cents'],20000)
+        self.assertEqual({a:v['stake_cents'] for a,v in result['arms'].items()},{'SG':10000,'MIXTE':10000})
+        self.assertEqual(result['arms']['SG']['return_cents'],25000)
+        self.assertEqual(result['arms']['MIXTE']['return_cents'],20000)
+        self.assertEqual({x['type']:x['stake_cents'] for x in result['arms']['MIXTE']['components']},{'SG':5000,'SP':5000})
+        self.assertEqual({x['type']:x['return_cents'] for x in result['arms']['MIXTE']['components']},{'SG':12500,'SP':7500})
     def test_missing_one_report_blocks_all(self):
         c,p,reports=result_fixture();self.assertIsNone(settle(record(),c,p,reports[:1]))
     def test_empty_report_not_loss(self):
@@ -101,7 +105,9 @@ class SettlementTests(unittest.TestCase):
     def test_name_mismatch_pending(self):
         c,p,reports=result_fixture();p['participants'][0]['nom']='AUTRE';self.assertIsNone(settle(record(),c,p,reports))
     def test_settlement_uses_SP_report_not_three_places(self):
-        c,p,reports=result_fixture();r=record();r['selection'].update(number=3,name='CHEVAL 3');a=settle(r,c,p,reports);self.assertEqual(a['arms']['SP']['return_cents'],0)
+        c,p,reports=result_fixture();r=record();r['selection'].update(number=3,name='CHEVAL 3');a=settle(r,c,p,reports)
+        placed=next(x for x in a['arms']['MIXTE']['components'] if x['type']=='SP')
+        self.assertEqual(placed['return_cents'],0);self.assertEqual(placed['status'],'PERDU')
     def test_drawdown_pending_and_no_sum_of_arms(self):
         r=record();c,p,rep=result_fixture();r['result']=settle(r,c,p,rep)
         loser=copy.deepcopy(r);loser['id']='R1C2';loser['departure']=(T+timedelta(minutes=40)).isoformat()
@@ -165,5 +171,155 @@ class QualityAndIntegration(unittest.TestCase):
             run.process_day('2026-12-19',programme,False,False);run.process_day('2026-12-19',programme,False,False)
             self.assertEqual(getter.call_count,2)
             r=json.loads((Path(tmp)/'2026-12-19/journal.json').read_text())['races']['R1C1'];self.assertEqual(r['selection']['number'],1);self.assertEqual(r['delivery'],'DRY_RUN');self.assertFalse(confirmed(r))
+
+class RetainedArmsTests(unittest.TestCase):
+    def historical_record(self):
+        r=record()
+        r['arms']={'SG':{'SG':10000},'SP':{'SP':10000},'MIXTE':{'SG':5000,'SP':5000}}
+        return r
+
+    def current_record(self, ident='R1C1'):
+        r=record();r['date']=POLICY['cohort_start_date'];r['id']=ident
+        delta=datetime.fromisoformat(r['date']).date()-T.date()
+        for key in ('departure','frozen_at'):
+            r[key]=(datetime.fromisoformat(r[key])+delta).isoformat()
+        r['receipt']['date']+=int(delta.total_seconds())
+        return r
+
+    def ledger(self, r, complete=True):
+        return {'date':r['date'],'closed':complete,'coverage_complete':complete,'races':{r['id']:r}}
+
+    def test_historical_three_arm_settlement_preserves_frozen_record(self):
+        r=self.historical_record();before=copy.deepcopy(r)
+        result=settle(r,*result_fixture())
+        self.assertEqual(set(result['arms']),{'SG','SP','MIXTE'})
+        self.assertEqual(result['arms']['SP']['return_cents'],15000)
+        self.assertEqual(result['arms']['SP']['net_cents'],5000)
+        self.assertEqual(r,before)
+
+    def test_mixed_generation_totals_do_not_recreate_retired_account(self):
+        old=self.historical_record();old['result']=settle(old,*result_fixture())
+        current=self.current_record();current['result']=settle(current,*result_fixture())
+        uncertain=self.current_record('R1C2');uncertain['delivery']='UNCERTAIN';uncertain.pop('receipt')
+        before=copy.deepcopy([old,current,uncertain])
+        records=[old,current,uncertain]
+        placed=totals(records,'SP')
+        self.assertEqual(placed['engaged_cents'],10000)
+        self.assertEqual(placed['settled_races'],1)
+        self.assertEqual(placed['returns_cents'],15000)
+        self.assertEqual(placed['net_cents'],5000)
+        self.assertEqual(placed['unconfirmed'],0)
+        self.assertEqual(placed['pending'],0)
+        for arm in ('SG','MIXTE'):
+            summary=totals(records,arm)
+            self.assertEqual(summary['engaged_cents'],20000)
+            self.assertEqual(summary['settled_races'],2)
+            self.assertEqual(summary['unconfirmed'],1)
+        self.assertEqual(records,before)
+
+    def test_explicit_null_result_remains_pending_not_lost(self):
+        r=self.current_record();r['result']=None
+        for arm in ('SG','MIXTE'):
+            summary=totals([r],arm)
+            self.assertEqual(summary['engaged_cents'],10000)
+            self.assertEqual(summary['settled_stake_cents'],0)
+            self.assertEqual(summary['settled_races'],0)
+            self.assertEqual(summary['pending'],1)
+            self.assertEqual(summary['net_cents'],0)
+
+    def test_new_prediction_has_no_standalone_placed_account(self):
+        r=self.current_record();text=run.prediction(r)
+        self.assertEqual(set(r['arms']),{'SG','MIXTE'})
+        self.assertIn('SG',text);self.assertIn('MIXTE',text)
+        self.assertIn('placé',text)
+        self.assertNotIn('Trois comptes',text)
+        self.assertNotRegex(text,r'(?m)^SP(?: FIXE)?\s*:')
+
+    def test_result_message_hides_retired_account_but_keeps_mixed_placed_component(self):
+        r=self.historical_record();r['result']=settle(r,*result_fixture());before=copy.deepcopy(r)
+        text=run.result_message(r)
+        self.assertRegex(text,r'(?m)^SG\s*:')
+        self.assertRegex(text,r'(?m)^MIXTE\s*:')
+        self.assertNotRegex(text,r'(?m)^SP(?: FIXE)?\s*:')
+        self.assertTrue(any(line.lstrip().startswith('SP ') and '50' in line for line in text.splitlines()))
+        self.assertEqual(r,before)
+
+    def test_phase_two_has_own_counts_and_balance_without_resetting_history(self):
+        old=self.historical_record();old['result']=settle(old,*result_fixture())
+        current=self.current_record();current['selection'].update(number=3,name='CHEVAL 3')
+        current['result']=settle(current,*result_fixture())
+        pending=self.current_record('R1C2')
+        current_day=self.ledger(current,complete=False);current_day['races'][pending['id']]=pending
+        ledgers=[self.ledger(old),current_day];before=copy.deepcopy(ledgers)
+        text,data=run.cumulative_report(ledgers)
+        self.assertEqual(set(data['arms']),{'SG','MIXTE'})
+        self.assertEqual(data['arms']['SG']['net_cents'],5000)
+        self.assertEqual(data['arms']['MIXTE']['net_cents'],0)
+        self.assertEqual(data['historical_readiness']['settled_races'],2)
+        self.assertEqual(data['historical_readiness']['complete_active_days'],1)
+        cohort=data['current_cohort']
+        self.assertEqual(cohort['start_date'],POLICY['cohort_start_date'])
+        self.assertEqual(cohort['readiness']['settled_races'],1)
+        self.assertEqual(cohort['readiness']['complete_active_days'],0)
+        self.assertEqual(data['readiness'],cohort['readiness'])
+        self.assertEqual(set(cohort['arms']),{'SG','MIXTE'})
+        for arm in ('SG','MIXTE'):
+            self.assertEqual(cohort['arms'][arm]['net_cents'],-10000)
+            self.assertEqual(cohort['arms'][arm]['engaged_cents'],20000)
+            self.assertEqual(cohort['arms'][arm]['settled_stake_cents'],10000)
+            self.assertEqual(cohort['arms'][arm]['pending'],1)
+        self.assertNotRegex(text,r'(?m)^SP(?: FIXE)?\s*:')
+        self.assertEqual(ledgers,before)
+
+    def test_phase_two_starts_empty_when_only_historical_results_exist(self):
+        old=self.historical_record();old['result']=settle(old,*result_fixture())
+        _,data=run.cumulative_report([self.ledger(old)])
+        self.assertEqual(data['arms']['SG']['net_cents'],15000)
+        self.assertEqual(data['arms']['MIXTE']['net_cents'],10000)
+        self.assertEqual(data['readiness']['settled_races'],0)
+        self.assertEqual(data['readiness']['complete_active_days'],0)
+        self.assertFalse(data['readiness']['ready'])
+        for arm in ('SG','MIXTE'):
+            self.assertEqual(data['current_cohort']['arms'][arm]['engaged_cents'],0)
+            self.assertEqual(data['current_cohort']['arms'][arm]['net_cents'],0)
+
+    def test_startup_keeps_original_activation_receipt_without_resending(self):
+        activation={'delivery':'SENT','message':'Activation historique : trois comptes.',
+                    'message_sha256':'unchanged-historical-message',
+                    'receipt':{'message_id':42,'date':int(T.timestamp())}}
+        control={'activated_at':T.isoformat(),
+                 'policy_sha256':hashlib.sha256(json.dumps(POLICY,sort_keys=True).encode()).hexdigest(),
+                 'policy':copy.deepcopy(POLICY),'notifications':{'activation':copy.deepcopy(activation)}}
+        tick=datetime.fromisoformat(POLICY['cohort_start_date']).replace(hour=7,tzinfo=timezone.utc)
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp);run.write(root/'control.json',control)
+            with patch.object(run,'ROOT',root),patch.object(run,'now',lambda:tick),\
+                 patch.object(run,'get',return_value={'programme':{'reunions':[]}}),\
+                 patch.object(run,'urlopen',side_effect=AssertionError('Unexpected network request')) as network,\
+                 patch('sys.argv',['run','--once','--send']):
+                run.main()
+            saved=json.loads((root/'control.json').read_text())
+            self.assertEqual(saved['notifications']['activation'],activation)
+            network.assert_not_called()
+
+    def test_startup_still_rejects_an_undeclared_policy_change(self):
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp);run.write(root/'control.json',{'policy_sha256':'unmigrated-policy'})
+            with patch.object(run,'ROOT',root),patch('sys.argv',['run','--once']),\
+                 patch.object(run,'get') as getter:
+                with self.assertRaisesRegex(RuntimeError,'PROTOCOLE_MODIFIE_SANS_NOUVELLE_COHORTE'):
+                    run.main()
+                getter.assert_not_called()
+
+    def test_startup_refuses_zero_or_more_than_two_active_accounts(self):
+        for arms in ({},self.historical_record()['arms']):
+            with self.subTest(account_count=len(arms)),TemporaryDirectory() as tmp:
+                root=Path(tmp)
+                with patch.object(run,'ROOT',root),patch.object(run,'POLICY',{**POLICY,'arms':arms}),\
+                     patch('sys.argv',['run','--once']),patch.object(run,'get') as getter:
+                    with self.assertRaisesRegex(RuntimeError,'NOMBRE_FORMULES_ACTIVES_INVALIDE'):
+                        run.main()
+                    getter.assert_not_called()
+                self.assertFalse((root/'control.json').exists())
 
 if __name__=='__main__':unittest.main()

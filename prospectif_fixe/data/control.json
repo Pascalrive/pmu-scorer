@@ -1,9 +1,10 @@
 {
   "activated_at": "2026-12-18T10:48:01.684945+00:00",
-  "policy_sha256": "95ef2e84ef9269038baef9eee4b3da758c7d7e7fbe604494c451ad0074b507d7",
+  "policy_sha256": "feb9c5b311a2cabab883a278e0f1cc15a10f1dc5a28ff50f84825abfd6309288",
   "policy": {
-    "version": "2026-12-18-v1",
-    "label": "TEST PROSPECTIF R1 — MISES FIXES",
+    "version": "2026-12-29-v2",
+    "label": "TEST PROSPECTIF R1 — SG ET MIXTE",
+    "cohort_start_date": "2026-12-29",
     "enabled": true,
     "scope": "R1_FRANCE",
     "selector": "PMU_SG_LOWEST_DIRECT_ODDS",
@@ -17,9 +18,6 @@
     "arms": {
       "SG": {
         "SG": 10000
-      },
-      "SP": {
-        "SP": 10000
       },
       "MIXTE": {
         "SG": 5000,
@@ -40,5 +38,9 @@
         "date": 1797590885
       }
     }
-  }
+  },
+  "policy_updated_at": "2026-12-29T08:03:01.164485+00:00",
+  "current_cohort_start_date": "2026-12-29",
+  "previous_policy_version": "2026-12-18-v1",
+  "change_record": "changes/2026-12-29-retained-arms.json"
 }
